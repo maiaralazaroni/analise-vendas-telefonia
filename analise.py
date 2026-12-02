@@ -6,6 +6,7 @@ Passos:
 2. Roda as consultas do arquivo consultas.sql.
 3. Mostra os resultados e salva os gráficos na pasta graficos/.
 """
+import os
 import sqlite3
 
 import matplotlib.pyplot as plt
@@ -34,6 +35,10 @@ def reais(valor):
 
 
 def main():
+    if not os.path.exists("dados/vendas_2025.csv"):
+        raise SystemExit("Base não encontrada. Rode antes: python gerar_dados.py")
+    os.makedirs("graficos", exist_ok=True)  # cria a pasta se ela não existir
+
     vendas = pd.read_csv("dados/vendas_2025.csv")
     conexao = sqlite3.connect(":memory:")
     vendas.astype({"cliente_novo": str}).to_sql("vendas", conexao, index=False)

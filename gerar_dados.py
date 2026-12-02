@@ -5,6 +5,7 @@ Os dados são simulados, mas seguem a lógica de uma revenda real:
 planos, internet, aparelhos e acessórios, vendidos por uma equipe com metas mensais.
 """
 import csv
+import os
 import random
 from datetime import date, timedelta
 
@@ -53,6 +54,7 @@ def main():
                 id_venda += 1
         dia += timedelta(days=1)
 
+    os.makedirs("dados", exist_ok=True)  # cria a pasta se ela não existir
     with open("dados/vendas_2025.csv", "w", newline="", encoding="utf-8") as f:
         escritor = csv.DictWriter(f, fieldnames=linhas[0].keys())
         escritor.writeheader()

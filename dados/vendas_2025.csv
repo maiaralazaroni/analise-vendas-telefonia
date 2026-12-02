@@ -1,0 +1,2798 @@
+id_venda,data,vendedor,produto,categoria,canal,valor,cliente_novo
+1,2025-01-01,Ana,Plano Pós-pago,Planos,WhatsApp,207.96,False
+2,2025-01-01,Carla,Plano Controle,Planos,Loja física,66.55,False
+3,2025-01-01,Ana,Plano Controle,Planos,Loja física,76.34,True
+4,2025-01-01,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2024.24,False
+5,2025-01-01,Ana,Plano Pós-pago,Planos,Telefone,163.75,True
+6,2025-01-01,Elisa,Plano Controle,Planos,Loja física,84.2,False
+7,2025-01-02,Elisa,Internet Fibra,Internet,Loja física,144.15,False
+8,2025-01-02,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1933.11,True
+9,2025-01-02,Bruno,Plano Controle,Planos,Loja física,66.97,True
+10,2025-01-02,Carla,Plano Pós-pago,Planos,Loja física,168.11,True
+11,2025-01-02,Elisa,Plano Pós-pago,Planos,Loja física,199.18,True
+12,2025-01-02,Ana,Capa e Película,Acessórios,Loja física,119.06,False
+13,2025-01-03,Diego,Capa e Película,Acessórios,Loja física,42.47,True
+14,2025-01-03,Ana,Plano Pós-pago,Planos,Telefone,233.92,True
+15,2025-01-03,Bruno,Smartphone Intermediário,Aparelhos,Telefone,1711.97,True
+16,2025-01-04,Carla,Plano Controle,Planos,Loja física,77.53,False
+17,2025-01-04,Ana,Plano Pós-pago,Planos,Telefone,186.23,True
+18,2025-01-04,Ana,Plano Controle,Planos,Loja física,83.75,False
+19,2025-01-04,Bruno,Plano Controle,Planos,Telefone,75.86,False
+20,2025-01-04,Ana,Capa e Película,Acessórios,WhatsApp,94.44,False
+21,2025-01-06,Carla,Plano Controle,Planos,Loja física,88.6,False
+22,2025-01-06,Carla,Plano Pós-pago,Planos,Loja física,238.63,False
+23,2025-01-06,Carla,Plano Pós-pago,Planos,Loja física,139.86,False
+24,2025-01-06,Diego,Internet Fibra,Internet,Loja física,100.04,True
+25,2025-01-06,Elisa,Plano Controle,Planos,WhatsApp,84.94,True
+26,2025-01-06,Elisa,Plano Controle,Planos,Telefone,62.56,False
+27,2025-01-07,Diego,Plano Controle,Planos,WhatsApp,63.84,False
+28,2025-01-07,Bruno,Internet Fibra,Internet,WhatsApp,133.84,True
+29,2025-01-07,Diego,Internet Fibra,Internet,Loja física,124.93,False
+30,2025-01-07,Carla,Smartphone Intermediário,Aparelhos,Loja física,1407.9,True
+31,2025-01-07,Carla,Plano Pós-pago,Planos,Loja física,148.62,True
+32,2025-01-07,Ana,Smartphone Intermediário,Aparelhos,Telefone,2072.67,True
+33,2025-01-07,Diego,Plano Controle,Planos,Loja física,63.96,False
+34,2025-01-07,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,2025.75,True
+35,2025-01-07,Carla,Plano Controle,Planos,Loja física,74.0,False
+36,2025-01-07,Elisa,Smartphone Premium,Aparelhos,Loja física,5609.49,True
+37,2025-01-08,Carla,Plano Controle,Planos,Loja física,68.35,True
+38,2025-01-08,Carla,Fone Bluetooth,Acessórios,WhatsApp,265.0,True
+39,2025-01-08,Elisa,Fone Bluetooth,Acessórios,Telefone,377.81,False
+40,2025-01-08,Carla,Plano Controle,Planos,Loja física,72.02,True
+41,2025-01-08,Elisa,Plano Pós-pago,Planos,Loja física,221.92,False
+42,2025-01-08,Elisa,Internet Fibra,Internet,Telefone,144.45,False
+43,2025-01-08,Bruno,Plano Controle,Planos,Telefone,77.37,False
+44,2025-01-08,Ana,Capa e Película,Acessórios,Loja física,80.13,False
+45,2025-01-09,Elisa,Plano Controle,Planos,Loja física,65.56,False
+46,2025-01-09,Ana,Smartphone Premium,Aparelhos,Loja física,7560.15,True
+47,2025-01-09,Carla,Smartphone Intermediário,Aparelhos,Loja física,1824.31,False
+48,2025-01-09,Ana,Fone Bluetooth,Acessórios,WhatsApp,171.51,False
+49,2025-01-09,Bruno,Smartphone Premium,Aparelhos,Loja física,7006.46,True
+50,2025-01-11,Ana,Fone Bluetooth,Acessórios,Loja física,179.46,False
+51,2025-01-11,Elisa,Capa e Película,Acessórios,Loja física,52.52,False
+52,2025-01-11,Carla,Capa e Película,Acessórios,Telefone,92.22,True
+53,2025-01-11,Bruno,Capa e Película,Acessórios,WhatsApp,115.01,True
+54,2025-01-11,Ana,Plano Controle,Planos,Loja física,68.16,False
+55,2025-01-11,Ana,Capa e Película,Acessórios,Loja física,61.02,False
+56,2025-01-11,Elisa,Capa e Película,Acessórios,Loja física,73.79,True
+57,2025-01-11,Diego,Plano Controle,Planos,Loja física,67.85,False
+58,2025-01-11,Carla,Internet Fibra,Internet,Loja física,106.01,False
+59,2025-01-13,Carla,Capa e Película,Acessórios,Loja física,50.1,True
+60,2025-01-13,Diego,Capa e Película,Acessórios,WhatsApp,111.81,True
+61,2025-01-13,Ana,Plano Controle,Planos,WhatsApp,86.51,False
+62,2025-01-13,Ana,Smartphone Intermediário,Aparelhos,Telefone,2077.15,False
+63,2025-01-13,Elisa,Capa e Película,Acessórios,Loja física,98.83,True
+64,2025-01-13,Elisa,Fone Bluetooth,Acessórios,WhatsApp,343.12,True
+65,2025-01-13,Ana,Capa e Película,Acessórios,WhatsApp,108.59,True
+66,2025-01-13,Carla,Capa e Película,Acessórios,Loja física,103.53,True
+67,2025-01-13,Ana,Plano Controle,Planos,Loja física,85.92,False
+68,2025-01-14,Diego,Plano Pós-pago,Planos,Loja física,247.54,False
+69,2025-01-14,Ana,Fone Bluetooth,Acessórios,Telefone,153.47,False
+70,2025-01-14,Ana,Plano Pós-pago,Planos,Loja física,214.7,True
+71,2025-01-14,Carla,Smartphone Intermediário,Aparelhos,Loja física,1817.93,True
+72,2025-01-14,Ana,Capa e Película,Acessórios,Telefone,82.98,False
+73,2025-01-15,Ana,Plano Pós-pago,Planos,WhatsApp,162.92,True
+74,2025-01-15,Diego,Capa e Película,Acessórios,Loja física,64.64,False
+75,2025-01-15,Bruno,Plano Pós-pago,Planos,Loja física,174.65,False
+76,2025-01-15,Elisa,Smartphone Premium,Aparelhos,Loja física,5202.8,False
+77,2025-01-15,Bruno,Plano Controle,Planos,Loja física,77.39,False
+78,2025-01-15,Carla,Internet Fibra,Internet,Loja física,137.84,False
+79,2025-01-15,Ana,Capa e Película,Acessórios,Loja física,81.14,False
+80,2025-01-16,Elisa,Plano Pós-pago,Planos,WhatsApp,207.45,True
+81,2025-01-16,Ana,Plano Controle,Planos,Loja física,74.24,False
+82,2025-01-16,Bruno,Plano Controle,Planos,Loja física,65.82,False
+83,2025-01-17,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1992.04,True
+84,2025-01-17,Ana,Internet Fibra,Internet,Telefone,141.43,True
+85,2025-01-17,Elisa,Plano Controle,Planos,Loja física,84.03,False
+86,2025-01-17,Carla,Fone Bluetooth,Acessórios,Telefone,367.33,False
+87,2025-01-17,Carla,Capa e Película,Acessórios,WhatsApp,83.73,False
+88,2025-01-18,Carla,Capa e Película,Acessórios,Loja física,59.68,False
+89,2025-01-18,Carla,Capa e Película,Acessórios,Loja física,61.87,True
+90,2025-01-18,Bruno,Plano Pós-pago,Planos,Loja física,190.21,True
+91,2025-01-18,Diego,Plano Controle,Planos,WhatsApp,61.92,False
+92,2025-01-18,Bruno,Internet Fibra,Internet,Loja física,133.6,False
+93,2025-01-18,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1988.04,False
+94,2025-01-18,Bruno,Plano Controle,Planos,WhatsApp,85.59,False
+95,2025-01-20,Carla,Internet Fibra,Internet,Loja física,117.54,False
+96,2025-01-20,Bruno,Plano Controle,Planos,WhatsApp,72.12,True
+97,2025-01-20,Ana,Internet Fibra,Internet,Loja física,102.15,False
+98,2025-01-21,Ana,Smartphone Intermediário,Aparelhos,Loja física,1421.13,False
+99,2025-01-21,Bruno,Plano Controle,Planos,Loja física,69.8,False
+100,2025-01-21,Diego,Plano Pós-pago,Planos,WhatsApp,152.79,True
+101,2025-01-21,Carla,Plano Controle,Planos,Telefone,70.49,False
+102,2025-01-21,Diego,Capa e Película,Acessórios,WhatsApp,115.87,True
+103,2025-01-21,Ana,Plano Controle,Planos,Loja física,80.07,False
+104,2025-01-21,Diego,Plano Controle,Planos,WhatsApp,65.02,False
+105,2025-01-21,Ana,Capa e Película,Acessórios,WhatsApp,117.08,True
+106,2025-01-21,Bruno,Plano Controle,Planos,WhatsApp,88.74,False
+107,2025-01-22,Carla,Smartphone Premium,Aparelhos,Loja física,7088.92,False
+108,2025-01-22,Ana,Smartphone Intermediário,Aparelhos,Telefone,2003.37,True
+109,2025-01-22,Bruno,Internet Fibra,Internet,Loja física,127.29,False
+110,2025-01-22,Ana,Capa e Película,Acessórios,Telefone,90.75,False
+111,2025-01-22,Carla,Capa e Película,Acessórios,WhatsApp,117.14,True
+112,2025-01-22,Carla,Capa e Película,Acessórios,Loja física,74.75,False
+113,2025-01-23,Elisa,Plano Pós-pago,Planos,WhatsApp,131.26,False
+114,2025-01-23,Carla,Plano Controle,Planos,Loja física,71.36,True
+115,2025-01-23,Ana,Capa e Película,Acessórios,Loja física,103.73,True
+116,2025-01-23,Diego,Capa e Película,Acessórios,Loja física,40.71,False
+117,2025-01-23,Diego,Plano Controle,Planos,Loja física,82.73,False
+118,2025-01-23,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1382.75,True
+119,2025-01-24,Carla,Smartphone Intermediário,Aparelhos,Loja física,1681.95,False
+120,2025-01-24,Diego,Plano Pós-pago,Planos,Loja física,152.67,True
+121,2025-01-24,Ana,Plano Controle,Planos,Loja física,82.86,True
+122,2025-01-24,Carla,Plano Controle,Planos,WhatsApp,89.29,False
+123,2025-01-24,Ana,Plano Pós-pago,Planos,Loja física,149.56,True
+124,2025-01-24,Carla,Plano Controle,Planos,Loja física,89.22,False
+125,2025-01-25,Ana,Capa e Película,Acessórios,WhatsApp,79.17,False
+126,2025-01-25,Carla,Smartphone Intermediário,Aparelhos,Loja física,1464.93,True
+127,2025-01-25,Carla,Fone Bluetooth,Acessórios,WhatsApp,220.11,True
+128,2025-01-25,Ana,Smartphone Intermediário,Aparelhos,Loja física,1805.56,True
+129,2025-01-25,Ana,Fone Bluetooth,Acessórios,WhatsApp,281.8,False
+130,2025-01-27,Carla,Internet Fibra,Internet,WhatsApp,179.19,True
+131,2025-01-27,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,2151.83,True
+132,2025-01-27,Diego,Plano Controle,Planos,Loja física,65.2,True
+133,2025-01-27,Carla,Plano Controle,Planos,Loja física,68.73,True
+134,2025-01-27,Diego,Capa e Película,Acessórios,Loja física,94.89,False
+135,2025-01-27,Carla,Capa e Película,Acessórios,WhatsApp,114.59,False
+136,2025-01-27,Diego,Internet Fibra,Internet,Telefone,166.12,True
+137,2025-01-28,Bruno,Plano Controle,Planos,WhatsApp,77.07,True
+138,2025-01-28,Diego,Plano Controle,Planos,WhatsApp,88.27,False
+139,2025-01-28,Ana,Internet Fibra,Internet,Loja física,134.55,True
+140,2025-01-28,Ana,Plano Controle,Planos,Telefone,85.07,False
+141,2025-01-28,Elisa,Fone Bluetooth,Acessórios,WhatsApp,180.75,True
+142,2025-01-28,Carla,Capa e Película,Acessórios,WhatsApp,113.19,True
+143,2025-01-28,Carla,Smartphone Intermediário,Aparelhos,Loja física,1381.12,True
+144,2025-01-28,Diego,Plano Pós-pago,Planos,WhatsApp,162.86,False
+145,2025-01-28,Elisa,Plano Pós-pago,Planos,WhatsApp,191.5,False
+146,2025-01-28,Bruno,Plano Pós-pago,Planos,Telefone,172.53,False
+147,2025-01-29,Bruno,Internet Fibra,Internet,Loja física,128.93,False
+148,2025-01-29,Diego,Smartphone Intermediário,Aparelhos,Loja física,1793.3,False
+149,2025-01-29,Diego,Internet Fibra,Internet,Loja física,177.84,False
+150,2025-01-29,Ana,Plano Controle,Planos,Loja física,76.56,True
+151,2025-01-29,Elisa,Fone Bluetooth,Acessórios,Loja física,135.14,False
+152,2025-01-29,Diego,Internet Fibra,Internet,Loja física,121.86,False
+153,2025-01-29,Bruno,Fone Bluetooth,Acessórios,Loja física,214.98,False
+154,2025-01-29,Elisa,Internet Fibra,Internet,WhatsApp,122.09,False
+155,2025-01-29,Elisa,Plano Pós-pago,Planos,Loja física,226.66,True
+156,2025-01-29,Carla,Plano Pós-pago,Planos,Telefone,183.64,True
+157,2025-01-30,Bruno,Internet Fibra,Internet,Loja física,143.46,False
+158,2025-01-30,Ana,Plano Pós-pago,Planos,WhatsApp,194.32,True
+159,2025-01-30,Ana,Capa e Película,Acessórios,WhatsApp,96.32,False
+160,2025-01-30,Diego,Plano Pós-pago,Planos,WhatsApp,247.5,False
+161,2025-01-30,Carla,Plano Controle,Planos,Loja física,86.08,False
+162,2025-01-30,Carla,Internet Fibra,Internet,Loja física,157.79,False
+163,2025-01-31,Elisa,Internet Fibra,Internet,Loja física,155.41,False
+164,2025-01-31,Elisa,Capa e Película,Acessórios,WhatsApp,70.3,True
+165,2025-01-31,Diego,Capa e Película,Acessórios,WhatsApp,42.77,True
+166,2025-01-31,Elisa,Smartphone Intermediário,Aparelhos,Telefone,1971.09,False
+167,2025-01-31,Carla,Plano Controle,Planos,WhatsApp,73.3,False
+168,2025-01-31,Ana,Capa e Película,Acessórios,WhatsApp,63.37,False
+169,2025-02-01,Carla,Plano Controle,Planos,Loja física,83.77,True
+170,2025-02-01,Elisa,Plano Controle,Planos,Loja física,67.21,False
+171,2025-02-01,Carla,Plano Controle,Planos,Loja física,67.65,True
+172,2025-02-01,Elisa,Capa e Película,Acessórios,WhatsApp,52.54,False
+173,2025-02-01,Carla,Plano Pós-pago,Planos,Loja física,175.15,True
+174,2025-02-01,Ana,Capa e Película,Acessórios,Loja física,78.56,True
+175,2025-02-03,Bruno,Fone Bluetooth,Acessórios,Telefone,297.37,True
+176,2025-02-03,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1343.14,False
+177,2025-02-03,Elisa,Internet Fibra,Internet,Loja física,163.9,False
+178,2025-02-03,Carla,Plano Pós-pago,Planos,Loja física,208.1,False
+179,2025-02-04,Elisa,Smartphone Premium,Aparelhos,Loja física,7612.61,False
+180,2025-02-04,Carla,Plano Pós-pago,Planos,Loja física,215.2,True
+181,2025-02-04,Diego,Plano Pós-pago,Planos,Loja física,137.17,False
+182,2025-02-04,Carla,Fone Bluetooth,Acessórios,Telefone,349.04,True
+183,2025-02-04,Carla,Capa e Película,Acessórios,WhatsApp,99.62,True
+184,2025-02-05,Elisa,Plano Controle,Planos,WhatsApp,81.72,False
+185,2025-02-05,Elisa,Fone Bluetooth,Acessórios,Loja física,337.1,True
+186,2025-02-05,Carla,Internet Fibra,Internet,WhatsApp,153.78,False
+187,2025-02-05,Elisa,Capa e Película,Acessórios,Loja física,58.61,True
+188,2025-02-05,Carla,Capa e Película,Acessórios,Telefone,57.61,True
+189,2025-02-05,Elisa,Capa e Película,Acessórios,Loja física,72.56,True
+190,2025-02-05,Bruno,Fone Bluetooth,Acessórios,Loja física,129.06,False
+191,2025-02-05,Carla,Plano Controle,Planos,WhatsApp,82.28,False
+192,2025-02-05,Diego,Plano Pós-pago,Planos,Loja física,173.92,True
+193,2025-02-05,Bruno,Internet Fibra,Internet,Telefone,102.61,False
+194,2025-02-05,Elisa,Internet Fibra,Internet,WhatsApp,107.94,False
+195,2025-02-06,Elisa,Internet Fibra,Internet,Loja física,131.84,True
+196,2025-02-06,Elisa,Plano Controle,Planos,Loja física,79.87,False
+197,2025-02-06,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1518.21,True
+198,2025-02-06,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1485.44,True
+199,2025-02-06,Bruno,Capa e Película,Acessórios,Loja física,111.94,True
+200,2025-02-06,Ana,Capa e Película,Acessórios,Loja física,59.95,True
+201,2025-02-06,Ana,Smartphone Premium,Aparelhos,Loja física,7158.94,True
+202,2025-02-06,Ana,Plano Pós-pago,Planos,Loja física,216.41,False
+203,2025-02-06,Carla,Capa e Película,Acessórios,WhatsApp,80.96,True
+204,2025-02-06,Elisa,Internet Fibra,Internet,Loja física,162.65,False
+205,2025-02-06,Carla,Internet Fibra,Internet,Telefone,104.86,False
+206,2025-02-07,Elisa,Internet Fibra,Internet,Loja física,106.45,False
+207,2025-02-07,Bruno,Plano Controle,Planos,Loja física,76.44,True
+208,2025-02-07,Carla,Fone Bluetooth,Acessórios,Loja física,281.53,True
+209,2025-02-07,Elisa,Capa e Película,Acessórios,WhatsApp,101.42,False
+210,2025-02-08,Carla,Plano Controle,Planos,Loja física,70.16,False
+211,2025-02-08,Ana,Plano Pós-pago,Planos,Loja física,206.45,False
+212,2025-02-08,Elisa,Plano Controle,Planos,Loja física,84.94,True
+213,2025-02-08,Diego,Plano Controle,Planos,WhatsApp,76.68,False
+214,2025-02-08,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1617.24,False
+215,2025-02-08,Elisa,Capa e Película,Acessórios,WhatsApp,117.37,False
+216,2025-02-08,Carla,Plano Pós-pago,Planos,Loja física,205.37,True
+217,2025-02-08,Elisa,Plano Controle,Planos,Loja física,82.87,False
+218,2025-02-08,Elisa,Capa e Película,Acessórios,Telefone,105.37,False
+219,2025-02-10,Elisa,Fone Bluetooth,Acessórios,Loja física,154.02,False
+220,2025-02-10,Bruno,Plano Pós-pago,Planos,Loja física,233.07,False
+221,2025-02-10,Ana,Plano Pós-pago,Planos,Loja física,123.98,False
+222,2025-02-10,Bruno,Plano Controle,Planos,Loja física,71.09,False
+223,2025-02-10,Carla,Capa e Película,Acessórios,Loja física,44.11,True
+224,2025-02-10,Diego,Smartphone Intermediário,Aparelhos,Loja física,1894.74,False
+225,2025-02-11,Bruno,Internet Fibra,Internet,WhatsApp,109.1,False
+226,2025-02-11,Diego,Plano Pós-pago,Planos,Loja física,206.72,True
+227,2025-02-11,Carla,Plano Pós-pago,Planos,Loja física,159.17,True
+228,2025-02-11,Bruno,Plano Controle,Planos,Loja física,60.22,False
+229,2025-02-11,Bruno,Plano Controle,Planos,WhatsApp,75.0,False
+230,2025-02-11,Ana,Capa e Película,Acessórios,WhatsApp,43.28,True
+231,2025-02-12,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1674.92,True
+232,2025-02-12,Bruno,Plano Controle,Planos,WhatsApp,78.53,False
+233,2025-02-12,Ana,Fone Bluetooth,Acessórios,WhatsApp,172.89,False
+234,2025-02-12,Bruno,Internet Fibra,Internet,Loja física,127.15,True
+235,2025-02-12,Carla,Plano Controle,Planos,Loja física,75.29,False
+236,2025-02-12,Diego,Plano Pós-pago,Planos,WhatsApp,225.94,True
+237,2025-02-12,Ana,Plano Controle,Planos,Loja física,82.8,False
+238,2025-02-12,Diego,Plano Controle,Planos,Loja física,82.62,False
+239,2025-02-12,Elisa,Internet Fibra,Internet,Loja física,150.81,False
+240,2025-02-12,Carla,Capa e Película,Acessórios,Loja física,45.36,False
+241,2025-02-12,Bruno,Plano Pós-pago,Planos,Loja física,185.94,True
+242,2025-02-13,Ana,Internet Fibra,Internet,WhatsApp,106.13,False
+243,2025-02-13,Carla,Capa e Película,Acessórios,Loja física,76.92,False
+244,2025-02-13,Elisa,Capa e Película,Acessórios,Loja física,104.69,False
+245,2025-02-13,Carla,Plano Pós-pago,Planos,Loja física,128.03,True
+246,2025-02-14,Carla,Capa e Película,Acessórios,Loja física,59.72,False
+247,2025-02-14,Carla,Internet Fibra,Internet,Loja física,129.82,True
+248,2025-02-14,Bruno,Plano Pós-pago,Planos,Loja física,222.59,False
+249,2025-02-14,Ana,Plano Controle,Planos,WhatsApp,68.51,False
+250,2025-02-14,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1599.03,False
+251,2025-02-14,Bruno,Plano Controle,Planos,Telefone,80.94,False
+252,2025-02-14,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1638.01,False
+253,2025-02-14,Diego,Capa e Película,Acessórios,WhatsApp,99.0,False
+254,2025-02-15,Diego,Internet Fibra,Internet,Loja física,128.94,False
+255,2025-02-15,Ana,Plano Controle,Planos,Telefone,74.58,True
+256,2025-02-15,Ana,Plano Controle,Planos,WhatsApp,63.02,False
+257,2025-02-15,Elisa,Capa e Película,Acessórios,Loja física,66.84,False
+258,2025-02-15,Bruno,Plano Controle,Planos,Loja física,84.93,False
+259,2025-02-17,Bruno,Internet Fibra,Internet,WhatsApp,118.99,False
+260,2025-02-17,Diego,Plano Pós-pago,Planos,Loja física,189.41,True
+261,2025-02-17,Carla,Capa e Película,Acessórios,WhatsApp,69.33,False
+262,2025-02-17,Carla,Fone Bluetooth,Acessórios,Loja física,214.46,False
+263,2025-02-17,Elisa,Fone Bluetooth,Acessórios,WhatsApp,141.42,True
+264,2025-02-17,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1391.33,False
+265,2025-02-17,Bruno,Capa e Película,Acessórios,WhatsApp,61.72,False
+266,2025-02-18,Carla,Plano Controle,Planos,Telefone,66.65,False
+267,2025-02-18,Ana,Plano Pós-pago,Planos,Loja física,185.25,True
+268,2025-02-18,Bruno,Fone Bluetooth,Acessórios,Loja física,379.15,False
+269,2025-02-18,Diego,Smartphone Intermediário,Aparelhos,Loja física,1557.19,False
+270,2025-02-18,Ana,Capa e Película,Acessórios,WhatsApp,75.79,True
+271,2025-02-19,Carla,Capa e Película,Acessórios,WhatsApp,82.12,True
+272,2025-02-19,Bruno,Plano Pós-pago,Planos,Loja física,174.57,False
+273,2025-02-19,Ana,Internet Fibra,Internet,Telefone,147.73,True
+274,2025-02-19,Bruno,Internet Fibra,Internet,Loja física,134.33,False
+275,2025-02-19,Bruno,Plano Controle,Planos,WhatsApp,62.56,False
+276,2025-02-19,Carla,Plano Controle,Planos,Loja física,89.64,False
+277,2025-02-19,Carla,Plano Pós-pago,Planos,Loja física,247.53,True
+278,2025-02-19,Diego,Plano Controle,Planos,Loja física,81.98,False
+279,2025-02-20,Diego,Capa e Película,Acessórios,Loja física,43.45,False
+280,2025-02-20,Ana,Capa e Película,Acessórios,WhatsApp,77.07,False
+281,2025-02-20,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1997.57,False
+282,2025-02-20,Ana,Plano Pós-pago,Planos,Loja física,125.44,False
+283,2025-02-20,Elisa,Internet Fibra,Internet,Loja física,120.26,False
+284,2025-02-20,Bruno,Plano Controle,Planos,WhatsApp,85.96,True
+285,2025-02-20,Bruno,Plano Controle,Planos,WhatsApp,82.29,False
+286,2025-02-20,Elisa,Plano Pós-pago,Planos,Loja física,184.67,False
+287,2025-02-21,Ana,Capa e Película,Acessórios,Loja física,105.69,False
+288,2025-02-21,Ana,Plano Pós-pago,Planos,WhatsApp,159.83,False
+289,2025-02-22,Diego,Internet Fibra,Internet,Loja física,103.38,False
+290,2025-02-22,Elisa,Plano Pós-pago,Planos,Loja física,247.39,False
+291,2025-02-22,Carla,Plano Controle,Planos,Loja física,84.02,False
+292,2025-02-22,Ana,Fone Bluetooth,Acessórios,Loja física,334.29,True
+293,2025-02-22,Diego,Plano Controle,Planos,Loja física,71.48,False
+294,2025-02-22,Diego,Smartphone Intermediário,Aparelhos,Telefone,1633.81,False
+295,2025-02-24,Diego,Plano Pós-pago,Planos,Loja física,134.74,False
+296,2025-02-24,Bruno,Internet Fibra,Internet,Loja física,120.93,True
+297,2025-02-24,Elisa,Internet Fibra,Internet,Loja física,173.31,False
+298,2025-02-24,Elisa,Plano Controle,Planos,Loja física,86.95,False
+299,2025-02-25,Diego,Plano Controle,Planos,WhatsApp,69.58,True
+300,2025-02-25,Carla,Plano Controle,Planos,WhatsApp,85.53,False
+301,2025-02-25,Carla,Fone Bluetooth,Acessórios,WhatsApp,252.53,True
+302,2025-02-25,Ana,Plano Controle,Planos,WhatsApp,60.78,False
+303,2025-02-25,Elisa,Plano Pós-pago,Planos,Loja física,199.54,True
+304,2025-02-26,Carla,Capa e Película,Acessórios,WhatsApp,105.77,True
+305,2025-02-26,Diego,Fone Bluetooth,Acessórios,Loja física,303.93,True
+306,2025-02-26,Diego,Capa e Película,Acessórios,Loja física,54.46,False
+307,2025-02-27,Elisa,Internet Fibra,Internet,Loja física,109.92,True
+308,2025-02-27,Bruno,Plano Controle,Planos,WhatsApp,70.37,False
+309,2025-02-27,Elisa,Capa e Película,Acessórios,Loja física,90.7,False
+310,2025-02-27,Bruno,Plano Controle,Planos,Loja física,75.07,True
+311,2025-02-27,Ana,Fone Bluetooth,Acessórios,WhatsApp,316.09,False
+312,2025-02-27,Carla,Capa e Película,Acessórios,WhatsApp,42.17,True
+313,2025-02-27,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1989.26,False
+314,2025-02-27,Carla,Smartphone Intermediário,Aparelhos,Loja física,1559.7,False
+315,2025-02-27,Elisa,Internet Fibra,Internet,WhatsApp,123.78,True
+316,2025-02-27,Carla,Plano Controle,Planos,Loja física,66.11,False
+317,2025-02-27,Diego,Plano Pós-pago,Planos,WhatsApp,231.89,False
+318,2025-02-27,Bruno,Plano Controle,Planos,Loja física,69.56,False
+319,2025-02-27,Bruno,Plano Pós-pago,Planos,Loja física,157.72,False
+320,2025-02-27,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1442.73,True
+321,2025-02-27,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1747.44,False
+322,2025-02-27,Bruno,Internet Fibra,Internet,Loja física,175.61,False
+323,2025-02-28,Ana,Plano Pós-pago,Planos,Loja física,234.69,False
+324,2025-02-28,Carla,Internet Fibra,Internet,WhatsApp,134.46,False
+325,2025-02-28,Diego,Capa e Película,Acessórios,Loja física,71.95,False
+326,2025-02-28,Carla,Plano Controle,Planos,Loja física,75.12,False
+327,2025-02-28,Elisa,Plano Pós-pago,Planos,WhatsApp,135.44,False
+328,2025-02-28,Diego,Plano Pós-pago,Planos,Loja física,242.05,False
+329,2025-02-28,Carla,Plano Controle,Planos,Loja física,61.35,True
+330,2025-02-28,Carla,Plano Pós-pago,Planos,Loja física,198.8,False
+331,2025-03-01,Carla,Plano Pós-pago,Planos,Loja física,248.77,False
+332,2025-03-01,Bruno,Plano Pós-pago,Planos,WhatsApp,189.19,False
+333,2025-03-01,Elisa,Plano Pós-pago,Planos,Loja física,207.58,False
+334,2025-03-01,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1918.24,True
+335,2025-03-01,Elisa,Internet Fibra,Internet,WhatsApp,162.08,False
+336,2025-03-01,Carla,Capa e Película,Acessórios,Loja física,90.22,False
+337,2025-03-01,Ana,Capa e Película,Acessórios,WhatsApp,42.43,False
+338,2025-03-03,Ana,Plano Pós-pago,Planos,WhatsApp,173.34,False
+339,2025-03-03,Elisa,Fone Bluetooth,Acessórios,WhatsApp,118.58,True
+340,2025-03-03,Bruno,Plano Controle,Planos,WhatsApp,75.75,True
+341,2025-03-03,Elisa,Plano Controle,Planos,Loja física,70.62,False
+342,2025-03-03,Diego,Capa e Película,Acessórios,WhatsApp,88.71,True
+343,2025-03-03,Carla,Plano Controle,Planos,Loja física,89.18,True
+344,2025-03-03,Ana,Plano Pós-pago,Planos,WhatsApp,161.21,True
+345,2025-03-03,Diego,Fone Bluetooth,Acessórios,Loja física,136.46,False
+346,2025-03-04,Elisa,Plano Pós-pago,Planos,WhatsApp,244.09,False
+347,2025-03-04,Bruno,Plano Pós-pago,Planos,WhatsApp,165.02,False
+348,2025-03-04,Carla,Plano Controle,Planos,Loja física,76.15,False
+349,2025-03-04,Ana,Capa e Película,Acessórios,Loja física,86.85,True
+350,2025-03-04,Carla,Smartphone Premium,Aparelhos,Loja física,4208.96,False
+351,2025-03-04,Ana,Capa e Película,Acessórios,WhatsApp,40.31,False
+352,2025-03-04,Bruno,Fone Bluetooth,Acessórios,Telefone,363.42,False
+353,2025-03-04,Elisa,Plano Controle,Planos,Loja física,79.37,False
+354,2025-03-05,Diego,Internet Fibra,Internet,Telefone,173.05,True
+355,2025-03-05,Ana,Capa e Película,Acessórios,Telefone,119.67,False
+356,2025-03-05,Elisa,Internet Fibra,Internet,Telefone,174.07,False
+357,2025-03-05,Carla,Plano Controle,Planos,Loja física,89.48,True
+358,2025-03-05,Carla,Fone Bluetooth,Acessórios,Loja física,381.47,False
+359,2025-03-05,Ana,Internet Fibra,Internet,Loja física,112.99,False
+360,2025-03-05,Ana,Plano Controle,Planos,WhatsApp,83.71,False
+361,2025-03-05,Ana,Capa e Película,Acessórios,WhatsApp,111.66,False
+362,2025-03-05,Ana,Internet Fibra,Internet,WhatsApp,114.77,True
+363,2025-03-05,Bruno,Plano Pós-pago,Planos,Loja física,150.61,False
+364,2025-03-05,Bruno,Fone Bluetooth,Acessórios,WhatsApp,103.33,False
+365,2025-03-06,Ana,Smartphone Premium,Aparelhos,Loja física,5226.23,False
+366,2025-03-06,Elisa,Internet Fibra,Internet,WhatsApp,124.87,True
+367,2025-03-06,Bruno,Fone Bluetooth,Acessórios,Loja física,165.64,True
+368,2025-03-06,Diego,Plano Controle,Planos,Loja física,72.47,False
+369,2025-03-06,Carla,Internet Fibra,Internet,WhatsApp,117.46,True
+370,2025-03-06,Elisa,Capa e Película,Acessórios,Loja física,75.64,False
+371,2025-03-06,Carla,Plano Controle,Planos,Loja física,76.42,False
+372,2025-03-06,Ana,Smartphone Intermediário,Aparelhos,Loja física,1767.31,True
+373,2025-03-06,Carla,Plano Controle,Planos,Loja física,75.3,False
+374,2025-03-07,Ana,Internet Fibra,Internet,Loja física,164.54,False
+375,2025-03-07,Elisa,Plano Pós-pago,Planos,WhatsApp,195.17,True
+376,2025-03-07,Ana,Plano Pós-pago,Planos,Telefone,241.49,True
+377,2025-03-07,Ana,Fone Bluetooth,Acessórios,Loja física,330.59,False
+378,2025-03-08,Diego,Fone Bluetooth,Acessórios,Loja física,397.76,False
+379,2025-03-08,Elisa,Capa e Película,Acessórios,Loja física,94.52,False
+380,2025-03-08,Diego,Internet Fibra,Internet,Loja física,114.27,False
+381,2025-03-08,Diego,Internet Fibra,Internet,Loja física,100.27,True
+382,2025-03-08,Diego,Plano Pós-pago,Planos,Loja física,189.14,False
+383,2025-03-08,Bruno,Plano Controle,Planos,Loja física,88.11,False
+384,2025-03-08,Elisa,Plano Controle,Planos,Loja física,82.97,False
+385,2025-03-08,Ana,Plano Controle,Planos,Loja física,61.0,False
+386,2025-03-08,Ana,Capa e Película,Acessórios,WhatsApp,72.08,True
+387,2025-03-10,Carla,Plano Controle,Planos,Loja física,84.46,False
+388,2025-03-10,Carla,Plano Pós-pago,Planos,WhatsApp,161.68,True
+389,2025-03-10,Diego,Plano Controle,Planos,Loja física,69.01,True
+390,2025-03-10,Elisa,Fone Bluetooth,Acessórios,Telefone,287.7,False
+391,2025-03-10,Elisa,Internet Fibra,Internet,Telefone,153.7,False
+392,2025-03-10,Bruno,Plano Pós-pago,Planos,Loja física,168.93,False
+393,2025-03-10,Elisa,Internet Fibra,Internet,Loja física,156.6,False
+394,2025-03-10,Carla,Fone Bluetooth,Acessórios,Telefone,267.09,True
+395,2025-03-10,Ana,Plano Controle,Planos,Loja física,87.66,False
+396,2025-03-11,Diego,Plano Controle,Planos,Loja física,68.04,False
+397,2025-03-11,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1984.53,False
+398,2025-03-11,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1598.67,False
+399,2025-03-11,Elisa,Plano Controle,Planos,Telefone,63.51,False
+400,2025-03-11,Bruno,Internet Fibra,Internet,Loja física,116.35,False
+401,2025-03-11,Diego,Internet Fibra,Internet,Loja física,142.68,False
+402,2025-03-11,Carla,Plano Controle,Planos,Loja física,62.95,False
+403,2025-03-11,Elisa,Internet Fibra,Internet,Telefone,129.65,False
+404,2025-03-11,Ana,Smartphone Intermediário,Aparelhos,Loja física,1533.7,False
+405,2025-03-11,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1595.88,False
+406,2025-03-11,Carla,Capa e Película,Acessórios,WhatsApp,94.69,True
+407,2025-03-11,Elisa,Capa e Película,Acessórios,Loja física,79.15,True
+408,2025-03-11,Ana,Capa e Película,Acessórios,WhatsApp,78.97,False
+409,2025-03-12,Ana,Plano Controle,Planos,WhatsApp,88.35,False
+410,2025-03-12,Bruno,Capa e Película,Acessórios,WhatsApp,58.41,False
+411,2025-03-12,Carla,Plano Controle,Planos,Loja física,78.53,False
+412,2025-03-12,Carla,Smartphone Intermediário,Aparelhos,Loja física,1304.95,False
+413,2025-03-13,Carla,Plano Controle,Planos,Loja física,89.31,True
+414,2025-03-13,Diego,Capa e Película,Acessórios,WhatsApp,112.68,True
+415,2025-03-13,Ana,Plano Controle,Planos,Loja física,75.78,False
+416,2025-03-13,Bruno,Plano Pós-pago,Planos,Loja física,172.77,False
+417,2025-03-13,Ana,Fone Bluetooth,Acessórios,WhatsApp,354.26,False
+418,2025-03-13,Diego,Capa e Película,Acessórios,Loja física,70.24,False
+419,2025-03-13,Ana,Plano Controle,Planos,Loja física,74.99,False
+420,2025-03-14,Ana,Capa e Película,Acessórios,Loja física,43.3,True
+421,2025-03-14,Elisa,Capa e Película,Acessórios,Loja física,43.62,True
+422,2025-03-14,Elisa,Fone Bluetooth,Acessórios,Loja física,109.77,False
+423,2025-03-14,Elisa,Plano Pós-pago,Planos,Loja física,217.78,False
+424,2025-03-14,Ana,Plano Pós-pago,Planos,Loja física,151.25,False
+425,2025-03-14,Elisa,Plano Pós-pago,Planos,Loja física,218.22,True
+426,2025-03-14,Diego,Fone Bluetooth,Acessórios,Loja física,392.2,True
+427,2025-03-14,Elisa,Internet Fibra,Internet,Loja física,161.51,False
+428,2025-03-15,Diego,Plano Pós-pago,Planos,Loja física,155.52,False
+429,2025-03-15,Bruno,Internet Fibra,Internet,Telefone,134.54,False
+430,2025-03-15,Ana,Smartphone Premium,Aparelhos,Loja física,7191.22,False
+431,2025-03-15,Ana,Plano Controle,Planos,WhatsApp,79.01,False
+432,2025-03-17,Bruno,Plano Controle,Planos,Loja física,68.08,True
+433,2025-03-17,Carla,Plano Controle,Planos,Loja física,72.23,True
+434,2025-03-17,Ana,Plano Pós-pago,Planos,Loja física,162.17,False
+435,2025-03-17,Bruno,Plano Pós-pago,Planos,Loja física,237.14,False
+436,2025-03-17,Carla,Fone Bluetooth,Acessórios,Loja física,214.12,True
+437,2025-03-17,Carla,Plano Pós-pago,Planos,Loja física,176.5,False
+438,2025-03-17,Ana,Internet Fibra,Internet,Loja física,119.72,False
+439,2025-03-18,Ana,Smartphone Intermediário,Aparelhos,Loja física,1573.19,False
+440,2025-03-18,Carla,Plano Pós-pago,Planos,WhatsApp,162.83,True
+441,2025-03-18,Elisa,Capa e Película,Acessórios,Telefone,50.79,True
+442,2025-03-18,Ana,Fone Bluetooth,Acessórios,Loja física,389.27,False
+443,2025-03-18,Diego,Plano Pós-pago,Planos,Loja física,194.85,True
+444,2025-03-18,Elisa,Plano Pós-pago,Planos,Loja física,134.8,False
+445,2025-03-18,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1794.09,False
+446,2025-03-18,Diego,Internet Fibra,Internet,Loja física,123.3,False
+447,2025-03-18,Diego,Capa e Película,Acessórios,Loja física,79.84,False
+448,2025-03-19,Diego,Capa e Película,Acessórios,Loja física,119.16,False
+449,2025-03-19,Carla,Plano Pós-pago,Planos,Telefone,209.91,False
+450,2025-03-19,Bruno,Capa e Película,Acessórios,WhatsApp,82.85,False
+451,2025-03-19,Diego,Plano Controle,Planos,WhatsApp,70.64,False
+452,2025-03-19,Elisa,Plano Controle,Planos,WhatsApp,71.98,False
+453,2025-03-19,Carla,Fone Bluetooth,Acessórios,Loja física,177.52,False
+454,2025-03-19,Carla,Internet Fibra,Internet,Loja física,135.65,False
+455,2025-03-19,Carla,Capa e Película,Acessórios,Loja física,67.5,True
+456,2025-03-20,Bruno,Plano Controle,Planos,Telefone,63.47,False
+457,2025-03-20,Bruno,Plano Controle,Planos,Loja física,66.2,False
+458,2025-03-20,Carla,Internet Fibra,Internet,WhatsApp,125.5,True
+459,2025-03-20,Ana,Capa e Película,Acessórios,WhatsApp,91.74,False
+460,2025-03-20,Elisa,Plano Controle,Planos,Loja física,65.22,True
+461,2025-03-20,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1663.54,True
+462,2025-03-20,Carla,Smartphone Intermediário,Aparelhos,Loja física,1851.7,True
+463,2025-03-20,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1484.21,False
+464,2025-03-20,Ana,Capa e Película,Acessórios,Loja física,109.66,True
+465,2025-03-20,Carla,Plano Pós-pago,Planos,Loja física,232.13,False
+466,2025-03-20,Carla,Smartphone Intermediário,Aparelhos,Loja física,1827.3,True
+467,2025-03-20,Carla,Capa e Película,Acessórios,WhatsApp,96.38,True
+468,2025-03-21,Ana,Plano Controle,Planos,Loja física,65.48,False
+469,2025-03-21,Bruno,Internet Fibra,Internet,Loja física,130.69,True
+470,2025-03-21,Diego,Smartphone Intermediário,Aparelhos,Loja física,2198.91,False
+471,2025-03-21,Ana,Internet Fibra,Internet,Loja física,136.07,True
+472,2025-03-21,Ana,Plano Pós-pago,Planos,Loja física,225.97,False
+473,2025-03-21,Carla,Internet Fibra,Internet,WhatsApp,133.24,False
+474,2025-03-21,Ana,Internet Fibra,Internet,Loja física,160.87,True
+475,2025-03-22,Carla,Plano Pós-pago,Planos,Loja física,179.44,False
+476,2025-03-22,Carla,Capa e Película,Acessórios,Loja física,49.04,False
+477,2025-03-22,Bruno,Capa e Película,Acessórios,WhatsApp,43.23,False
+478,2025-03-22,Elisa,Internet Fibra,Internet,Loja física,166.4,False
+479,2025-03-22,Elisa,Plano Pós-pago,Planos,Loja física,165.31,False
+480,2025-03-22,Elisa,Internet Fibra,Internet,WhatsApp,118.95,False
+481,2025-03-22,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1868.49,True
+482,2025-03-24,Ana,Plano Controle,Planos,Loja física,68.42,False
+483,2025-03-24,Diego,Plano Pós-pago,Planos,Loja física,154.74,False
+484,2025-03-24,Diego,Fone Bluetooth,Acessórios,Loja física,388.73,False
+485,2025-03-24,Elisa,Fone Bluetooth,Acessórios,WhatsApp,137.97,False
+486,2025-03-24,Diego,Plano Controle,Planos,WhatsApp,82.83,False
+487,2025-03-24,Carla,Internet Fibra,Internet,Loja física,133.13,False
+488,2025-03-24,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1763.05,True
+489,2025-03-24,Bruno,Fone Bluetooth,Acessórios,Telefone,198.09,True
+490,2025-03-24,Diego,Capa e Película,Acessórios,WhatsApp,76.58,False
+491,2025-03-25,Ana,Plano Pós-pago,Planos,Loja física,148.31,False
+492,2025-03-25,Bruno,Plano Controle,Planos,WhatsApp,70.12,False
+493,2025-03-25,Carla,Smartphone Intermediário,Aparelhos,Loja física,1913.3,True
+494,2025-03-25,Diego,Plano Controle,Planos,Loja física,63.72,False
+495,2025-03-25,Ana,Internet Fibra,Internet,Telefone,116.18,False
+496,2025-03-25,Diego,Plano Controle,Planos,Loja física,87.97,True
+497,2025-03-25,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2112.42,True
+498,2025-03-25,Bruno,Plano Pós-pago,Planos,WhatsApp,150.43,False
+499,2025-03-25,Ana,Capa e Película,Acessórios,Loja física,50.52,True
+500,2025-03-26,Elisa,Capa e Película,Acessórios,Telefone,73.69,True
+501,2025-03-26,Bruno,Plano Controle,Planos,WhatsApp,63.06,True
+502,2025-03-26,Ana,Capa e Película,Acessórios,WhatsApp,100.15,True
+503,2025-03-26,Ana,Fone Bluetooth,Acessórios,Loja física,102.44,False
+504,2025-03-26,Diego,Internet Fibra,Internet,Loja física,112.1,False
+505,2025-03-26,Elisa,Smartphone Premium,Aparelhos,Loja física,4400.86,False
+506,2025-03-26,Bruno,Smartphone Intermediário,Aparelhos,Telefone,1582.05,True
+507,2025-03-27,Ana,Plano Pós-pago,Planos,Loja física,197.99,False
+508,2025-03-27,Diego,Capa e Película,Acessórios,WhatsApp,92.57,True
+509,2025-03-27,Carla,Internet Fibra,Internet,WhatsApp,123.63,True
+510,2025-03-27,Elisa,Capa e Película,Acessórios,Loja física,48.92,False
+511,2025-03-27,Carla,Smartphone Intermediário,Aparelhos,Telefone,2187.19,False
+512,2025-03-27,Elisa,Plano Controle,Planos,Loja física,70.95,False
+513,2025-03-27,Elisa,Capa e Película,Acessórios,WhatsApp,41.24,True
+514,2025-03-28,Diego,Plano Controle,Planos,Loja física,78.85,False
+515,2025-03-28,Diego,Plano Pós-pago,Planos,Loja física,189.74,False
+516,2025-03-28,Bruno,Plano Pós-pago,Planos,Loja física,146.41,False
+517,2025-03-28,Bruno,Internet Fibra,Internet,Loja física,166.75,False
+518,2025-03-28,Diego,Plano Controle,Planos,WhatsApp,85.38,True
+519,2025-03-28,Carla,Plano Controle,Planos,Loja física,78.25,True
+520,2025-03-28,Diego,Capa e Película,Acessórios,Loja física,96.53,False
+521,2025-03-28,Elisa,Plano Controle,Planos,Loja física,83.48,False
+522,2025-03-29,Ana,Plano Controle,Planos,WhatsApp,68.05,False
+523,2025-03-29,Ana,Capa e Película,Acessórios,WhatsApp,61.66,True
+524,2025-03-29,Carla,Capa e Película,Acessórios,Loja física,76.32,False
+525,2025-03-29,Carla,Internet Fibra,Internet,Loja física,120.4,True
+526,2025-03-29,Diego,Smartphone Intermediário,Aparelhos,Loja física,1756.94,True
+527,2025-03-29,Bruno,Capa e Película,Acessórios,Loja física,70.54,True
+528,2025-03-29,Elisa,Fone Bluetooth,Acessórios,Loja física,374.08,False
+529,2025-03-29,Bruno,Plano Pós-pago,Planos,Loja física,213.63,True
+530,2025-03-31,Elisa,Internet Fibra,Internet,Loja física,164.34,False
+531,2025-03-31,Ana,Fone Bluetooth,Acessórios,Loja física,184.59,False
+532,2025-03-31,Carla,Plano Pós-pago,Planos,Loja física,146.08,False
+533,2025-03-31,Carla,Plano Pós-pago,Planos,Loja física,196.91,False
+534,2025-03-31,Ana,Capa e Película,Acessórios,Telefone,100.74,True
+535,2025-03-31,Bruno,Plano Controle,Planos,Loja física,70.38,False
+536,2025-03-31,Elisa,Capa e Película,Acessórios,Loja física,92.48,False
+537,2025-03-31,Ana,Capa e Película,Acessórios,Loja física,58.95,False
+538,2025-03-31,Elisa,Plano Controle,Planos,WhatsApp,62.78,False
+539,2025-03-31,Carla,Capa e Película,Acessórios,WhatsApp,69.7,False
+540,2025-04-01,Ana,Plano Controle,Planos,Loja física,84.59,True
+541,2025-04-01,Carla,Smartphone Intermediário,Aparelhos,Telefone,1512.09,True
+542,2025-04-01,Elisa,Plano Pós-pago,Planos,WhatsApp,215.59,True
+543,2025-04-01,Ana,Plano Pós-pago,Planos,Loja física,221.38,False
+544,2025-04-01,Ana,Plano Controle,Planos,Loja física,72.19,False
+545,2025-04-01,Ana,Fone Bluetooth,Acessórios,Loja física,179.4,True
+546,2025-04-01,Diego,Plano Controle,Planos,WhatsApp,80.9,True
+547,2025-04-01,Bruno,Capa e Película,Acessórios,Loja física,59.76,False
+548,2025-04-01,Diego,Internet Fibra,Internet,Loja física,179.24,True
+549,2025-04-02,Bruno,Capa e Película,Acessórios,Loja física,104.21,True
+550,2025-04-02,Elisa,Plano Controle,Planos,Telefone,63.91,False
+551,2025-04-02,Carla,Plano Pós-pago,Planos,Loja física,195.69,True
+552,2025-04-02,Ana,Capa e Película,Acessórios,Loja física,112.1,False
+553,2025-04-02,Elisa,Plano Controle,Planos,WhatsApp,69.94,True
+554,2025-04-03,Ana,Internet Fibra,Internet,Loja física,165.72,False
+555,2025-04-03,Diego,Plano Controle,Planos,Loja física,66.43,True
+556,2025-04-03,Elisa,Plano Pós-pago,Planos,Loja física,200.48,True
+557,2025-04-03,Bruno,Plano Pós-pago,Planos,Loja física,127.92,True
+558,2025-04-03,Ana,Plano Controle,Planos,WhatsApp,75.76,False
+559,2025-04-03,Diego,Capa e Película,Acessórios,Telefone,102.45,False
+560,2025-04-03,Carla,Internet Fibra,Internet,Telefone,140.18,False
+561,2025-04-03,Bruno,Plano Controle,Planos,Loja física,86.86,False
+562,2025-04-03,Elisa,Plano Controle,Planos,Loja física,83.0,False
+563,2025-04-04,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,2124.53,True
+564,2025-04-04,Ana,Fone Bluetooth,Acessórios,WhatsApp,339.12,False
+565,2025-04-04,Elisa,Capa e Película,Acessórios,Loja física,87.3,False
+566,2025-04-04,Elisa,Capa e Película,Acessórios,Loja física,95.94,False
+567,2025-04-04,Carla,Smartphone Intermediário,Aparelhos,Loja física,2188.21,False
+568,2025-04-04,Bruno,Internet Fibra,Internet,Loja física,107.21,True
+569,2025-04-04,Carla,Plano Controle,Planos,Loja física,87.53,True
+570,2025-04-04,Diego,Plano Controle,Planos,Telefone,85.32,True
+571,2025-04-04,Carla,Plano Controle,Planos,Telefone,83.22,False
+572,2025-04-05,Elisa,Capa e Película,Acessórios,Loja física,115.25,False
+573,2025-04-05,Bruno,Plano Controle,Planos,Loja física,64.72,False
+574,2025-04-05,Elisa,Capa e Película,Acessórios,Loja física,53.84,False
+575,2025-04-05,Elisa,Capa e Película,Acessórios,WhatsApp,57.76,False
+576,2025-04-05,Bruno,Plano Controle,Planos,WhatsApp,63.81,False
+577,2025-04-05,Elisa,Fone Bluetooth,Acessórios,Loja física,398.18,False
+578,2025-04-05,Carla,Plano Controle,Planos,Telefone,89.02,True
+579,2025-04-07,Diego,Plano Controle,Planos,Loja física,89.46,True
+580,2025-04-07,Ana,Capa e Película,Acessórios,WhatsApp,91.03,False
+581,2025-04-08,Bruno,Internet Fibra,Internet,Loja física,105.41,True
+582,2025-04-08,Ana,Plano Controle,Planos,Loja física,81.97,False
+583,2025-04-08,Carla,Capa e Película,Acessórios,Loja física,83.58,True
+584,2025-04-08,Elisa,Internet Fibra,Internet,WhatsApp,154.96,True
+585,2025-04-08,Elisa,Plano Controle,Planos,Loja física,69.55,False
+586,2025-04-09,Diego,Plano Pós-pago,Planos,Loja física,236.75,True
+587,2025-04-09,Carla,Smartphone Intermediário,Aparelhos,Loja física,1326.89,False
+588,2025-04-09,Elisa,Plano Controle,Planos,Loja física,63.03,True
+589,2025-04-09,Diego,Plano Controle,Planos,WhatsApp,81.89,True
+590,2025-04-09,Ana,Plano Pós-pago,Planos,Loja física,194.32,False
+591,2025-04-09,Bruno,Plano Controle,Planos,Loja física,68.83,False
+592,2025-04-09,Ana,Smartphone Intermediário,Aparelhos,Loja física,1452.75,True
+593,2025-04-09,Elisa,Plano Controle,Planos,Loja física,71.91,False
+594,2025-04-09,Ana,Smartphone Premium,Aparelhos,Loja física,4738.52,False
+595,2025-04-10,Carla,Plano Pós-pago,Planos,Loja física,180.45,True
+596,2025-04-10,Ana,Plano Pós-pago,Planos,WhatsApp,206.76,True
+597,2025-04-10,Carla,Plano Pós-pago,Planos,Telefone,196.65,False
+598,2025-04-10,Elisa,Capa e Película,Acessórios,Loja física,82.74,False
+599,2025-04-10,Elisa,Internet Fibra,Internet,Loja física,106.31,False
+600,2025-04-10,Carla,Capa e Película,Acessórios,Telefone,103.94,False
+601,2025-04-10,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1454.59,False
+602,2025-04-10,Elisa,Fone Bluetooth,Acessórios,Loja física,226.91,False
+603,2025-04-12,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2118.72,False
+604,2025-04-12,Bruno,Plano Controle,Planos,Loja física,69.77,True
+605,2025-04-12,Elisa,Internet Fibra,Internet,WhatsApp,149.83,False
+606,2025-04-12,Bruno,Plano Pós-pago,Planos,Loja física,196.42,False
+607,2025-04-12,Elisa,Fone Bluetooth,Acessórios,Loja física,130.2,True
+608,2025-04-12,Bruno,Internet Fibra,Internet,Loja física,130.63,False
+609,2025-04-12,Ana,Smartphone Intermediário,Aparelhos,Loja física,1428.47,False
+610,2025-04-12,Ana,Capa e Película,Acessórios,WhatsApp,66.42,True
+611,2025-04-12,Elisa,Capa e Película,Acessórios,WhatsApp,41.52,False
+612,2025-04-12,Bruno,Plano Pós-pago,Planos,Loja física,210.49,True
+613,2025-04-12,Ana,Capa e Película,Acessórios,Telefone,75.35,False
+614,2025-04-14,Ana,Smartphone Intermediário,Aparelhos,Loja física,2040.57,False
+615,2025-04-14,Elisa,Capa e Película,Acessórios,WhatsApp,81.12,True
+616,2025-04-14,Carla,Plano Pós-pago,Planos,Loja física,230.66,False
+617,2025-04-14,Ana,Plano Controle,Planos,WhatsApp,85.1,True
+618,2025-04-14,Elisa,Internet Fibra,Internet,WhatsApp,121.91,False
+619,2025-04-14,Carla,Internet Fibra,Internet,Loja física,102.44,False
+620,2025-04-14,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1827.19,True
+621,2025-04-15,Elisa,Plano Controle,Planos,WhatsApp,80.66,True
+622,2025-04-15,Ana,Plano Pós-pago,Planos,Loja física,245.43,False
+623,2025-04-15,Diego,Smartphone Intermediário,Aparelhos,Loja física,1667.56,True
+624,2025-04-15,Diego,Capa e Película,Acessórios,Loja física,112.82,False
+625,2025-04-15,Ana,Smartphone Intermediário,Aparelhos,Loja física,2023.58,True
+626,2025-04-15,Diego,Fone Bluetooth,Acessórios,Loja física,212.84,True
+627,2025-04-15,Carla,Plano Controle,Planos,WhatsApp,84.72,False
+628,2025-04-15,Carla,Plano Controle,Planos,WhatsApp,85.29,False
+629,2025-04-15,Carla,Smartphone Intermediário,Aparelhos,Loja física,1396.29,True
+630,2025-04-15,Diego,Fone Bluetooth,Acessórios,WhatsApp,178.24,False
+631,2025-04-16,Diego,Plano Controle,Planos,WhatsApp,84.15,False
+632,2025-04-16,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1948.15,False
+633,2025-04-16,Bruno,Fone Bluetooth,Acessórios,Loja física,216.38,True
+634,2025-04-16,Carla,Capa e Película,Acessórios,Loja física,98.02,True
+635,2025-04-16,Diego,Internet Fibra,Internet,Telefone,153.74,False
+636,2025-04-16,Elisa,Capa e Película,Acessórios,WhatsApp,54.39,True
+637,2025-04-16,Bruno,Plano Controle,Planos,WhatsApp,82.88,True
+638,2025-04-16,Bruno,Smartphone Premium,Aparelhos,Loja física,5420.13,False
+639,2025-04-16,Diego,Plano Pós-pago,Planos,Loja física,153.86,True
+640,2025-04-17,Carla,Capa e Película,Acessórios,WhatsApp,86.59,False
+641,2025-04-17,Elisa,Plano Controle,Planos,Loja física,86.01,False
+642,2025-04-17,Ana,Plano Pós-pago,Planos,WhatsApp,137.85,True
+643,2025-04-17,Carla,Plano Pós-pago,Planos,Telefone,179.47,True
+644,2025-04-17,Diego,Capa e Película,Acessórios,Loja física,90.38,True
+645,2025-04-17,Ana,Smartphone Intermediário,Aparelhos,Loja física,1984.07,True
+646,2025-04-18,Ana,Capa e Película,Acessórios,Loja física,90.58,False
+647,2025-04-18,Bruno,Fone Bluetooth,Acessórios,Loja física,159.72,False
+648,2025-04-18,Bruno,Plano Controle,Planos,WhatsApp,65.71,False
+649,2025-04-18,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1608.91,True
+650,2025-04-18,Carla,Plano Pós-pago,Planos,Loja física,227.09,True
+651,2025-04-18,Diego,Plano Pós-pago,Planos,Loja física,163.91,False
+652,2025-04-18,Bruno,Fone Bluetooth,Acessórios,Telefone,207.68,True
+653,2025-04-18,Elisa,Fone Bluetooth,Acessórios,Loja física,168.43,False
+654,2025-04-19,Diego,Plano Controle,Planos,Loja física,65.06,False
+655,2025-04-19,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1529.21,False
+656,2025-04-19,Elisa,Plano Controle,Planos,WhatsApp,79.6,True
+657,2025-04-19,Bruno,Smartphone Premium,Aparelhos,Loja física,6188.13,False
+658,2025-04-21,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1895.23,True
+659,2025-04-21,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1393.42,False
+660,2025-04-21,Ana,Plano Controle,Planos,Loja física,65.95,True
+661,2025-04-21,Carla,Plano Controle,Planos,Loja física,81.09,True
+662,2025-04-21,Carla,Plano Controle,Planos,Loja física,87.98,True
+663,2025-04-21,Diego,Plano Controle,Planos,Telefone,85.05,False
+664,2025-04-21,Ana,Plano Controle,Planos,Loja física,81.7,True
+665,2025-04-21,Ana,Plano Controle,Planos,Telefone,68.87,False
+666,2025-04-21,Ana,Plano Controle,Planos,Loja física,68.71,False
+667,2025-04-21,Diego,Plano Pós-pago,Planos,Loja física,218.56,True
+668,2025-04-22,Diego,Capa e Película,Acessórios,Loja física,68.5,False
+669,2025-04-22,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2032.47,True
+670,2025-04-22,Elisa,Plano Pós-pago,Planos,Loja física,170.13,False
+671,2025-04-22,Diego,Capa e Película,Acessórios,WhatsApp,48.94,False
+672,2025-04-22,Elisa,Plano Controle,Planos,Loja física,72.47,False
+673,2025-04-22,Diego,Capa e Película,Acessórios,Loja física,70.28,False
+674,2025-04-22,Diego,Plano Controle,Planos,WhatsApp,89.19,True
+675,2025-04-22,Ana,Fone Bluetooth,Acessórios,Loja física,113.69,True
+676,2025-04-22,Diego,Plano Pós-pago,Planos,WhatsApp,219.77,False
+677,2025-04-22,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1603.47,False
+678,2025-04-22,Ana,Capa e Película,Acessórios,WhatsApp,59.79,True
+679,2025-04-23,Carla,Capa e Película,Acessórios,Telefone,44.27,False
+680,2025-04-23,Elisa,Plano Controle,Planos,WhatsApp,86.07,True
+681,2025-04-23,Bruno,Internet Fibra,Internet,Telefone,104.02,True
+682,2025-04-23,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1712.19,False
+683,2025-04-23,Elisa,Internet Fibra,Internet,Loja física,109.49,False
+684,2025-04-23,Ana,Smartphone Intermediário,Aparelhos,Loja física,1800.42,True
+685,2025-04-24,Carla,Plano Controle,Planos,Loja física,69.13,False
+686,2025-04-24,Diego,Plano Controle,Planos,Telefone,70.89,True
+687,2025-04-24,Carla,Plano Controle,Planos,Loja física,78.58,False
+688,2025-04-24,Diego,Smartphone Intermediário,Aparelhos,Loja física,1982.39,True
+689,2025-04-24,Elisa,Plano Pós-pago,Planos,Telefone,157.95,False
+690,2025-04-25,Ana,Plano Controle,Planos,WhatsApp,81.64,True
+691,2025-04-25,Ana,Smartphone Intermediário,Aparelhos,Telefone,1652.61,False
+692,2025-04-25,Diego,Capa e Película,Acessórios,Loja física,73.06,False
+693,2025-04-25,Carla,Capa e Película,Acessórios,WhatsApp,75.94,False
+694,2025-04-25,Ana,Fone Bluetooth,Acessórios,Loja física,259.01,True
+695,2025-04-25,Elisa,Fone Bluetooth,Acessórios,Loja física,252.4,False
+696,2025-04-25,Carla,Plano Controle,Planos,WhatsApp,63.84,False
+697,2025-04-26,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1645.2,False
+698,2025-04-26,Diego,Fone Bluetooth,Acessórios,Loja física,388.98,False
+699,2025-04-26,Ana,Internet Fibra,Internet,Loja física,155.99,False
+700,2025-04-26,Diego,Plano Pós-pago,Planos,WhatsApp,212.53,False
+701,2025-04-26,Ana,Smartphone Intermediário,Aparelhos,Loja física,1560.52,True
+702,2025-04-26,Elisa,Smartphone Premium,Aparelhos,WhatsApp,7832.31,False
+703,2025-04-26,Bruno,Capa e Película,Acessórios,Loja física,68.08,False
+704,2025-04-28,Diego,Plano Pós-pago,Planos,WhatsApp,157.16,False
+705,2025-04-28,Carla,Capa e Película,Acessórios,Loja física,51.53,False
+706,2025-04-28,Diego,Plano Controle,Planos,Loja física,68.59,True
+707,2025-04-28,Diego,Capa e Película,Acessórios,Loja física,100.19,True
+708,2025-04-29,Ana,Capa e Película,Acessórios,WhatsApp,99.06,False
+709,2025-04-29,Carla,Capa e Película,Acessórios,Loja física,102.64,False
+710,2025-04-29,Diego,Plano Pós-pago,Planos,Telefone,170.37,False
+711,2025-04-29,Bruno,Fone Bluetooth,Acessórios,Loja física,103.79,True
+712,2025-04-29,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,2045.99,False
+713,2025-04-29,Diego,Capa e Película,Acessórios,WhatsApp,83.63,False
+714,2025-04-30,Ana,Plano Pós-pago,Planos,WhatsApp,144.3,True
+715,2025-04-30,Bruno,Internet Fibra,Internet,Loja física,144.52,True
+716,2025-04-30,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1937.72,True
+717,2025-04-30,Bruno,Plano Controle,Planos,Loja física,87.96,False
+718,2025-04-30,Carla,Smartphone Premium,Aparelhos,Loja física,5431.34,False
+719,2025-04-30,Ana,Plano Pós-pago,Planos,Loja física,128.85,False
+720,2025-04-30,Carla,Plano Pós-pago,Planos,Loja física,148.75,True
+721,2025-04-30,Bruno,Plano Pós-pago,Planos,Loja física,217.84,False
+722,2025-04-30,Elisa,Fone Bluetooth,Acessórios,Telefone,102.54,False
+723,2025-05-01,Elisa,Internet Fibra,Internet,Loja física,149.68,False
+724,2025-05-02,Elisa,Fone Bluetooth,Acessórios,Loja física,261.97,True
+725,2025-05-02,Elisa,Capa e Película,Acessórios,Loja física,104.13,False
+726,2025-05-02,Elisa,Plano Controle,Planos,Loja física,75.41,False
+727,2025-05-02,Elisa,Plano Controle,Planos,Loja física,60.21,True
+728,2025-05-02,Diego,Smartphone Premium,Aparelhos,WhatsApp,5695.84,True
+729,2025-05-02,Diego,Internet Fibra,Internet,Telefone,162.01,False
+730,2025-05-02,Diego,Fone Bluetooth,Acessórios,Loja física,237.67,True
+731,2025-05-02,Ana,Plano Controle,Planos,WhatsApp,76.73,False
+732,2025-05-02,Bruno,Plano Controle,Planos,Loja física,78.9,False
+733,2025-05-03,Diego,Plano Controle,Planos,Loja física,79.23,False
+734,2025-05-03,Carla,Capa e Película,Acessórios,WhatsApp,45.71,False
+735,2025-05-03,Diego,Plano Controle,Planos,Loja física,62.59,False
+736,2025-05-03,Bruno,Internet Fibra,Internet,WhatsApp,137.91,False
+737,2025-05-03,Bruno,Plano Controle,Planos,WhatsApp,76.36,False
+738,2025-05-03,Diego,Plano Controle,Planos,Telefone,83.84,False
+739,2025-05-03,Elisa,Plano Pós-pago,Planos,Loja física,192.15,True
+740,2025-05-05,Elisa,Internet Fibra,Internet,Loja física,159.85,False
+741,2025-05-05,Bruno,Plano Pós-pago,Planos,Loja física,186.62,True
+742,2025-05-05,Elisa,Plano Controle,Planos,Loja física,65.43,False
+743,2025-05-05,Elisa,Capa e Película,Acessórios,Telefone,119.45,False
+744,2025-05-05,Bruno,Internet Fibra,Internet,Loja física,107.85,False
+745,2025-05-05,Bruno,Internet Fibra,Internet,Loja física,152.43,True
+746,2025-05-05,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1704.58,False
+747,2025-05-05,Carla,Plano Pós-pago,Planos,Loja física,167.37,True
+748,2025-05-05,Ana,Internet Fibra,Internet,Loja física,117.71,False
+749,2025-05-05,Elisa,Internet Fibra,Internet,Loja física,158.63,False
+750,2025-05-05,Bruno,Internet Fibra,Internet,Loja física,144.12,True
+751,2025-05-05,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1425.0,False
+752,2025-05-05,Elisa,Plano Pós-pago,Planos,Loja física,129.79,True
+753,2025-05-05,Ana,Internet Fibra,Internet,Loja física,132.4,False
+754,2025-05-05,Carla,Capa e Película,Acessórios,Loja física,119.8,False
+755,2025-05-06,Bruno,Capa e Película,Acessórios,Loja física,101.67,False
+756,2025-05-06,Carla,Plano Pós-pago,Planos,Loja física,171.57,False
+757,2025-05-06,Elisa,Smartphone Premium,Aparelhos,WhatsApp,6455.14,True
+758,2025-05-06,Carla,Internet Fibra,Internet,Loja física,175.89,False
+759,2025-05-06,Diego,Fone Bluetooth,Acessórios,Loja física,207.54,True
+760,2025-05-06,Ana,Internet Fibra,Internet,Loja física,103.41,True
+761,2025-05-06,Bruno,Capa e Película,Acessórios,Loja física,76.27,True
+762,2025-05-06,Bruno,Fone Bluetooth,Acessórios,WhatsApp,256.31,False
+763,2025-05-06,Bruno,Capa e Película,Acessórios,Loja física,53.81,False
+764,2025-05-06,Diego,Plano Pós-pago,Planos,WhatsApp,187.16,False
+765,2025-05-07,Elisa,Plano Pós-pago,Planos,Loja física,182.66,False
+766,2025-05-07,Ana,Internet Fibra,Internet,Loja física,106.16,False
+767,2025-05-07,Ana,Plano Controle,Planos,Loja física,81.51,True
+768,2025-05-07,Elisa,Plano Controle,Planos,WhatsApp,74.44,False
+769,2025-05-07,Ana,Plano Controle,Planos,WhatsApp,60.66,True
+770,2025-05-07,Ana,Smartphone Intermediário,Aparelhos,Loja física,1334.27,False
+771,2025-05-07,Bruno,Plano Controle,Planos,Loja física,88.74,False
+772,2025-05-07,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1894.57,True
+773,2025-05-07,Carla,Plano Controle,Planos,Telefone,86.01,True
+774,2025-05-07,Carla,Capa e Película,Acessórios,WhatsApp,105.54,True
+775,2025-05-07,Bruno,Smartphone Premium,Aparelhos,WhatsApp,5369.69,False
+776,2025-05-07,Ana,Smartphone Intermediário,Aparelhos,Loja física,1396.71,True
+777,2025-05-07,Carla,Capa e Película,Acessórios,Loja física,51.86,True
+778,2025-05-07,Carla,Internet Fibra,Internet,Loja física,162.7,False
+779,2025-05-08,Carla,Plano Controle,Planos,Loja física,78.09,False
+780,2025-05-08,Diego,Capa e Película,Acessórios,Loja física,81.66,False
+781,2025-05-08,Carla,Plano Controle,Planos,Loja física,84.06,False
+782,2025-05-08,Carla,Plano Pós-pago,Planos,WhatsApp,218.99,False
+783,2025-05-08,Ana,Plano Controle,Planos,Loja física,66.97,False
+784,2025-05-08,Elisa,Plano Pós-pago,Planos,Loja física,144.56,False
+785,2025-05-08,Carla,Capa e Película,Acessórios,Loja física,40.48,False
+786,2025-05-08,Bruno,Smartphone Premium,Aparelhos,Loja física,4618.11,False
+787,2025-05-09,Bruno,Internet Fibra,Internet,Loja física,154.44,False
+788,2025-05-09,Diego,Plano Pós-pago,Planos,Loja física,168.12,False
+789,2025-05-09,Bruno,Plano Controle,Planos,Loja física,81.15,False
+790,2025-05-09,Diego,Capa e Película,Acessórios,WhatsApp,75.63,False
+791,2025-05-09,Ana,Plano Controle,Planos,Loja física,70.14,False
+792,2025-05-09,Diego,Capa e Película,Acessórios,Loja física,117.07,True
+793,2025-05-09,Ana,Plano Controle,Planos,Telefone,73.05,True
+794,2025-05-09,Ana,Plano Controle,Planos,Loja física,71.52,False
+795,2025-05-09,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1836.73,False
+796,2025-05-09,Diego,Capa e Película,Acessórios,Loja física,56.04,False
+797,2025-05-10,Bruno,Capa e Película,Acessórios,Loja física,87.86,False
+798,2025-05-10,Ana,Plano Controle,Planos,Loja física,67.17,True
+799,2025-05-10,Elisa,Plano Controle,Planos,WhatsApp,70.58,False
+800,2025-05-10,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1360.76,True
+801,2025-05-10,Elisa,Plano Pós-pago,Planos,Telefone,165.24,False
+802,2025-05-10,Carla,Plano Pós-pago,Planos,Loja física,240.85,False
+803,2025-05-10,Bruno,Plano Controle,Planos,Loja física,62.16,True
+804,2025-05-10,Elisa,Fone Bluetooth,Acessórios,Telefone,362.73,False
+805,2025-05-10,Diego,Smartphone Intermediário,Aparelhos,Telefone,1805.85,False
+806,2025-05-10,Elisa,Capa e Película,Acessórios,Loja física,76.76,False
+807,2025-05-10,Ana,Plano Controle,Planos,Loja física,79.0,False
+808,2025-05-10,Ana,Smartphone Premium,Aparelhos,Loja física,7820.78,False
+809,2025-05-10,Elisa,Plano Controle,Planos,Loja física,62.78,False
+810,2025-05-10,Ana,Capa e Película,Acessórios,Telefone,78.02,False
+811,2025-05-10,Bruno,Capa e Película,Acessórios,Telefone,94.55,False
+812,2025-05-10,Ana,Internet Fibra,Internet,WhatsApp,169.81,True
+813,2025-05-10,Bruno,Plano Controle,Planos,Loja física,64.67,True
+814,2025-05-12,Carla,Smartphone Premium,Aparelhos,WhatsApp,6164.9,True
+815,2025-05-12,Carla,Internet Fibra,Internet,Loja física,178.82,False
+816,2025-05-12,Carla,Capa e Película,Acessórios,Telefone,113.18,True
+817,2025-05-12,Carla,Plano Controle,Planos,Loja física,83.97,False
+818,2025-05-12,Carla,Internet Fibra,Internet,Loja física,154.9,True
+819,2025-05-12,Diego,Fone Bluetooth,Acessórios,Loja física,306.66,True
+820,2025-05-12,Carla,Plano Controle,Planos,Loja física,78.37,True
+821,2025-05-12,Ana,Internet Fibra,Internet,Loja física,149.04,False
+822,2025-05-12,Ana,Internet Fibra,Internet,WhatsApp,129.77,False
+823,2025-05-12,Ana,Plano Pós-pago,Planos,Loja física,194.86,True
+824,2025-05-12,Bruno,Plano Controle,Planos,Loja física,72.96,False
+825,2025-05-12,Elisa,Plano Controle,Planos,Loja física,84.16,True
+826,2025-05-12,Elisa,Internet Fibra,Internet,WhatsApp,141.35,False
+827,2025-05-12,Bruno,Capa e Película,Acessórios,Loja física,85.33,False
+828,2025-05-12,Ana,Smartphone Premium,Aparelhos,WhatsApp,5905.16,False
+829,2025-05-13,Bruno,Internet Fibra,Internet,Loja física,144.82,False
+830,2025-05-13,Ana,Plano Controle,Planos,Loja física,86.01,False
+831,2025-05-13,Carla,Plano Controle,Planos,Loja física,65.23,False
+832,2025-05-13,Diego,Plano Pós-pago,Planos,Loja física,215.74,False
+833,2025-05-13,Bruno,Plano Pós-pago,Planos,Loja física,138.82,True
+834,2025-05-13,Bruno,Capa e Película,Acessórios,Loja física,85.63,False
+835,2025-05-13,Ana,Plano Controle,Planos,Loja física,69.5,True
+836,2025-05-13,Diego,Plano Pós-pago,Planos,Loja física,177.83,False
+837,2025-05-14,Bruno,Fone Bluetooth,Acessórios,Loja física,106.83,False
+838,2025-05-14,Elisa,Smartphone Premium,Aparelhos,WhatsApp,4319.26,True
+839,2025-05-14,Ana,Plano Controle,Planos,WhatsApp,76.44,True
+840,2025-05-14,Diego,Plano Pós-pago,Planos,Loja física,154.11,True
+841,2025-05-14,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1521.66,True
+842,2025-05-14,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1324.71,False
+843,2025-05-14,Bruno,Capa e Película,Acessórios,Loja física,117.9,False
+844,2025-05-15,Carla,Plano Pós-pago,Planos,Telefone,210.68,True
+845,2025-05-15,Carla,Smartphone Intermediário,Aparelhos,Loja física,1806.59,False
+846,2025-05-15,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1784.7,False
+847,2025-05-15,Bruno,Internet Fibra,Internet,Loja física,124.28,True
+848,2025-05-15,Elisa,Capa e Película,Acessórios,Loja física,77.44,True
+849,2025-05-15,Elisa,Fone Bluetooth,Acessórios,Loja física,102.64,False
+850,2025-05-15,Ana,Plano Pós-pago,Planos,Loja física,168.56,False
+851,2025-05-15,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1962.41,False
+852,2025-05-15,Bruno,Plano Pós-pago,Planos,Loja física,151.13,False
+853,2025-05-15,Elisa,Capa e Película,Acessórios,WhatsApp,62.67,False
+854,2025-05-15,Bruno,Capa e Película,Acessórios,WhatsApp,54.49,True
+855,2025-05-15,Carla,Smartphone Intermediário,Aparelhos,Loja física,1859.48,True
+856,2025-05-15,Ana,Plano Controle,Planos,Loja física,65.57,True
+857,2025-05-15,Diego,Plano Pós-pago,Planos,WhatsApp,150.26,True
+858,2025-05-16,Diego,Plano Pós-pago,Planos,Telefone,180.27,False
+859,2025-05-16,Elisa,Plano Pós-pago,Planos,Telefone,127.27,False
+860,2025-05-16,Carla,Plano Controle,Planos,Loja física,85.24,False
+861,2025-05-16,Ana,Capa e Película,Acessórios,WhatsApp,59.82,False
+862,2025-05-16,Diego,Internet Fibra,Internet,Loja física,136.86,False
+863,2025-05-16,Elisa,Internet Fibra,Internet,Loja física,154.51,True
+864,2025-05-16,Carla,Plano Pós-pago,Planos,Loja física,241.85,False
+865,2025-05-17,Carla,Plano Controle,Planos,Loja física,86.62,False
+866,2025-05-17,Ana,Plano Controle,Planos,Loja física,69.73,True
+867,2025-05-17,Ana,Plano Pós-pago,Planos,WhatsApp,121.15,True
+868,2025-05-17,Carla,Capa e Película,Acessórios,Loja física,69.61,True
+869,2025-05-17,Ana,Plano Controle,Planos,Loja física,87.92,False
+870,2025-05-17,Ana,Smartphone Intermediário,Aparelhos,Loja física,1930.2,False
+871,2025-05-17,Ana,Plano Controle,Planos,Telefone,83.65,False
+872,2025-05-17,Carla,Capa e Película,Acessórios,Loja física,95.04,False
+873,2025-05-17,Elisa,Plano Controle,Planos,Loja física,73.12,True
+874,2025-05-17,Ana,Capa e Película,Acessórios,Loja física,67.71,False
+875,2025-05-19,Carla,Fone Bluetooth,Acessórios,Loja física,146.41,True
+876,2025-05-19,Bruno,Plano Pós-pago,Planos,Loja física,202.93,False
+877,2025-05-19,Ana,Plano Controle,Planos,WhatsApp,83.27,True
+878,2025-05-19,Diego,Capa e Película,Acessórios,Loja física,70.9,False
+879,2025-05-19,Carla,Internet Fibra,Internet,Loja física,125.8,False
+880,2025-05-19,Carla,Plano Controle,Planos,Loja física,85.05,True
+881,2025-05-19,Ana,Capa e Película,Acessórios,Loja física,47.8,False
+882,2025-05-19,Diego,Capa e Película,Acessórios,Loja física,96.01,True
+883,2025-05-19,Carla,Plano Pós-pago,Planos,Loja física,240.92,True
+884,2025-05-20,Elisa,Internet Fibra,Internet,Loja física,164.07,True
+885,2025-05-20,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1631.16,False
+886,2025-05-20,Bruno,Capa e Película,Acessórios,Loja física,45.53,True
+887,2025-05-20,Elisa,Fone Bluetooth,Acessórios,Loja física,317.45,False
+888,2025-05-20,Carla,Plano Controle,Planos,Loja física,78.75,True
+889,2025-05-20,Bruno,Capa e Película,Acessórios,Loja física,90.99,False
+890,2025-05-20,Diego,Internet Fibra,Internet,WhatsApp,113.33,True
+891,2025-05-20,Bruno,Plano Pós-pago,Planos,Loja física,249.79,False
+892,2025-05-20,Bruno,Plano Pós-pago,Planos,Telefone,162.2,False
+893,2025-05-20,Carla,Capa e Película,Acessórios,WhatsApp,88.57,False
+894,2025-05-20,Diego,Plano Controle,Planos,Telefone,67.61,False
+895,2025-05-20,Bruno,Internet Fibra,Internet,WhatsApp,178.63,False
+896,2025-05-20,Elisa,Internet Fibra,Internet,Loja física,124.02,True
+897,2025-05-20,Ana,Capa e Película,Acessórios,WhatsApp,95.08,True
+898,2025-05-20,Carla,Smartphone Intermediário,Aparelhos,Telefone,1438.24,True
+899,2025-05-20,Ana,Plano Pós-pago,Planos,Loja física,195.67,True
+900,2025-05-20,Ana,Capa e Película,Acessórios,Loja física,113.33,False
+901,2025-05-21,Elisa,Plano Controle,Planos,WhatsApp,77.28,False
+902,2025-05-21,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1817.66,True
+903,2025-05-21,Diego,Plano Controle,Planos,Loja física,84.5,False
+904,2025-05-21,Elisa,Capa e Película,Acessórios,Loja física,92.12,False
+905,2025-05-21,Diego,Plano Controle,Planos,Loja física,69.13,True
+906,2025-05-21,Ana,Internet Fibra,Internet,Loja física,117.65,True
+907,2025-05-21,Bruno,Capa e Película,Acessórios,Loja física,87.51,False
+908,2025-05-21,Bruno,Plano Controle,Planos,Loja física,63.96,True
+909,2025-05-21,Ana,Smartphone Intermediário,Aparelhos,Loja física,1375.57,False
+910,2025-05-22,Ana,Capa e Película,Acessórios,Loja física,84.64,False
+911,2025-05-22,Ana,Smartphone Intermediário,Aparelhos,Loja física,1961.1,True
+912,2025-05-22,Diego,Plano Controle,Planos,Loja física,87.71,True
+913,2025-05-22,Carla,Smartphone Premium,Aparelhos,Loja física,5281.95,False
+914,2025-05-23,Carla,Fone Bluetooth,Acessórios,Telefone,232.56,True
+915,2025-05-23,Elisa,Plano Controle,Planos,Loja física,71.2,False
+916,2025-05-23,Ana,Capa e Película,Acessórios,Loja física,115.82,False
+917,2025-05-23,Elisa,Capa e Película,Acessórios,Loja física,95.4,True
+918,2025-05-23,Ana,Internet Fibra,Internet,Loja física,143.03,True
+919,2025-05-23,Bruno,Internet Fibra,Internet,Loja física,158.38,True
+920,2025-05-23,Ana,Capa e Película,Acessórios,Loja física,92.98,True
+921,2025-05-23,Bruno,Plano Controle,Planos,WhatsApp,78.53,True
+922,2025-05-23,Ana,Smartphone Intermediário,Aparelhos,Loja física,1543.18,False
+923,2025-05-23,Elisa,Smartphone Premium,Aparelhos,Loja física,7468.64,False
+924,2025-05-23,Bruno,Plano Controle,Planos,Telefone,62.98,True
+925,2025-05-23,Carla,Capa e Película,Acessórios,Loja física,79.95,False
+926,2025-05-23,Ana,Fone Bluetooth,Acessórios,Loja física,258.72,True
+927,2025-05-24,Ana,Plano Pós-pago,Planos,Loja física,165.74,False
+928,2025-05-24,Elisa,Plano Controle,Planos,Loja física,84.35,False
+929,2025-05-24,Elisa,Capa e Película,Acessórios,WhatsApp,42.26,False
+930,2025-05-24,Ana,Plano Pós-pago,Planos,WhatsApp,205.39,True
+931,2025-05-24,Elisa,Plano Pós-pago,Planos,Loja física,201.31,True
+932,2025-05-24,Ana,Plano Controle,Planos,Telefone,87.28,True
+933,2025-05-24,Ana,Internet Fibra,Internet,Loja física,143.3,False
+934,2025-05-24,Bruno,Capa e Película,Acessórios,WhatsApp,81.8,True
+935,2025-05-24,Elisa,Fone Bluetooth,Acessórios,Loja física,379.81,False
+936,2025-05-24,Carla,Plano Pós-pago,Planos,Telefone,135.38,True
+937,2025-05-24,Diego,Capa e Película,Acessórios,WhatsApp,110.31,False
+938,2025-05-26,Elisa,Fone Bluetooth,Acessórios,Telefone,182.04,False
+939,2025-05-26,Ana,Plano Controle,Planos,WhatsApp,78.35,True
+940,2025-05-26,Ana,Smartphone Intermediário,Aparelhos,Loja física,1917.64,False
+941,2025-05-26,Carla,Smartphone Premium,Aparelhos,Loja física,6417.85,False
+942,2025-05-26,Elisa,Plano Pós-pago,Planos,Loja física,137.87,True
+943,2025-05-26,Diego,Plano Controle,Planos,Loja física,68.09,False
+944,2025-05-26,Elisa,Capa e Película,Acessórios,WhatsApp,45.19,False
+945,2025-05-27,Elisa,Fone Bluetooth,Acessórios,Loja física,197.37,False
+946,2025-05-27,Bruno,Plano Controle,Planos,Loja física,82.05,False
+947,2025-05-27,Carla,Plano Pós-pago,Planos,WhatsApp,197.18,False
+948,2025-05-27,Diego,Capa e Película,Acessórios,Loja física,76.03,False
+949,2025-05-27,Elisa,Plano Controle,Planos,Loja física,71.86,False
+950,2025-05-27,Carla,Smartphone Intermediário,Aparelhos,Loja física,1343.37,True
+951,2025-05-27,Bruno,Plano Pós-pago,Planos,WhatsApp,179.97,False
+952,2025-05-27,Ana,Smartphone Intermediário,Aparelhos,Loja física,1427.02,False
+953,2025-05-27,Diego,Internet Fibra,Internet,Loja física,162.29,False
+954,2025-05-27,Ana,Capa e Película,Acessórios,Loja física,75.97,True
+955,2025-05-27,Diego,Smartphone Intermediário,Aparelhos,Loja física,1708.21,True
+956,2025-05-27,Elisa,Smartphone Premium,Aparelhos,WhatsApp,6872.5,True
+957,2025-05-28,Carla,Plano Pós-pago,Planos,Loja física,222.83,False
+958,2025-05-28,Bruno,Fone Bluetooth,Acessórios,Loja física,330.38,False
+959,2025-05-28,Diego,Smartphone Intermediário,Aparelhos,Loja física,2080.94,True
+960,2025-05-28,Bruno,Capa e Película,Acessórios,Loja física,101.39,False
+961,2025-05-28,Ana,Smartphone Intermediário,Aparelhos,Loja física,1481.57,False
+962,2025-05-28,Carla,Plano Controle,Planos,WhatsApp,76.3,True
+963,2025-05-28,Ana,Capa e Película,Acessórios,Loja física,77.96,False
+964,2025-05-28,Carla,Plano Controle,Planos,Loja física,76.41,False
+965,2025-05-28,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1432.43,False
+966,2025-05-28,Elisa,Plano Controle,Planos,WhatsApp,85.13,True
+967,2025-05-28,Ana,Fone Bluetooth,Acessórios,Loja física,153.37,False
+968,2025-05-28,Diego,Smartphone Intermediário,Aparelhos,Loja física,2007.58,True
+969,2025-05-28,Carla,Internet Fibra,Internet,Telefone,107.44,True
+970,2025-05-29,Bruno,Plano Pós-pago,Planos,Loja física,175.54,False
+971,2025-05-29,Ana,Plano Pós-pago,Planos,WhatsApp,155.66,False
+972,2025-05-29,Diego,Internet Fibra,Internet,Loja física,108.73,False
+973,2025-05-29,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1918.79,False
+974,2025-05-29,Bruno,Fone Bluetooth,Acessórios,Loja física,194.85,False
+975,2025-05-29,Bruno,Fone Bluetooth,Acessórios,Loja física,268.69,False
+976,2025-05-29,Carla,Smartphone Intermediário,Aparelhos,Loja física,1847.47,False
+977,2025-05-29,Ana,Fone Bluetooth,Acessórios,Loja física,287.54,True
+978,2025-05-29,Diego,Capa e Película,Acessórios,Telefone,73.02,True
+979,2025-05-29,Carla,Smartphone Intermediário,Aparelhos,Loja física,1480.07,True
+980,2025-05-29,Bruno,Capa e Película,Acessórios,Loja física,65.81,True
+981,2025-05-29,Bruno,Smartphone Premium,Aparelhos,WhatsApp,6462.97,True
+982,2025-05-29,Bruno,Plano Controle,Planos,Loja física,80.16,False
+983,2025-05-30,Carla,Internet Fibra,Internet,WhatsApp,142.95,True
+984,2025-05-30,Bruno,Capa e Película,Acessórios,WhatsApp,106.71,True
+985,2025-05-30,Bruno,Capa e Película,Acessórios,Loja física,56.56,False
+986,2025-05-30,Elisa,Capa e Película,Acessórios,Loja física,117.47,True
+987,2025-05-30,Elisa,Plano Controle,Planos,Loja física,85.26,False
+988,2025-05-30,Carla,Plano Pós-pago,Planos,WhatsApp,217.69,False
+989,2025-05-30,Ana,Plano Pós-pago,Planos,Loja física,184.61,True
+990,2025-05-30,Elisa,Internet Fibra,Internet,Loja física,124.18,True
+991,2025-05-30,Diego,Capa e Película,Acessórios,Telefone,75.4,True
+992,2025-05-30,Carla,Internet Fibra,Internet,Loja física,173.88,False
+993,2025-05-30,Diego,Internet Fibra,Internet,Loja física,169.73,False
+994,2025-05-30,Diego,Fone Bluetooth,Acessórios,Loja física,317.27,False
+995,2025-05-31,Carla,Capa e Película,Acessórios,Loja física,114.49,False
+996,2025-05-31,Ana,Smartphone Intermediário,Aparelhos,Loja física,1340.53,False
+997,2025-05-31,Bruno,Smartphone Premium,Aparelhos,Loja física,5247.57,False
+998,2025-05-31,Ana,Plano Pós-pago,Planos,Loja física,161.48,False
+999,2025-05-31,Ana,Plano Controle,Planos,Loja física,60.45,False
+1000,2025-06-02,Bruno,Plano Pós-pago,Planos,Loja física,211.56,True
+1001,2025-06-02,Ana,Plano Controle,Planos,Loja física,70.15,False
+1002,2025-06-02,Carla,Plano Controle,Planos,WhatsApp,63.17,True
+1003,2025-06-02,Ana,Internet Fibra,Internet,Loja física,147.41,False
+1004,2025-06-02,Carla,Capa e Película,Acessórios,Loja física,105.3,False
+1005,2025-06-02,Carla,Smartphone Premium,Aparelhos,Telefone,7021.97,False
+1006,2025-06-03,Elisa,Plano Controle,Planos,Telefone,74.04,False
+1007,2025-06-03,Diego,Smartphone Premium,Aparelhos,Loja física,4925.78,True
+1008,2025-06-03,Carla,Capa e Película,Acessórios,Telefone,71.27,False
+1009,2025-06-03,Diego,Smartphone Premium,Aparelhos,WhatsApp,5812.13,True
+1010,2025-06-03,Bruno,Internet Fibra,Internet,Loja física,113.65,False
+1011,2025-06-03,Ana,Smartphone Intermediário,Aparelhos,Loja física,2034.8,False
+1012,2025-06-03,Diego,Plano Pós-pago,Planos,WhatsApp,189.25,False
+1013,2025-06-03,Carla,Plano Pós-pago,Planos,Loja física,246.6,False
+1014,2025-06-04,Diego,Smartphone Intermediário,Aparelhos,Loja física,2007.59,False
+1015,2025-06-04,Diego,Plano Controle,Planos,Loja física,87.92,False
+1016,2025-06-04,Carla,Internet Fibra,Internet,Loja física,144.4,False
+1017,2025-06-04,Elisa,Plano Controle,Planos,Loja física,63.25,False
+1018,2025-06-04,Bruno,Capa e Película,Acessórios,Loja física,92.71,True
+1019,2025-06-04,Elisa,Capa e Película,Acessórios,Telefone,90.79,True
+1020,2025-06-05,Ana,Plano Controle,Planos,Loja física,71.69,False
+1021,2025-06-05,Diego,Plano Controle,Planos,Loja física,77.1,False
+1022,2025-06-05,Elisa,Plano Pós-pago,Planos,Loja física,247.73,True
+1023,2025-06-05,Ana,Plano Controle,Planos,Telefone,72.12,True
+1024,2025-06-05,Bruno,Plano Pós-pago,Planos,Loja física,126.9,False
+1025,2025-06-05,Bruno,Capa e Película,Acessórios,WhatsApp,109.15,True
+1026,2025-06-05,Bruno,Capa e Película,Acessórios,Loja física,70.52,False
+1027,2025-06-05,Diego,Internet Fibra,Internet,Loja física,115.05,False
+1028,2025-06-05,Elisa,Fone Bluetooth,Acessórios,Loja física,399.14,False
+1029,2025-06-05,Ana,Plano Controle,Planos,Loja física,81.63,False
+1030,2025-06-05,Elisa,Internet Fibra,Internet,Loja física,151.37,False
+1031,2025-06-05,Diego,Internet Fibra,Internet,Loja física,134.05,True
+1032,2025-06-05,Carla,Internet Fibra,Internet,Loja física,128.41,True
+1033,2025-06-06,Ana,Capa e Película,Acessórios,Loja física,72.77,False
+1034,2025-06-06,Elisa,Plano Pós-pago,Planos,Loja física,211.62,True
+1035,2025-06-06,Diego,Internet Fibra,Internet,Loja física,158.49,False
+1036,2025-06-06,Diego,Fone Bluetooth,Acessórios,Loja física,123.37,False
+1037,2025-06-06,Carla,Plano Controle,Planos,WhatsApp,88.8,True
+1038,2025-06-07,Diego,Smartphone Intermediário,Aparelhos,Loja física,1346.5,True
+1039,2025-06-07,Carla,Capa e Película,Acessórios,Loja física,77.44,False
+1040,2025-06-07,Elisa,Plano Pós-pago,Planos,WhatsApp,157.59,True
+1041,2025-06-07,Diego,Fone Bluetooth,Acessórios,WhatsApp,269.01,True
+1042,2025-06-07,Ana,Internet Fibra,Internet,Loja física,179.22,False
+1043,2025-06-07,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1754.04,False
+1044,2025-06-09,Elisa,Plano Pós-pago,Planos,Loja física,134.49,True
+1045,2025-06-09,Ana,Smartphone Intermediário,Aparelhos,Loja física,2026.06,True
+1046,2025-06-09,Carla,Capa e Película,Acessórios,WhatsApp,108.86,True
+1047,2025-06-09,Ana,Plano Controle,Planos,Telefone,64.61,False
+1048,2025-06-09,Diego,Fone Bluetooth,Acessórios,Loja física,231.96,False
+1049,2025-06-09,Diego,Plano Controle,Planos,Loja física,79.26,False
+1050,2025-06-09,Ana,Plano Controle,Planos,Loja física,69.03,False
+1051,2025-06-09,Carla,Capa e Película,Acessórios,Loja física,96.35,False
+1052,2025-06-10,Elisa,Plano Controle,Planos,Loja física,87.81,False
+1053,2025-06-10,Elisa,Smartphone Premium,Aparelhos,WhatsApp,4163.07,False
+1054,2025-06-10,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2125.24,False
+1055,2025-06-10,Bruno,Plano Pós-pago,Planos,Loja física,205.05,False
+1056,2025-06-10,Diego,Capa e Película,Acessórios,WhatsApp,87.0,True
+1057,2025-06-10,Diego,Plano Pós-pago,Planos,Loja física,191.18,False
+1058,2025-06-10,Ana,Capa e Película,Acessórios,Loja física,48.21,False
+1059,2025-06-10,Bruno,Plano Controle,Planos,Loja física,60.7,True
+1060,2025-06-10,Diego,Fone Bluetooth,Acessórios,WhatsApp,385.05,False
+1061,2025-06-10,Ana,Capa e Película,Acessórios,WhatsApp,50.29,False
+1062,2025-06-11,Elisa,Fone Bluetooth,Acessórios,WhatsApp,175.9,False
+1063,2025-06-11,Carla,Fone Bluetooth,Acessórios,Telefone,182.82,False
+1064,2025-06-11,Diego,Capa e Película,Acessórios,Loja física,52.86,True
+1065,2025-06-11,Bruno,Capa e Película,Acessórios,Loja física,44.7,False
+1066,2025-06-11,Carla,Plano Pós-pago,Planos,Loja física,240.71,False
+1067,2025-06-11,Carla,Plano Controle,Planos,Loja física,83.05,True
+1068,2025-06-11,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1391.96,True
+1069,2025-06-11,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2105.86,True
+1070,2025-06-11,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1538.79,False
+1071,2025-06-11,Carla,Capa e Película,Acessórios,Loja física,115.09,False
+1072,2025-06-11,Elisa,Internet Fibra,Internet,WhatsApp,162.82,False
+1073,2025-06-11,Elisa,Plano Controle,Planos,WhatsApp,74.45,False
+1074,2025-06-12,Bruno,Fone Bluetooth,Acessórios,WhatsApp,220.08,False
+1075,2025-06-12,Ana,Fone Bluetooth,Acessórios,Loja física,388.18,True
+1076,2025-06-12,Diego,Internet Fibra,Internet,Loja física,114.12,True
+1077,2025-06-12,Ana,Plano Pós-pago,Planos,WhatsApp,236.53,False
+1078,2025-06-12,Ana,Plano Pós-pago,Planos,Loja física,215.58,True
+1079,2025-06-12,Diego,Plano Controle,Planos,Loja física,74.67,True
+1080,2025-06-13,Elisa,Internet Fibra,Internet,Loja física,179.66,True
+1081,2025-06-13,Diego,Plano Controle,Planos,Loja física,63.54,False
+1082,2025-06-13,Carla,Smartphone Premium,Aparelhos,WhatsApp,7496.02,True
+1083,2025-06-13,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1426.43,False
+1084,2025-06-13,Elisa,Internet Fibra,Internet,Loja física,156.09,True
+1085,2025-06-13,Ana,Plano Controle,Planos,Loja física,83.8,False
+1086,2025-06-14,Carla,Plano Controle,Planos,WhatsApp,63.18,False
+1087,2025-06-14,Ana,Capa e Película,Acessórios,WhatsApp,74.0,False
+1088,2025-06-14,Diego,Fone Bluetooth,Acessórios,Loja física,392.66,False
+1089,2025-06-14,Elisa,Plano Controle,Planos,WhatsApp,82.92,False
+1090,2025-06-14,Ana,Plano Pós-pago,Planos,Loja física,173.96,False
+1091,2025-06-14,Carla,Smartphone Intermediário,Aparelhos,Telefone,1335.63,True
+1092,2025-06-14,Carla,Capa e Película,Acessórios,WhatsApp,41.15,False
+1093,2025-06-14,Ana,Plano Controle,Planos,Loja física,79.54,False
+1094,2025-06-16,Diego,Capa e Película,Acessórios,Loja física,91.09,False
+1095,2025-06-16,Elisa,Plano Pós-pago,Planos,Loja física,124.88,True
+1096,2025-06-16,Elisa,Internet Fibra,Internet,Loja física,162.6,True
+1097,2025-06-16,Ana,Plano Controle,Planos,Loja física,75.9,True
+1098,2025-06-17,Diego,Plano Pós-pago,Planos,Loja física,148.5,False
+1099,2025-06-17,Bruno,Smartphone Premium,Aparelhos,Loja física,7185.45,False
+1100,2025-06-17,Carla,Fone Bluetooth,Acessórios,Loja física,300.94,True
+1101,2025-06-17,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1599.87,False
+1102,2025-06-17,Ana,Capa e Película,Acessórios,WhatsApp,113.89,True
+1103,2025-06-17,Carla,Capa e Película,Acessórios,Loja física,111.51,False
+1104,2025-06-17,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1908.17,True
+1105,2025-06-17,Bruno,Capa e Película,Acessórios,Loja física,98.92,False
+1106,2025-06-17,Ana,Plano Pós-pago,Planos,Loja física,182.96,False
+1107,2025-06-17,Elisa,Plano Controle,Planos,Loja física,71.61,True
+1108,2025-06-17,Carla,Capa e Película,Acessórios,Telefone,56.08,True
+1109,2025-06-18,Elisa,Plano Controle,Planos,Loja física,65.13,True
+1110,2025-06-18,Carla,Capa e Película,Acessórios,WhatsApp,90.94,False
+1111,2025-06-18,Elisa,Plano Controle,Planos,WhatsApp,62.58,False
+1112,2025-06-18,Elisa,Internet Fibra,Internet,Loja física,166.95,True
+1113,2025-06-18,Diego,Capa e Película,Acessórios,Loja física,66.08,False
+1114,2025-06-18,Carla,Capa e Película,Acessórios,Loja física,85.8,True
+1115,2025-06-18,Ana,Fone Bluetooth,Acessórios,Loja física,330.48,True
+1116,2025-06-18,Carla,Internet Fibra,Internet,WhatsApp,165.69,False
+1117,2025-06-19,Carla,Plano Controle,Planos,Loja física,81.94,False
+1118,2025-06-19,Bruno,Plano Controle,Planos,Loja física,62.71,False
+1119,2025-06-19,Diego,Plano Pós-pago,Planos,WhatsApp,217.14,True
+1120,2025-06-19,Diego,Internet Fibra,Internet,WhatsApp,132.42,False
+1121,2025-06-19,Carla,Plano Pós-pago,Planos,Loja física,231.84,True
+1122,2025-06-19,Bruno,Capa e Película,Acessórios,Loja física,73.97,True
+1123,2025-06-19,Carla,Fone Bluetooth,Acessórios,WhatsApp,336.21,True
+1124,2025-06-19,Diego,Capa e Película,Acessórios,Loja física,115.53,False
+1125,2025-06-20,Carla,Plano Pós-pago,Planos,Loja física,142.77,False
+1126,2025-06-20,Diego,Plano Controle,Planos,Loja física,89.43,True
+1127,2025-06-20,Carla,Plano Controle,Planos,Telefone,77.39,False
+1128,2025-06-20,Diego,Plano Controle,Planos,Loja física,70.57,True
+1129,2025-06-20,Bruno,Smartphone Premium,Aparelhos,Loja física,5379.91,False
+1130,2025-06-20,Ana,Internet Fibra,Internet,WhatsApp,154.25,False
+1131,2025-06-20,Carla,Plano Pós-pago,Planos,WhatsApp,242.89,False
+1132,2025-06-20,Ana,Fone Bluetooth,Acessórios,WhatsApp,237.26,True
+1133,2025-06-20,Bruno,Capa e Película,Acessórios,Telefone,48.65,True
+1134,2025-06-20,Carla,Capa e Película,Acessórios,WhatsApp,81.56,False
+1135,2025-06-21,Elisa,Plano Pós-pago,Planos,Loja física,137.15,True
+1136,2025-06-21,Diego,Internet Fibra,Internet,Loja física,105.03,False
+1137,2025-06-21,Elisa,Plano Controle,Planos,Loja física,72.34,True
+1138,2025-06-21,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1926.18,False
+1139,2025-06-21,Bruno,Internet Fibra,Internet,Loja física,163.14,True
+1140,2025-06-21,Carla,Plano Controle,Planos,Telefone,83.08,True
+1141,2025-06-21,Carla,Plano Pós-pago,Planos,Loja física,240.13,False
+1142,2025-06-21,Elisa,Plano Pós-pago,Planos,WhatsApp,210.06,False
+1143,2025-06-23,Bruno,Plano Controle,Planos,Loja física,67.8,True
+1144,2025-06-23,Ana,Smartphone Intermediário,Aparelhos,Loja física,1608.46,False
+1145,2025-06-23,Ana,Internet Fibra,Internet,Loja física,173.62,False
+1146,2025-06-23,Ana,Internet Fibra,Internet,Loja física,125.61,True
+1147,2025-06-23,Elisa,Capa e Película,Acessórios,Loja física,96.34,False
+1148,2025-06-23,Elisa,Plano Pós-pago,Planos,Telefone,194.57,True
+1149,2025-06-23,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1919.23,False
+1150,2025-06-23,Ana,Capa e Película,Acessórios,Loja física,64.55,False
+1151,2025-06-23,Carla,Capa e Película,Acessórios,Loja física,44.3,False
+1152,2025-06-23,Ana,Smartphone Intermediário,Aparelhos,Telefone,1549.13,True
+1153,2025-06-24,Carla,Internet Fibra,Internet,WhatsApp,106.98,False
+1154,2025-06-24,Bruno,Plano Controle,Planos,Loja física,88.29,False
+1155,2025-06-24,Ana,Plano Pós-pago,Planos,WhatsApp,168.04,False
+1156,2025-06-24,Bruno,Plano Pós-pago,Planos,Telefone,233.65,True
+1157,2025-06-24,Carla,Capa e Película,Acessórios,Telefone,104.19,True
+1158,2025-06-24,Elisa,Capa e Película,Acessórios,Loja física,111.61,True
+1159,2025-06-24,Ana,Smartphone Intermediário,Aparelhos,Loja física,1726.15,False
+1160,2025-06-24,Ana,Fone Bluetooth,Acessórios,Telefone,326.73,True
+1161,2025-06-24,Elisa,Plano Pós-pago,Planos,Loja física,192.25,False
+1162,2025-06-24,Ana,Capa e Película,Acessórios,Loja física,70.44,False
+1163,2025-06-25,Bruno,Capa e Película,Acessórios,Loja física,76.98,True
+1164,2025-06-25,Bruno,Plano Controle,Planos,Telefone,85.02,False
+1165,2025-06-25,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1741.7,False
+1166,2025-06-25,Ana,Plano Controle,Planos,Loja física,89.82,True
+1167,2025-06-25,Carla,Capa e Película,Acessórios,Loja física,109.37,False
+1168,2025-06-25,Diego,Internet Fibra,Internet,Loja física,140.99,False
+1169,2025-06-25,Ana,Capa e Película,Acessórios,Loja física,65.47,False
+1170,2025-06-25,Ana,Plano Controle,Planos,Loja física,72.58,False
+1171,2025-06-25,Bruno,Plano Pós-pago,Planos,Loja física,241.71,False
+1172,2025-06-25,Ana,Capa e Película,Acessórios,Loja física,100.11,False
+1173,2025-06-25,Elisa,Capa e Película,Acessórios,WhatsApp,63.99,False
+1174,2025-06-25,Ana,Smartphone Premium,Aparelhos,Loja física,7292.26,True
+1175,2025-06-25,Bruno,Internet Fibra,Internet,Loja física,127.22,False
+1176,2025-06-25,Ana,Plano Controle,Planos,Loja física,65.64,False
+1177,2025-06-26,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1777.89,False
+1178,2025-06-26,Ana,Capa e Película,Acessórios,Loja física,46.01,False
+1179,2025-06-26,Carla,Fone Bluetooth,Acessórios,Loja física,208.67,False
+1180,2025-06-26,Carla,Capa e Película,Acessórios,WhatsApp,67.26,False
+1181,2025-06-26,Elisa,Plano Controle,Planos,Loja física,85.69,True
+1182,2025-06-26,Ana,Plano Controle,Planos,Loja física,62.35,False
+1183,2025-06-26,Ana,Capa e Película,Acessórios,WhatsApp,100.49,True
+1184,2025-06-26,Diego,Plano Controle,Planos,Loja física,61.77,True
+1185,2025-06-26,Ana,Plano Controle,Planos,WhatsApp,82.63,False
+1186,2025-06-26,Ana,Fone Bluetooth,Acessórios,Telefone,155.33,False
+1187,2025-06-27,Elisa,Fone Bluetooth,Acessórios,Loja física,148.07,False
+1188,2025-06-27,Bruno,Capa e Película,Acessórios,Loja física,47.83,False
+1189,2025-06-27,Ana,Plano Controle,Planos,Loja física,68.45,False
+1190,2025-06-27,Elisa,Internet Fibra,Internet,Loja física,117.11,False
+1191,2025-06-27,Bruno,Capa e Película,Acessórios,Loja física,75.07,False
+1192,2025-06-27,Bruno,Plano Controle,Planos,Loja física,66.42,True
+1193,2025-06-27,Elisa,Plano Controle,Planos,Loja física,63.3,True
+1194,2025-06-27,Diego,Capa e Película,Acessórios,Loja física,43.15,True
+1195,2025-06-27,Bruno,Plano Controle,Planos,Loja física,69.35,False
+1196,2025-06-27,Carla,Internet Fibra,Internet,Loja física,168.42,True
+1197,2025-06-27,Elisa,Plano Controle,Planos,Loja física,80.36,True
+1198,2025-06-27,Carla,Fone Bluetooth,Acessórios,Loja física,231.32,False
+1199,2025-06-27,Ana,Plano Controle,Planos,Loja física,77.71,True
+1200,2025-06-28,Elisa,Fone Bluetooth,Acessórios,Loja física,392.46,True
+1201,2025-06-28,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2053.3,False
+1202,2025-06-28,Diego,Plano Pós-pago,Planos,Loja física,155.48,False
+1203,2025-06-28,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1841.85,False
+1204,2025-06-28,Bruno,Internet Fibra,Internet,WhatsApp,108.63,True
+1205,2025-06-28,Carla,Internet Fibra,Internet,Loja física,107.96,True
+1206,2025-06-28,Diego,Plano Controle,Planos,Telefone,71.47,False
+1207,2025-06-28,Carla,Plano Controle,Planos,Loja física,62.29,False
+1208,2025-06-28,Diego,Capa e Película,Acessórios,Loja física,92.87,False
+1209,2025-06-28,Bruno,Plano Controle,Planos,WhatsApp,76.39,False
+1210,2025-06-28,Carla,Plano Controle,Planos,Telefone,71.5,True
+1211,2025-06-28,Carla,Plano Pós-pago,Planos,Loja física,192.36,False
+1212,2025-06-30,Ana,Internet Fibra,Internet,WhatsApp,138.99,True
+1213,2025-06-30,Diego,Smartphone Premium,Aparelhos,WhatsApp,6287.84,False
+1214,2025-06-30,Carla,Capa e Película,Acessórios,Loja física,79.48,False
+1215,2025-06-30,Bruno,Smartphone Intermediário,Aparelhos,Telefone,1587.43,True
+1216,2025-06-30,Elisa,Plano Controle,Planos,Loja física,82.25,True
+1217,2025-06-30,Bruno,Capa e Película,Acessórios,Loja física,67.51,False
+1218,2025-06-30,Diego,Plano Pós-pago,Planos,Loja física,204.24,False
+1219,2025-07-01,Ana,Capa e Película,Acessórios,Loja física,66.91,True
+1220,2025-07-01,Carla,Plano Pós-pago,Planos,WhatsApp,193.84,False
+1221,2025-07-01,Diego,Plano Pós-pago,Planos,Loja física,248.14,False
+1222,2025-07-01,Carla,Plano Pós-pago,Planos,WhatsApp,133.0,False
+1223,2025-07-01,Carla,Plano Pós-pago,Planos,WhatsApp,164.13,False
+1224,2025-07-01,Carla,Plano Pós-pago,Planos,Loja física,230.14,False
+1225,2025-07-01,Carla,Capa e Película,Acessórios,Loja física,43.7,False
+1226,2025-07-01,Ana,Plano Pós-pago,Planos,WhatsApp,131.94,False
+1227,2025-07-01,Bruno,Plano Controle,Planos,Loja física,84.03,False
+1228,2025-07-01,Diego,Plano Controle,Planos,WhatsApp,69.05,False
+1229,2025-07-01,Carla,Internet Fibra,Internet,Loja física,132.17,False
+1230,2025-07-01,Diego,Internet Fibra,Internet,Loja física,101.48,False
+1231,2025-07-01,Carla,Capa e Película,Acessórios,Loja física,116.87,False
+1232,2025-07-02,Carla,Internet Fibra,Internet,WhatsApp,134.69,False
+1233,2025-07-02,Carla,Smartphone Intermediário,Aparelhos,Loja física,1431.97,True
+1234,2025-07-03,Bruno,Smartphone Premium,Aparelhos,Loja física,5273.61,False
+1235,2025-07-03,Ana,Plano Controle,Planos,Loja física,84.7,False
+1236,2025-07-03,Carla,Plano Controle,Planos,Loja física,63.4,True
+1237,2025-07-03,Elisa,Plano Controle,Planos,Loja física,76.78,False
+1238,2025-07-03,Ana,Smartphone Intermediário,Aparelhos,Loja física,1421.79,True
+1239,2025-07-03,Diego,Capa e Película,Acessórios,Loja física,108.1,False
+1240,2025-07-03,Ana,Internet Fibra,Internet,WhatsApp,106.7,False
+1241,2025-07-03,Elisa,Capa e Película,Acessórios,Loja física,68.97,False
+1242,2025-07-03,Elisa,Plano Controle,Planos,WhatsApp,64.21,True
+1243,2025-07-03,Elisa,Capa e Película,Acessórios,Loja física,106.22,False
+1244,2025-07-04,Ana,Capa e Película,Acessórios,Loja física,104.43,True
+1245,2025-07-04,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1511.34,False
+1246,2025-07-04,Ana,Plano Controle,Planos,Telefone,73.17,True
+1247,2025-07-04,Carla,Smartphone Intermediário,Aparelhos,Loja física,2152.84,True
+1248,2025-07-04,Diego,Internet Fibra,Internet,Telefone,170.34,False
+1249,2025-07-04,Diego,Plano Pós-pago,Planos,WhatsApp,122.73,False
+1250,2025-07-04,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,2145.76,False
+1251,2025-07-04,Ana,Capa e Película,Acessórios,Loja física,64.64,False
+1252,2025-07-04,Elisa,Plano Pós-pago,Planos,Loja física,232.69,False
+1253,2025-07-04,Elisa,Plano Pós-pago,Planos,Loja física,247.13,True
+1254,2025-07-04,Elisa,Plano Controle,Planos,Loja física,66.3,False
+1255,2025-07-05,Carla,Fone Bluetooth,Acessórios,WhatsApp,329.92,False
+1256,2025-07-05,Elisa,Plano Controle,Planos,WhatsApp,88.2,False
+1257,2025-07-05,Elisa,Plano Pós-pago,Planos,WhatsApp,233.97,False
+1258,2025-07-05,Diego,Capa e Película,Acessórios,Loja física,68.05,False
+1259,2025-07-05,Diego,Capa e Película,Acessórios,Loja física,42.09,True
+1260,2025-07-05,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1421.48,False
+1261,2025-07-05,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1441.04,False
+1262,2025-07-05,Elisa,Fone Bluetooth,Acessórios,WhatsApp,353.99,False
+1263,2025-07-07,Diego,Internet Fibra,Internet,Loja física,154.99,False
+1264,2025-07-07,Ana,Capa e Película,Acessórios,Loja física,54.45,False
+1265,2025-07-07,Elisa,Fone Bluetooth,Acessórios,Loja física,384.33,False
+1266,2025-07-07,Carla,Smartphone Intermediário,Aparelhos,Telefone,2175.71,True
+1267,2025-07-07,Ana,Capa e Película,Acessórios,Loja física,74.21,True
+1268,2025-07-07,Bruno,Plano Controle,Planos,Telefone,63.51,False
+1269,2025-07-07,Elisa,Internet Fibra,Internet,Loja física,153.88,True
+1270,2025-07-07,Ana,Capa e Película,Acessórios,WhatsApp,102.47,True
+1271,2025-07-07,Ana,Internet Fibra,Internet,WhatsApp,148.0,False
+1272,2025-07-08,Diego,Plano Pós-pago,Planos,Loja física,173.1,True
+1273,2025-07-08,Bruno,Plano Pós-pago,Planos,Loja física,237.94,False
+1274,2025-07-08,Carla,Smartphone Premium,Aparelhos,Loja física,4531.82,True
+1275,2025-07-08,Diego,Capa e Película,Acessórios,WhatsApp,96.58,False
+1276,2025-07-08,Ana,Plano Controle,Planos,Loja física,69.98,True
+1277,2025-07-08,Elisa,Capa e Película,Acessórios,Telefone,117.28,False
+1278,2025-07-09,Carla,Plano Controle,Planos,Loja física,71.83,False
+1279,2025-07-09,Carla,Fone Bluetooth,Acessórios,Loja física,177.99,False
+1280,2025-07-09,Elisa,Fone Bluetooth,Acessórios,Loja física,195.1,False
+1281,2025-07-09,Ana,Plano Controle,Planos,Loja física,63.83,False
+1282,2025-07-09,Diego,Capa e Película,Acessórios,Telefone,62.53,False
+1283,2025-07-09,Diego,Smartphone Intermediário,Aparelhos,Loja física,1580.71,False
+1284,2025-07-09,Elisa,Plano Pós-pago,Planos,WhatsApp,139.65,False
+1285,2025-07-09,Diego,Smartphone Intermediário,Aparelhos,Loja física,1432.76,True
+1286,2025-07-10,Bruno,Plano Controle,Planos,WhatsApp,73.08,False
+1287,2025-07-10,Ana,Fone Bluetooth,Acessórios,Loja física,312.61,False
+1288,2025-07-10,Elisa,Internet Fibra,Internet,WhatsApp,109.88,True
+1289,2025-07-10,Ana,Capa e Película,Acessórios,Loja física,80.6,True
+1290,2025-07-10,Carla,Capa e Película,Acessórios,Loja física,117.63,False
+1291,2025-07-10,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1990.43,False
+1292,2025-07-10,Ana,Capa e Película,Acessórios,WhatsApp,94.35,False
+1293,2025-07-10,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1437.4,True
+1294,2025-07-11,Elisa,Internet Fibra,Internet,Loja física,100.45,False
+1295,2025-07-11,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1957.39,False
+1296,2025-07-11,Carla,Fone Bluetooth,Acessórios,Loja física,114.5,False
+1297,2025-07-11,Ana,Plano Pós-pago,Planos,Loja física,243.74,False
+1298,2025-07-11,Ana,Plano Pós-pago,Planos,Telefone,232.51,True
+1299,2025-07-11,Ana,Capa e Película,Acessórios,WhatsApp,62.69,False
+1300,2025-07-11,Ana,Smartphone Intermediário,Aparelhos,Loja física,1688.12,False
+1301,2025-07-11,Diego,Plano Pós-pago,Planos,Loja física,206.51,False
+1302,2025-07-11,Carla,Internet Fibra,Internet,WhatsApp,138.11,False
+1303,2025-07-11,Diego,Internet Fibra,Internet,WhatsApp,149.1,False
+1304,2025-07-11,Ana,Internet Fibra,Internet,Loja física,137.07,True
+1305,2025-07-12,Ana,Smartphone Premium,Aparelhos,Loja física,6517.24,False
+1306,2025-07-12,Carla,Plano Pós-pago,Planos,Telefone,182.08,True
+1307,2025-07-12,Elisa,Plano Controle,Planos,WhatsApp,75.68,True
+1308,2025-07-12,Ana,Plano Controle,Planos,Loja física,63.22,False
+1309,2025-07-12,Diego,Plano Controle,Planos,Loja física,67.59,True
+1310,2025-07-14,Diego,Plano Controle,Planos,Loja física,65.46,False
+1311,2025-07-14,Elisa,Plano Controle,Planos,Loja física,77.61,False
+1312,2025-07-14,Carla,Smartphone Premium,Aparelhos,Loja física,7865.88,False
+1313,2025-07-14,Ana,Plano Controle,Planos,WhatsApp,78.11,False
+1314,2025-07-14,Carla,Plano Controle,Planos,Loja física,63.49,True
+1315,2025-07-14,Diego,Internet Fibra,Internet,WhatsApp,177.25,False
+1316,2025-07-14,Carla,Internet Fibra,Internet,Telefone,128.85,False
+1317,2025-07-14,Bruno,Smartphone Premium,Aparelhos,Loja física,4499.36,True
+1318,2025-07-14,Ana,Plano Controle,Planos,Telefone,85.76,True
+1319,2025-07-14,Diego,Smartphone Intermediário,Aparelhos,Loja física,1862.45,False
+1320,2025-07-14,Bruno,Plano Controle,Planos,Loja física,74.21,True
+1321,2025-07-14,Ana,Plano Controle,Planos,WhatsApp,88.91,False
+1322,2025-07-15,Carla,Capa e Película,Acessórios,Loja física,85.45,False
+1323,2025-07-15,Ana,Plano Controle,Planos,Loja física,81.38,False
+1324,2025-07-15,Diego,Capa e Película,Acessórios,Loja física,84.24,True
+1325,2025-07-15,Carla,Internet Fibra,Internet,Loja física,148.91,False
+1326,2025-07-15,Carla,Capa e Película,Acessórios,WhatsApp,82.16,False
+1327,2025-07-15,Ana,Plano Pós-pago,Planos,WhatsApp,174.22,False
+1328,2025-07-15,Elisa,Internet Fibra,Internet,Loja física,155.79,True
+1329,2025-07-15,Ana,Plano Pós-pago,Planos,Loja física,150.16,True
+1330,2025-07-15,Bruno,Capa e Película,Acessórios,Loja física,107.3,False
+1331,2025-07-15,Bruno,Plano Controle,Planos,WhatsApp,88.78,False
+1332,2025-07-16,Diego,Capa e Película,Acessórios,WhatsApp,89.65,True
+1333,2025-07-16,Diego,Capa e Película,Acessórios,Loja física,55.86,False
+1334,2025-07-16,Bruno,Plano Controle,Planos,Telefone,69.1,True
+1335,2025-07-16,Ana,Plano Controle,Planos,WhatsApp,70.7,True
+1336,2025-07-16,Elisa,Capa e Película,Acessórios,Loja física,44.99,False
+1337,2025-07-16,Ana,Smartphone Intermediário,Aparelhos,Loja física,1531.04,True
+1338,2025-07-17,Ana,Plano Pós-pago,Planos,WhatsApp,154.76,True
+1339,2025-07-17,Carla,Smartphone Premium,Aparelhos,WhatsApp,6824.62,False
+1340,2025-07-17,Carla,Internet Fibra,Internet,WhatsApp,108.86,True
+1341,2025-07-17,Diego,Smartphone Intermediário,Aparelhos,Telefone,2040.25,True
+1342,2025-07-18,Elisa,Capa e Película,Acessórios,Loja física,63.27,False
+1343,2025-07-18,Diego,Internet Fibra,Internet,Loja física,151.76,True
+1344,2025-07-18,Elisa,Plano Controle,Planos,Loja física,72.46,False
+1345,2025-07-18,Elisa,Plano Controle,Planos,Loja física,75.14,True
+1346,2025-07-18,Diego,Plano Pós-pago,Planos,Loja física,206.44,True
+1347,2025-07-18,Carla,Capa e Película,Acessórios,Loja física,104.04,False
+1348,2025-07-18,Carla,Plano Pós-pago,Planos,WhatsApp,223.29,False
+1349,2025-07-18,Ana,Plano Controle,Planos,Loja física,84.18,False
+1350,2025-07-18,Bruno,Plano Controle,Planos,Telefone,64.92,True
+1351,2025-07-18,Diego,Capa e Película,Acessórios,Loja física,112.1,True
+1352,2025-07-18,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1766.8,True
+1353,2025-07-18,Diego,Plano Pós-pago,Planos,Loja física,159.55,False
+1354,2025-07-19,Ana,Capa e Película,Acessórios,Loja física,82.12,False
+1355,2025-07-19,Carla,Capa e Película,Acessórios,Loja física,83.45,False
+1356,2025-07-19,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,2002.41,False
+1357,2025-07-19,Bruno,Plano Controle,Planos,Loja física,70.02,False
+1358,2025-07-19,Ana,Capa e Película,Acessórios,Telefone,62.61,True
+1359,2025-07-19,Carla,Internet Fibra,Internet,WhatsApp,112.79,True
+1360,2025-07-19,Carla,Capa e Película,Acessórios,Loja física,101.83,False
+1361,2025-07-19,Ana,Fone Bluetooth,Acessórios,Loja física,211.79,False
+1362,2025-07-19,Ana,Plano Pós-pago,Planos,WhatsApp,136.21,True
+1363,2025-07-19,Carla,Capa e Película,Acessórios,Telefone,104.33,False
+1364,2025-07-19,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1778.96,False
+1365,2025-07-21,Diego,Capa e Película,Acessórios,WhatsApp,97.05,False
+1366,2025-07-21,Bruno,Plano Controle,Planos,Loja física,84.68,False
+1367,2025-07-21,Diego,Plano Controle,Planos,WhatsApp,62.45,True
+1368,2025-07-21,Carla,Capa e Película,Acessórios,Loja física,69.44,False
+1369,2025-07-21,Carla,Smartphone Intermediário,Aparelhos,Loja física,1536.32,False
+1370,2025-07-21,Carla,Internet Fibra,Internet,Telefone,139.15,False
+1371,2025-07-21,Ana,Capa e Película,Acessórios,Loja física,96.79,True
+1372,2025-07-22,Elisa,Capa e Película,Acessórios,Loja física,56.91,False
+1373,2025-07-22,Elisa,Capa e Película,Acessórios,Loja física,116.05,False
+1374,2025-07-22,Ana,Plano Pós-pago,Planos,Loja física,125.23,True
+1375,2025-07-22,Elisa,Plano Pós-pago,Planos,Loja física,183.16,False
+1376,2025-07-22,Carla,Plano Controle,Planos,Loja física,86.82,False
+1377,2025-07-22,Elisa,Plano Controle,Planos,Loja física,63.66,True
+1378,2025-07-22,Bruno,Capa e Película,Acessórios,Loja física,85.16,False
+1379,2025-07-22,Carla,Capa e Película,Acessórios,WhatsApp,88.36,False
+1380,2025-07-22,Carla,Internet Fibra,Internet,Loja física,135.92,False
+1381,2025-07-22,Diego,Plano Pós-pago,Planos,WhatsApp,173.24,True
+1382,2025-07-23,Elisa,Fone Bluetooth,Acessórios,WhatsApp,293.67,False
+1383,2025-07-23,Carla,Capa e Película,Acessórios,WhatsApp,96.49,False
+1384,2025-07-23,Carla,Plano Controle,Planos,Loja física,78.55,False
+1385,2025-07-23,Carla,Plano Controle,Planos,Loja física,74.27,False
+1386,2025-07-23,Elisa,Plano Controle,Planos,Loja física,60.56,False
+1387,2025-07-23,Diego,Plano Controle,Planos,WhatsApp,73.32,False
+1388,2025-07-24,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2074.78,True
+1389,2025-07-24,Bruno,Internet Fibra,Internet,WhatsApp,125.38,True
+1390,2025-07-24,Ana,Plano Controle,Planos,Loja física,64.31,True
+1391,2025-07-24,Bruno,Plano Controle,Planos,Loja física,65.07,False
+1392,2025-07-24,Ana,Plano Pós-pago,Planos,Loja física,170.68,True
+1393,2025-07-24,Bruno,Plano Pós-pago,Planos,Loja física,227.6,True
+1394,2025-07-24,Diego,Plano Controle,Planos,Loja física,74.78,False
+1395,2025-07-24,Ana,Plano Pós-pago,Planos,Loja física,180.42,False
+1396,2025-07-24,Bruno,Internet Fibra,Internet,Loja física,170.88,True
+1397,2025-07-24,Diego,Fone Bluetooth,Acessórios,Loja física,266.31,False
+1398,2025-07-24,Bruno,Plano Pós-pago,Planos,Loja física,202.64,True
+1399,2025-07-25,Diego,Fone Bluetooth,Acessórios,Loja física,227.03,False
+1400,2025-07-25,Ana,Internet Fibra,Internet,Loja física,166.34,True
+1401,2025-07-25,Ana,Fone Bluetooth,Acessórios,Telefone,244.56,False
+1402,2025-07-25,Bruno,Capa e Película,Acessórios,Loja física,90.48,False
+1403,2025-07-25,Ana,Internet Fibra,Internet,WhatsApp,145.04,True
+1404,2025-07-25,Ana,Plano Pós-pago,Planos,Loja física,192.33,True
+1405,2025-07-25,Carla,Internet Fibra,Internet,Telefone,125.45,False
+1406,2025-07-25,Bruno,Plano Pós-pago,Planos,WhatsApp,178.84,True
+1407,2025-07-25,Bruno,Fone Bluetooth,Acessórios,Loja física,279.75,True
+1408,2025-07-25,Diego,Smartphone Premium,Aparelhos,Loja física,5905.12,False
+1409,2025-07-25,Bruno,Smartphone Premium,Aparelhos,WhatsApp,6812.2,False
+1410,2025-07-26,Diego,Internet Fibra,Internet,Loja física,106.19,True
+1411,2025-07-26,Diego,Capa e Película,Acessórios,WhatsApp,68.14,False
+1412,2025-07-26,Bruno,Capa e Película,Acessórios,Loja física,101.34,False
+1413,2025-07-26,Carla,Plano Controle,Planos,Telefone,73.33,True
+1414,2025-07-26,Bruno,Plano Controle,Planos,Telefone,70.72,True
+1415,2025-07-26,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1509.83,False
+1416,2025-07-26,Bruno,Plano Pós-pago,Planos,Telefone,211.9,True
+1417,2025-07-26,Elisa,Plano Controle,Planos,Loja física,86.09,False
+1418,2025-07-28,Carla,Smartphone Premium,Aparelhos,WhatsApp,6259.56,True
+1419,2025-07-28,Ana,Plano Controle,Planos,Loja física,77.09,True
+1420,2025-07-28,Diego,Internet Fibra,Internet,Loja física,154.23,False
+1421,2025-07-28,Carla,Capa e Película,Acessórios,Loja física,84.71,False
+1422,2025-07-28,Diego,Fone Bluetooth,Acessórios,Telefone,115.46,False
+1423,2025-07-29,Elisa,Internet Fibra,Internet,Loja física,154.4,False
+1424,2025-07-29,Diego,Plano Pós-pago,Planos,WhatsApp,149.18,True
+1425,2025-07-29,Carla,Plano Pós-pago,Planos,Loja física,145.29,True
+1426,2025-07-29,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,2179.29,False
+1427,2025-07-29,Bruno,Plano Controle,Planos,Loja física,69.31,False
+1428,2025-07-29,Carla,Plano Controle,Planos,WhatsApp,77.77,False
+1429,2025-07-29,Bruno,Plano Pós-pago,Planos,Loja física,150.98,True
+1430,2025-07-29,Bruno,Plano Controle,Planos,WhatsApp,88.3,False
+1431,2025-07-29,Diego,Smartphone Intermediário,Aparelhos,Loja física,1820.04,True
+1432,2025-07-30,Elisa,Plano Pós-pago,Planos,Loja física,136.57,False
+1433,2025-07-30,Bruno,Internet Fibra,Internet,Loja física,105.25,False
+1434,2025-07-30,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1385.25,False
+1435,2025-07-30,Carla,Plano Controle,Planos,WhatsApp,60.31,False
+1436,2025-07-30,Elisa,Capa e Película,Acessórios,Loja física,67.07,False
+1437,2025-07-30,Carla,Capa e Película,Acessórios,Loja física,55.3,True
+1438,2025-07-30,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1473.25,False
+1439,2025-07-30,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1951.16,False
+1440,2025-07-30,Diego,Plano Controle,Planos,Loja física,69.34,False
+1441,2025-07-31,Diego,Fone Bluetooth,Acessórios,Loja física,365.47,False
+1442,2025-07-31,Bruno,Plano Controle,Planos,Loja física,71.05,True
+1443,2025-07-31,Diego,Smartphone Intermediário,Aparelhos,Loja física,1755.4,False
+1444,2025-07-31,Carla,Capa e Película,Acessórios,Loja física,55.93,False
+1445,2025-07-31,Bruno,Capa e Película,Acessórios,WhatsApp,95.48,False
+1446,2025-07-31,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2165.76,False
+1447,2025-07-31,Ana,Plano Pós-pago,Planos,Loja física,222.58,True
+1448,2025-07-31,Ana,Plano Controle,Planos,Loja física,66.9,False
+1449,2025-07-31,Diego,Plano Controle,Planos,Telefone,69.94,False
+1450,2025-08-01,Bruno,Fone Bluetooth,Acessórios,Loja física,108.91,True
+1451,2025-08-01,Ana,Plano Pós-pago,Planos,Loja física,219.51,True
+1452,2025-08-01,Ana,Plano Controle,Planos,Loja física,86.55,False
+1453,2025-08-01,Carla,Plano Pós-pago,Planos,Loja física,122.78,False
+1454,2025-08-01,Ana,Capa e Película,Acessórios,WhatsApp,70.21,False
+1455,2025-08-01,Elisa,Plano Controle,Planos,Loja física,67.19,False
+1456,2025-08-01,Elisa,Smartphone Premium,Aparelhos,Telefone,7989.78,False
+1457,2025-08-01,Ana,Capa e Película,Acessórios,Loja física,113.83,False
+1458,2025-08-01,Bruno,Plano Controle,Planos,Loja física,77.98,False
+1459,2025-08-02,Ana,Plano Controle,Planos,Loja física,65.66,False
+1460,2025-08-02,Bruno,Capa e Película,Acessórios,Loja física,103.55,False
+1461,2025-08-02,Elisa,Capa e Película,Acessórios,WhatsApp,56.64,True
+1462,2025-08-02,Diego,Internet Fibra,Internet,Loja física,140.68,False
+1463,2025-08-02,Carla,Smartphone Intermediário,Aparelhos,Loja física,1716.84,True
+1464,2025-08-02,Diego,Plano Pós-pago,Planos,WhatsApp,184.31,True
+1465,2025-08-02,Elisa,Plano Pós-pago,Planos,Loja física,124.75,True
+1466,2025-08-02,Elisa,Plano Controle,Planos,Loja física,69.17,False
+1467,2025-08-02,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1794.5,True
+1468,2025-08-02,Carla,Plano Controle,Planos,Loja física,77.51,False
+1469,2025-08-04,Bruno,Internet Fibra,Internet,WhatsApp,125.35,False
+1470,2025-08-04,Ana,Plano Controle,Planos,Loja física,70.76,True
+1471,2025-08-04,Carla,Capa e Película,Acessórios,Loja física,102.77,False
+1472,2025-08-04,Ana,Plano Controle,Planos,Loja física,66.0,True
+1473,2025-08-04,Bruno,Plano Pós-pago,Planos,WhatsApp,208.85,True
+1474,2025-08-04,Elisa,Capa e Película,Acessórios,Telefone,100.09,False
+1475,2025-08-05,Ana,Fone Bluetooth,Acessórios,Loja física,346.59,False
+1476,2025-08-05,Bruno,Plano Pós-pago,Planos,Loja física,205.18,False
+1477,2025-08-05,Diego,Internet Fibra,Internet,Loja física,131.79,True
+1478,2025-08-05,Carla,Capa e Película,Acessórios,Loja física,102.78,False
+1479,2025-08-05,Carla,Capa e Película,Acessórios,WhatsApp,64.95,True
+1480,2025-08-05,Diego,Capa e Película,Acessórios,Loja física,75.9,False
+1481,2025-08-06,Elisa,Plano Controle,Planos,Loja física,84.3,False
+1482,2025-08-06,Bruno,Plano Pós-pago,Planos,WhatsApp,172.43,False
+1483,2025-08-06,Bruno,Internet Fibra,Internet,Loja física,162.82,False
+1484,2025-08-06,Elisa,Plano Controle,Planos,Loja física,78.89,False
+1485,2025-08-06,Elisa,Smartphone Intermediário,Aparelhos,Telefone,1482.78,False
+1486,2025-08-06,Ana,Internet Fibra,Internet,Loja física,145.55,False
+1487,2025-08-07,Ana,Capa e Película,Acessórios,Loja física,84.13,True
+1488,2025-08-07,Carla,Smartphone Premium,Aparelhos,Loja física,4276.96,False
+1489,2025-08-07,Ana,Plano Pós-pago,Planos,WhatsApp,129.09,True
+1490,2025-08-07,Ana,Internet Fibra,Internet,WhatsApp,132.86,True
+1491,2025-08-07,Carla,Plano Controle,Planos,Loja física,62.05,False
+1492,2025-08-07,Ana,Capa e Película,Acessórios,Loja física,74.48,False
+1493,2025-08-07,Carla,Internet Fibra,Internet,Telefone,146.99,False
+1494,2025-08-07,Bruno,Smartphone Premium,Aparelhos,Loja física,4569.77,True
+1495,2025-08-07,Elisa,Plano Pós-pago,Planos,Loja física,238.33,False
+1496,2025-08-07,Carla,Internet Fibra,Internet,WhatsApp,123.02,False
+1497,2025-08-07,Diego,Internet Fibra,Internet,WhatsApp,123.79,False
+1498,2025-08-08,Elisa,Plano Controle,Planos,WhatsApp,73.72,False
+1499,2025-08-08,Carla,Plano Controle,Planos,Loja física,88.36,True
+1500,2025-08-08,Bruno,Capa e Película,Acessórios,Loja física,63.25,False
+1501,2025-08-08,Diego,Capa e Película,Acessórios,Loja física,79.38,False
+1502,2025-08-08,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1393.7,False
+1503,2025-08-08,Carla,Plano Pós-pago,Planos,Loja física,185.78,False
+1504,2025-08-08,Diego,Plano Controle,Planos,WhatsApp,71.42,False
+1505,2025-08-08,Bruno,Capa e Película,Acessórios,Loja física,49.07,False
+1506,2025-08-08,Diego,Plano Pós-pago,Planos,Loja física,128.86,False
+1507,2025-08-09,Elisa,Plano Controle,Planos,Loja física,84.6,False
+1508,2025-08-09,Ana,Plano Controle,Planos,Loja física,68.81,False
+1509,2025-08-09,Ana,Plano Pós-pago,Planos,WhatsApp,208.05,True
+1510,2025-08-09,Ana,Plano Pós-pago,Planos,Loja física,207.75,True
+1511,2025-08-09,Elisa,Capa e Película,Acessórios,WhatsApp,91.18,False
+1512,2025-08-09,Bruno,Capa e Película,Acessórios,Loja física,44.09,True
+1513,2025-08-09,Diego,Capa e Película,Acessórios,Telefone,69.87,True
+1514,2025-08-11,Bruno,Fone Bluetooth,Acessórios,Loja física,300.58,True
+1515,2025-08-11,Diego,Capa e Película,Acessórios,WhatsApp,53.33,True
+1516,2025-08-11,Ana,Plano Pós-pago,Planos,Loja física,193.06,True
+1517,2025-08-11,Carla,Plano Controle,Planos,Telefone,63.61,True
+1518,2025-08-11,Ana,Plano Pós-pago,Planos,Loja física,161.1,False
+1519,2025-08-11,Ana,Internet Fibra,Internet,WhatsApp,151.99,False
+1520,2025-08-11,Ana,Plano Controle,Planos,Loja física,77.96,False
+1521,2025-08-11,Carla,Plano Controle,Planos,Telefone,85.5,True
+1522,2025-08-11,Carla,Fone Bluetooth,Acessórios,Telefone,308.79,False
+1523,2025-08-11,Diego,Fone Bluetooth,Acessórios,Loja física,290.51,False
+1524,2025-08-11,Elisa,Plano Pós-pago,Planos,Loja física,163.55,False
+1525,2025-08-12,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1508.18,False
+1526,2025-08-12,Ana,Fone Bluetooth,Acessórios,Loja física,368.93,True
+1527,2025-08-12,Diego,Capa e Película,Acessórios,Loja física,44.69,False
+1528,2025-08-12,Ana,Plano Pós-pago,Planos,Loja física,124.92,False
+1529,2025-08-12,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1594.82,True
+1530,2025-08-12,Diego,Smartphone Intermediário,Aparelhos,Loja física,2178.81,False
+1531,2025-08-12,Ana,Plano Pós-pago,Planos,WhatsApp,163.06,True
+1532,2025-08-12,Elisa,Internet Fibra,Internet,WhatsApp,119.86,False
+1533,2025-08-12,Carla,Capa e Película,Acessórios,Loja física,65.63,False
+1534,2025-08-12,Elisa,Plano Controle,Planos,Loja física,65.76,False
+1535,2025-08-13,Carla,Plano Controle,Planos,WhatsApp,87.94,True
+1536,2025-08-13,Diego,Plano Controle,Planos,Loja física,81.64,True
+1537,2025-08-13,Bruno,Plano Controle,Planos,Loja física,73.44,False
+1538,2025-08-13,Diego,Plano Pós-pago,Planos,Loja física,246.42,False
+1539,2025-08-13,Carla,Plano Controle,Planos,Loja física,82.04,False
+1540,2025-08-13,Diego,Capa e Película,Acessórios,Loja física,70.41,False
+1541,2025-08-13,Elisa,Capa e Película,Acessórios,Loja física,52.12,False
+1542,2025-08-13,Carla,Plano Controle,Planos,Loja física,71.24,False
+1543,2025-08-13,Ana,Plano Controle,Planos,Loja física,64.63,True
+1544,2025-08-13,Carla,Plano Controle,Planos,WhatsApp,74.73,False
+1545,2025-08-14,Elisa,Fone Bluetooth,Acessórios,Loja física,246.77,False
+1546,2025-08-14,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2128.44,False
+1547,2025-08-14,Ana,Smartphone Intermediário,Aparelhos,Loja física,1528.73,False
+1548,2025-08-14,Carla,Capa e Película,Acessórios,Loja física,94.98,False
+1549,2025-08-14,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1517.12,True
+1550,2025-08-14,Carla,Capa e Película,Acessórios,WhatsApp,95.7,False
+1551,2025-08-14,Carla,Plano Controle,Planos,WhatsApp,67.62,False
+1552,2025-08-14,Elisa,Fone Bluetooth,Acessórios,Loja física,331.19,False
+1553,2025-08-14,Bruno,Fone Bluetooth,Acessórios,Loja física,370.2,False
+1554,2025-08-14,Carla,Plano Controle,Planos,WhatsApp,67.58,True
+1555,2025-08-15,Bruno,Plano Pós-pago,Planos,Loja física,233.92,False
+1556,2025-08-15,Carla,Plano Controle,Planos,WhatsApp,70.32,True
+1557,2025-08-15,Elisa,Capa e Película,Acessórios,Loja física,64.55,False
+1558,2025-08-15,Ana,Capa e Película,Acessórios,Loja física,95.61,False
+1559,2025-08-15,Diego,Smartphone Intermediário,Aparelhos,Loja física,1636.19,False
+1560,2025-08-15,Ana,Plano Controle,Planos,Telefone,73.51,False
+1561,2025-08-15,Ana,Plano Controle,Planos,Loja física,82.76,True
+1562,2025-08-15,Bruno,Capa e Película,Acessórios,Loja física,89.85,False
+1563,2025-08-15,Bruno,Plano Controle,Planos,Loja física,68.29,True
+1564,2025-08-15,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1389.73,True
+1565,2025-08-15,Ana,Capa e Película,Acessórios,Loja física,118.91,True
+1566,2025-08-15,Ana,Internet Fibra,Internet,Loja física,178.94,False
+1567,2025-08-15,Carla,Fone Bluetooth,Acessórios,Loja física,228.74,False
+1568,2025-08-16,Elisa,Capa e Película,Acessórios,WhatsApp,115.18,False
+1569,2025-08-16,Ana,Plano Pós-pago,Planos,Loja física,162.92,True
+1570,2025-08-16,Diego,Internet Fibra,Internet,WhatsApp,171.03,True
+1571,2025-08-16,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1928.34,False
+1572,2025-08-16,Carla,Plano Pós-pago,Planos,WhatsApp,181.77,False
+1573,2025-08-16,Elisa,Plano Controle,Planos,Telefone,84.37,True
+1574,2025-08-16,Ana,Plano Pós-pago,Planos,WhatsApp,162.31,False
+1575,2025-08-16,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1372.23,False
+1576,2025-08-18,Elisa,Fone Bluetooth,Acessórios,Telefone,320.18,True
+1577,2025-08-18,Ana,Plano Controle,Planos,Loja física,77.15,False
+1578,2025-08-18,Ana,Internet Fibra,Internet,WhatsApp,124.1,False
+1579,2025-08-18,Elisa,Internet Fibra,Internet,Loja física,135.69,True
+1580,2025-08-18,Bruno,Smartphone Premium,Aparelhos,Loja física,7012.01,False
+1581,2025-08-18,Carla,Plano Controle,Planos,WhatsApp,64.8,False
+1582,2025-08-18,Diego,Capa e Película,Acessórios,Loja física,60.51,False
+1583,2025-08-18,Ana,Capa e Película,Acessórios,Loja física,82.66,False
+1584,2025-08-18,Diego,Plano Controle,Planos,WhatsApp,87.94,False
+1585,2025-08-18,Diego,Smartphone Intermediário,Aparelhos,Loja física,1944.7,False
+1586,2025-08-18,Diego,Plano Pós-pago,Planos,Loja física,231.29,False
+1587,2025-08-18,Ana,Plano Controle,Planos,Loja física,62.66,False
+1588,2025-08-18,Diego,Fone Bluetooth,Acessórios,Loja física,210.22,False
+1589,2025-08-18,Carla,Fone Bluetooth,Acessórios,Loja física,118.47,False
+1590,2025-08-18,Elisa,Capa e Película,Acessórios,Loja física,69.1,False
+1591,2025-08-19,Carla,Capa e Película,Acessórios,Loja física,57.67,False
+1592,2025-08-19,Carla,Internet Fibra,Internet,Loja física,175.42,False
+1593,2025-08-19,Carla,Internet Fibra,Internet,Loja física,111.66,False
+1594,2025-08-19,Diego,Capa e Película,Acessórios,Loja física,64.61,False
+1595,2025-08-19,Elisa,Plano Controle,Planos,WhatsApp,74.34,False
+1596,2025-08-19,Diego,Internet Fibra,Internet,Loja física,178.48,True
+1597,2025-08-20,Elisa,Capa e Película,Acessórios,WhatsApp,44.11,False
+1598,2025-08-20,Carla,Plano Controle,Planos,Loja física,89.52,False
+1599,2025-08-20,Elisa,Capa e Película,Acessórios,Loja física,66.89,False
+1600,2025-08-20,Diego,Fone Bluetooth,Acessórios,Loja física,258.25,True
+1601,2025-08-20,Ana,Capa e Película,Acessórios,WhatsApp,71.4,True
+1602,2025-08-20,Carla,Capa e Película,Acessórios,WhatsApp,107.88,False
+1603,2025-08-20,Ana,Internet Fibra,Internet,Loja física,155.67,True
+1604,2025-08-20,Ana,Plano Controle,Planos,WhatsApp,82.05,True
+1605,2025-08-20,Carla,Capa e Película,Acessórios,WhatsApp,118.98,True
+1606,2025-08-21,Carla,Fone Bluetooth,Acessórios,WhatsApp,377.7,True
+1607,2025-08-21,Ana,Fone Bluetooth,Acessórios,Loja física,393.98,False
+1608,2025-08-21,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1662.59,True
+1609,2025-08-21,Carla,Plano Controle,Planos,WhatsApp,88.63,False
+1610,2025-08-21,Diego,Plano Pós-pago,Planos,WhatsApp,205.6,False
+1611,2025-08-21,Diego,Capa e Película,Acessórios,Loja física,92.16,False
+1612,2025-08-21,Ana,Plano Controle,Planos,Loja física,80.05,False
+1613,2025-08-22,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,2013.91,True
+1614,2025-08-22,Diego,Internet Fibra,Internet,Loja física,145.7,True
+1615,2025-08-22,Elisa,Plano Controle,Planos,WhatsApp,65.54,False
+1616,2025-08-22,Carla,Plano Controle,Planos,Loja física,84.36,False
+1617,2025-08-22,Carla,Internet Fibra,Internet,WhatsApp,163.2,True
+1618,2025-08-22,Elisa,Capa e Película,Acessórios,WhatsApp,54.35,False
+1619,2025-08-22,Carla,Plano Controle,Planos,WhatsApp,63.68,True
+1620,2025-08-22,Ana,Plano Controle,Planos,Loja física,85.53,True
+1621,2025-08-22,Carla,Fone Bluetooth,Acessórios,Loja física,263.23,False
+1622,2025-08-22,Ana,Fone Bluetooth,Acessórios,Loja física,383.76,False
+1623,2025-08-22,Diego,Capa e Película,Acessórios,Loja física,86.07,False
+1624,2025-08-22,Elisa,Internet Fibra,Internet,Loja física,143.05,True
+1625,2025-08-23,Elisa,Plano Controle,Planos,Loja física,65.63,True
+1626,2025-08-23,Elisa,Capa e Película,Acessórios,Loja física,57.18,False
+1627,2025-08-23,Carla,Plano Controle,Planos,Loja física,67.64,False
+1628,2025-08-23,Bruno,Capa e Película,Acessórios,Loja física,60.23,False
+1629,2025-08-23,Carla,Capa e Película,Acessórios,Loja física,98.51,False
+1630,2025-08-23,Ana,Capa e Película,Acessórios,Loja física,92.49,False
+1631,2025-08-23,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2192.2,False
+1632,2025-08-23,Carla,Plano Controle,Planos,Loja física,63.73,True
+1633,2025-08-23,Ana,Internet Fibra,Internet,Loja física,129.02,True
+1634,2025-08-25,Ana,Plano Controle,Planos,Loja física,89.05,False
+1635,2025-08-25,Elisa,Plano Controle,Planos,Loja física,81.84,True
+1636,2025-08-25,Carla,Capa e Película,Acessórios,Loja física,95.94,False
+1637,2025-08-25,Carla,Internet Fibra,Internet,WhatsApp,113.65,False
+1638,2025-08-25,Bruno,Plano Pós-pago,Planos,WhatsApp,245.83,False
+1639,2025-08-25,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1413.81,True
+1640,2025-08-25,Ana,Internet Fibra,Internet,Loja física,130.29,False
+1641,2025-08-25,Diego,Plano Controle,Planos,Telefone,81.22,True
+1642,2025-08-26,Diego,Smartphone Intermediário,Aparelhos,Loja física,2186.62,False
+1643,2025-08-26,Bruno,Internet Fibra,Internet,Loja física,175.32,False
+1644,2025-08-26,Bruno,Capa e Película,Acessórios,WhatsApp,115.7,False
+1645,2025-08-26,Ana,Plano Pós-pago,Planos,Loja física,214.88,False
+1646,2025-08-26,Ana,Plano Controle,Planos,WhatsApp,76.61,False
+1647,2025-08-26,Elisa,Capa e Película,Acessórios,Loja física,80.59,False
+1648,2025-08-26,Carla,Internet Fibra,Internet,Telefone,171.04,False
+1649,2025-08-26,Carla,Plano Pós-pago,Planos,Telefone,216.96,False
+1650,2025-08-26,Diego,Capa e Película,Acessórios,Loja física,99.02,False
+1651,2025-08-26,Elisa,Capa e Película,Acessórios,Loja física,88.64,False
+1652,2025-08-26,Diego,Fone Bluetooth,Acessórios,WhatsApp,256.95,True
+1653,2025-08-26,Elisa,Plano Controle,Planos,Loja física,88.56,False
+1654,2025-08-26,Bruno,Plano Pós-pago,Planos,Loja física,238.82,True
+1655,2025-08-26,Diego,Internet Fibra,Internet,Loja física,123.92,True
+1656,2025-08-27,Ana,Smartphone Intermediário,Aparelhos,Loja física,2138.8,False
+1657,2025-08-27,Ana,Capa e Película,Acessórios,Loja física,89.32,False
+1658,2025-08-27,Carla,Plano Pós-pago,Planos,Loja física,166.0,True
+1659,2025-08-27,Ana,Capa e Película,Acessórios,Loja física,48.01,False
+1660,2025-08-27,Carla,Plano Controle,Planos,Loja física,63.71,False
+1661,2025-08-27,Diego,Plano Controle,Planos,Loja física,71.85,True
+1662,2025-08-27,Ana,Internet Fibra,Internet,WhatsApp,108.69,False
+1663,2025-08-27,Ana,Capa e Película,Acessórios,Loja física,74.62,False
+1664,2025-08-27,Ana,Capa e Película,Acessórios,Loja física,43.12,False
+1665,2025-08-27,Elisa,Capa e Película,Acessórios,Loja física,55.82,False
+1666,2025-08-28,Bruno,Smartphone Premium,Aparelhos,Loja física,6199.49,False
+1667,2025-08-28,Bruno,Capa e Película,Acessórios,WhatsApp,110.44,False
+1668,2025-08-28,Elisa,Fone Bluetooth,Acessórios,Loja física,132.82,True
+1669,2025-08-28,Ana,Plano Controle,Planos,Loja física,83.01,True
+1670,2025-08-28,Bruno,Smartphone Premium,Aparelhos,Telefone,6948.73,False
+1671,2025-08-28,Carla,Plano Pós-pago,Planos,WhatsApp,152.2,True
+1672,2025-08-28,Bruno,Internet Fibra,Internet,WhatsApp,169.12,False
+1673,2025-08-28,Elisa,Plano Controle,Planos,Loja física,81.18,False
+1674,2025-08-28,Carla,Capa e Película,Acessórios,Loja física,119.3,False
+1675,2025-08-28,Ana,Smartphone Intermediário,Aparelhos,Loja física,1333.53,False
+1676,2025-08-28,Carla,Fone Bluetooth,Acessórios,Loja física,127.18,True
+1677,2025-08-28,Bruno,Plano Pós-pago,Planos,Loja física,150.08,True
+1678,2025-08-28,Carla,Internet Fibra,Internet,Loja física,124.33,True
+1679,2025-08-29,Bruno,Plano Pós-pago,Planos,Loja física,125.31,True
+1680,2025-08-29,Ana,Capa e Película,Acessórios,Loja física,112.58,True
+1681,2025-08-29,Elisa,Plano Controle,Planos,Loja física,69.12,True
+1682,2025-08-29,Carla,Plano Controle,Planos,WhatsApp,69.93,False
+1683,2025-08-29,Diego,Plano Pós-pago,Planos,Loja física,168.3,False
+1684,2025-08-29,Bruno,Plano Controle,Planos,WhatsApp,63.9,False
+1685,2025-08-29,Carla,Plano Controle,Planos,Telefone,79.62,True
+1686,2025-08-29,Elisa,Capa e Película,Acessórios,Loja física,83.63,True
+1687,2025-08-30,Elisa,Capa e Película,Acessórios,Loja física,97.56,True
+1688,2025-08-30,Carla,Plano Controle,Planos,Loja física,86.3,False
+1689,2025-08-30,Elisa,Capa e Película,Acessórios,WhatsApp,75.78,False
+1690,2025-08-30,Ana,Capa e Película,Acessórios,Loja física,114.41,False
+1691,2025-08-30,Carla,Plano Controle,Planos,WhatsApp,63.86,True
+1692,2025-08-30,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1965.64,False
+1693,2025-08-30,Elisa,Smartphone Premium,Aparelhos,Telefone,4661.07,False
+1694,2025-08-30,Diego,Plano Pós-pago,Planos,Loja física,155.28,True
+1695,2025-08-30,Ana,Plano Controle,Planos,WhatsApp,86.36,False
+1696,2025-08-30,Diego,Internet Fibra,Internet,Loja física,124.26,True
+1697,2025-08-30,Carla,Capa e Película,Acessórios,Loja física,43.55,True
+1698,2025-09-01,Elisa,Capa e Película,Acessórios,Loja física,103.15,False
+1699,2025-09-01,Elisa,Plano Controle,Planos,Loja física,60.03,True
+1700,2025-09-01,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1933.92,False
+1701,2025-09-01,Bruno,Capa e Película,Acessórios,Loja física,65.87,True
+1702,2025-09-01,Elisa,Capa e Película,Acessórios,Loja física,117.12,True
+1703,2025-09-01,Carla,Fone Bluetooth,Acessórios,Telefone,333.36,False
+1704,2025-09-01,Diego,Plano Controle,Planos,Loja física,79.6,False
+1705,2025-09-01,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1497.58,True
+1706,2025-09-01,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1439.08,True
+1707,2025-09-02,Bruno,Capa e Película,Acessórios,Telefone,47.4,True
+1708,2025-09-02,Elisa,Plano Controle,Planos,Loja física,74.71,False
+1709,2025-09-02,Ana,Smartphone Intermediário,Aparelhos,Loja física,1458.96,False
+1710,2025-09-02,Ana,Smartphone Intermediário,Aparelhos,Loja física,1519.73,False
+1711,2025-09-02,Ana,Fone Bluetooth,Acessórios,Loja física,317.93,False
+1712,2025-09-02,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2042.91,False
+1713,2025-09-02,Ana,Smartphone Intermediário,Aparelhos,Loja física,1374.24,True
+1714,2025-09-02,Ana,Smartphone Intermediário,Aparelhos,Telefone,2160.86,True
+1715,2025-09-03,Ana,Capa e Película,Acessórios,Loja física,84.93,False
+1716,2025-09-03,Bruno,Plano Controle,Planos,Loja física,61.67,False
+1717,2025-09-03,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1391.53,True
+1718,2025-09-03,Elisa,Internet Fibra,Internet,Loja física,172.96,True
+1719,2025-09-03,Ana,Internet Fibra,Internet,WhatsApp,118.06,False
+1720,2025-09-03,Elisa,Plano Pós-pago,Planos,WhatsApp,134.6,True
+1721,2025-09-03,Ana,Plano Controle,Planos,Telefone,70.71,False
+1722,2025-09-04,Elisa,Plano Controle,Planos,Telefone,86.86,False
+1723,2025-09-04,Carla,Plano Controle,Planos,Loja física,80.37,True
+1724,2025-09-04,Bruno,Smartphone Premium,Aparelhos,WhatsApp,5392.54,True
+1725,2025-09-04,Diego,Fone Bluetooth,Acessórios,Telefone,343.12,False
+1726,2025-09-04,Ana,Plano Controle,Planos,Telefone,64.45,False
+1727,2025-09-05,Diego,Capa e Película,Acessórios,Loja física,45.29,False
+1728,2025-09-05,Bruno,Fone Bluetooth,Acessórios,Loja física,398.33,True
+1729,2025-09-05,Bruno,Plano Pós-pago,Planos,Loja física,210.13,False
+1730,2025-09-05,Bruno,Capa e Película,Acessórios,WhatsApp,92.22,True
+1731,2025-09-05,Carla,Plano Pós-pago,Planos,Loja física,189.21,False
+1732,2025-09-05,Carla,Plano Pós-pago,Planos,Loja física,195.11,False
+1733,2025-09-06,Diego,Capa e Película,Acessórios,Loja física,40.13,False
+1734,2025-09-06,Carla,Plano Controle,Planos,Telefone,87.62,True
+1735,2025-09-06,Elisa,Plano Pós-pago,Planos,WhatsApp,226.46,True
+1736,2025-09-06,Elisa,Plano Controle,Planos,Telefone,87.38,True
+1737,2025-09-06,Ana,Capa e Película,Acessórios,Loja física,116.86,False
+1738,2025-09-06,Ana,Plano Pós-pago,Planos,Telefone,168.31,False
+1739,2025-09-06,Ana,Smartphone Premium,Aparelhos,WhatsApp,7480.91,True
+1740,2025-09-06,Ana,Plano Pós-pago,Planos,Loja física,193.98,False
+1741,2025-09-06,Ana,Plano Controle,Planos,WhatsApp,82.43,False
+1742,2025-09-06,Bruno,Plano Pós-pago,Planos,Loja física,221.57,False
+1743,2025-09-08,Ana,Capa e Película,Acessórios,WhatsApp,80.16,True
+1744,2025-09-08,Diego,Capa e Película,Acessórios,WhatsApp,84.23,False
+1745,2025-09-08,Carla,Fone Bluetooth,Acessórios,WhatsApp,227.0,True
+1746,2025-09-08,Carla,Fone Bluetooth,Acessórios,Telefone,137.44,True
+1747,2025-09-08,Ana,Smartphone Intermediário,Aparelhos,Loja física,1970.4,False
+1748,2025-09-08,Elisa,Capa e Película,Acessórios,Loja física,64.96,False
+1749,2025-09-08,Ana,Capa e Película,Acessórios,WhatsApp,91.63,True
+1750,2025-09-09,Ana,Plano Controle,Planos,Loja física,85.39,True
+1751,2025-09-09,Carla,Plano Pós-pago,Planos,Loja física,197.61,False
+1752,2025-09-09,Carla,Plano Pós-pago,Planos,Loja física,124.2,True
+1753,2025-09-09,Carla,Fone Bluetooth,Acessórios,Loja física,336.97,True
+1754,2025-09-09,Elisa,Plano Pós-pago,Planos,Loja física,166.35,True
+1755,2025-09-09,Ana,Plano Pós-pago,Planos,WhatsApp,214.33,False
+1756,2025-09-09,Ana,Capa e Película,Acessórios,Loja física,99.22,True
+1757,2025-09-09,Ana,Capa e Película,Acessórios,Loja física,70.47,False
+1758,2025-09-09,Bruno,Capa e Película,Acessórios,Loja física,76.95,False
+1759,2025-09-10,Elisa,Capa e Película,Acessórios,WhatsApp,101.41,True
+1760,2025-09-10,Carla,Fone Bluetooth,Acessórios,WhatsApp,295.32,False
+1761,2025-09-10,Diego,Plano Pós-pago,Planos,Loja física,166.83,False
+1762,2025-09-10,Elisa,Internet Fibra,Internet,WhatsApp,131.0,True
+1763,2025-09-10,Ana,Smartphone Intermediário,Aparelhos,Loja física,1864.01,False
+1764,2025-09-10,Ana,Capa e Película,Acessórios,WhatsApp,83.67,False
+1765,2025-09-10,Ana,Capa e Película,Acessórios,Loja física,65.0,False
+1766,2025-09-10,Bruno,Plano Controle,Planos,Loja física,62.67,True
+1767,2025-09-10,Bruno,Capa e Película,Acessórios,Loja física,60.38,False
+1768,2025-09-10,Ana,Smartphone Intermediário,Aparelhos,Loja física,1810.86,True
+1769,2025-09-10,Bruno,Capa e Película,Acessórios,WhatsApp,113.27,True
+1770,2025-09-11,Elisa,Plano Pós-pago,Planos,Telefone,168.57,False
+1771,2025-09-11,Bruno,Internet Fibra,Internet,WhatsApp,154.59,False
+1772,2025-09-11,Diego,Smartphone Intermediário,Aparelhos,Loja física,2038.11,True
+1773,2025-09-11,Bruno,Capa e Película,Acessórios,Loja física,71.84,True
+1774,2025-09-11,Carla,Plano Pós-pago,Planos,Loja física,180.55,False
+1775,2025-09-11,Carla,Capa e Película,Acessórios,Loja física,98.44,False
+1776,2025-09-11,Diego,Fone Bluetooth,Acessórios,Loja física,198.52,True
+1777,2025-09-11,Carla,Fone Bluetooth,Acessórios,WhatsApp,242.77,True
+1778,2025-09-11,Ana,Plano Controle,Planos,Loja física,79.2,True
+1779,2025-09-11,Carla,Plano Controle,Planos,Loja física,88.08,False
+1780,2025-09-12,Elisa,Plano Controle,Planos,Telefone,80.5,True
+1781,2025-09-12,Ana,Smartphone Intermediário,Aparelhos,Loja física,1663.56,True
+1782,2025-09-12,Elisa,Capa e Película,Acessórios,Loja física,93.47,True
+1783,2025-09-12,Ana,Capa e Película,Acessórios,Telefone,67.26,False
+1784,2025-09-12,Bruno,Plano Controle,Planos,Loja física,74.25,False
+1785,2025-09-13,Diego,Plano Controle,Planos,Loja física,80.78,False
+1786,2025-09-13,Diego,Plano Controle,Planos,Loja física,62.32,False
+1787,2025-09-13,Bruno,Smartphone Intermediário,Aparelhos,Telefone,2144.07,False
+1788,2025-09-13,Bruno,Capa e Película,Acessórios,Loja física,76.59,True
+1789,2025-09-13,Ana,Capa e Película,Acessórios,Telefone,72.41,False
+1790,2025-09-13,Carla,Plano Controle,Planos,WhatsApp,63.76,False
+1791,2025-09-13,Ana,Fone Bluetooth,Acessórios,Loja física,393.61,False
+1792,2025-09-13,Ana,Internet Fibra,Internet,Loja física,127.84,False
+1793,2025-09-13,Carla,Fone Bluetooth,Acessórios,Loja física,344.03,True
+1794,2025-09-15,Diego,Capa e Película,Acessórios,Loja física,76.38,False
+1795,2025-09-15,Carla,Plano Pós-pago,Planos,Loja física,219.45,True
+1796,2025-09-15,Carla,Plano Controle,Planos,Loja física,77.84,False
+1797,2025-09-15,Elisa,Plano Pós-pago,Planos,WhatsApp,176.86,True
+1798,2025-09-15,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,2194.83,False
+1799,2025-09-15,Diego,Plano Controle,Planos,Loja física,72.33,False
+1800,2025-09-15,Elisa,Capa e Película,Acessórios,Loja física,75.43,False
+1801,2025-09-15,Bruno,Plano Controle,Planos,Loja física,66.68,False
+1802,2025-09-15,Ana,Plano Pós-pago,Planos,Loja física,136.17,False
+1803,2025-09-15,Bruno,Fone Bluetooth,Acessórios,WhatsApp,311.05,False
+1804,2025-09-16,Bruno,Plano Controle,Planos,Loja física,68.5,False
+1805,2025-09-16,Elisa,Plano Pós-pago,Planos,WhatsApp,173.9,True
+1806,2025-09-16,Bruno,Capa e Película,Acessórios,Loja física,52.17,False
+1807,2025-09-16,Elisa,Capa e Película,Acessórios,Loja física,66.71,False
+1808,2025-09-16,Bruno,Fone Bluetooth,Acessórios,Telefone,157.7,False
+1809,2025-09-16,Elisa,Capa e Película,Acessórios,Loja física,50.21,False
+1810,2025-09-17,Carla,Capa e Película,Acessórios,Loja física,47.87,False
+1811,2025-09-17,Carla,Internet Fibra,Internet,WhatsApp,167.43,False
+1812,2025-09-17,Carla,Plano Controle,Planos,Telefone,66.1,True
+1813,2025-09-17,Carla,Internet Fibra,Internet,Loja física,102.22,False
+1814,2025-09-17,Ana,Fone Bluetooth,Acessórios,Loja física,322.6,True
+1815,2025-09-17,Carla,Internet Fibra,Internet,Loja física,119.17,False
+1816,2025-09-17,Carla,Plano Pós-pago,Planos,Loja física,221.39,False
+1817,2025-09-17,Diego,Capa e Película,Acessórios,Loja física,114.7,False
+1818,2025-09-17,Carla,Smartphone Intermediário,Aparelhos,Loja física,1712.21,False
+1819,2025-09-18,Bruno,Plano Controle,Planos,WhatsApp,62.77,False
+1820,2025-09-18,Elisa,Plano Pós-pago,Planos,Loja física,183.82,True
+1821,2025-09-18,Elisa,Plano Controle,Planos,Loja física,80.61,False
+1822,2025-09-18,Elisa,Plano Pós-pago,Planos,WhatsApp,143.36,True
+1823,2025-09-18,Carla,Plano Controle,Planos,Loja física,60.93,False
+1824,2025-09-18,Carla,Fone Bluetooth,Acessórios,Loja física,263.84,True
+1825,2025-09-18,Elisa,Capa e Película,Acessórios,Loja física,42.26,True
+1826,2025-09-19,Ana,Capa e Película,Acessórios,Loja física,66.1,True
+1827,2025-09-19,Elisa,Capa e Película,Acessórios,Loja física,78.43,False
+1828,2025-09-19,Carla,Plano Pós-pago,Planos,Loja física,216.87,False
+1829,2025-09-19,Bruno,Internet Fibra,Internet,Loja física,113.83,False
+1830,2025-09-19,Bruno,Capa e Película,Acessórios,Loja física,86.59,False
+1831,2025-09-19,Diego,Plano Pós-pago,Planos,Telefone,183.41,False
+1832,2025-09-20,Diego,Internet Fibra,Internet,WhatsApp,149.82,False
+1833,2025-09-20,Carla,Internet Fibra,Internet,Loja física,150.61,True
+1834,2025-09-20,Ana,Plano Controle,Planos,Loja física,77.6,True
+1835,2025-09-20,Diego,Capa e Película,Acessórios,Telefone,68.08,True
+1836,2025-09-20,Bruno,Plano Controle,Planos,WhatsApp,70.72,True
+1837,2025-09-20,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1409.07,True
+1838,2025-09-20,Bruno,Plano Controle,Planos,Loja física,83.85,False
+1839,2025-09-22,Carla,Smartphone Intermediário,Aparelhos,Loja física,1549.24,False
+1840,2025-09-22,Elisa,Capa e Película,Acessórios,Loja física,111.31,False
+1841,2025-09-22,Bruno,Capa e Película,Acessórios,Loja física,55.67,False
+1842,2025-09-22,Elisa,Internet Fibra,Internet,Loja física,109.92,True
+1843,2025-09-22,Bruno,Plano Pós-pago,Planos,Loja física,157.04,False
+1844,2025-09-23,Elisa,Capa e Película,Acessórios,Telefone,62.65,False
+1845,2025-09-23,Elisa,Plano Pós-pago,Planos,Telefone,125.08,False
+1846,2025-09-23,Ana,Plano Controle,Planos,WhatsApp,81.69,True
+1847,2025-09-23,Bruno,Capa e Película,Acessórios,Loja física,64.95,False
+1848,2025-09-23,Diego,Plano Pós-pago,Planos,Loja física,230.32,False
+1849,2025-09-23,Bruno,Plano Controle,Planos,Loja física,60.87,True
+1850,2025-09-23,Ana,Plano Controle,Planos,Loja física,80.62,False
+1851,2025-09-24,Bruno,Capa e Película,Acessórios,Telefone,119.07,False
+1852,2025-09-24,Bruno,Capa e Película,Acessórios,WhatsApp,48.76,False
+1853,2025-09-24,Bruno,Plano Controle,Planos,Loja física,84.36,True
+1854,2025-09-24,Ana,Plano Controle,Planos,Loja física,63.78,False
+1855,2025-09-24,Elisa,Capa e Película,Acessórios,Telefone,72.96,False
+1856,2025-09-24,Carla,Plano Controle,Planos,Loja física,79.83,False
+1857,2025-09-24,Diego,Plano Pós-pago,Planos,Loja física,154.29,True
+1858,2025-09-24,Carla,Plano Controle,Planos,WhatsApp,79.77,False
+1859,2025-09-25,Ana,Plano Controle,Planos,Telefone,61.8,True
+1860,2025-09-25,Elisa,Plano Controle,Planos,Loja física,63.13,True
+1861,2025-09-25,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1983.44,True
+1862,2025-09-25,Ana,Internet Fibra,Internet,Loja física,173.12,True
+1863,2025-09-25,Elisa,Plano Pós-pago,Planos,WhatsApp,186.74,False
+1864,2025-09-25,Bruno,Plano Controle,Planos,Loja física,69.2,False
+1865,2025-09-25,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1969.52,True
+1866,2025-09-25,Ana,Capa e Película,Acessórios,Loja física,92.85,False
+1867,2025-09-25,Elisa,Plano Pós-pago,Planos,Loja física,176.08,True
+1868,2025-09-26,Bruno,Plano Controle,Planos,Loja física,79.45,False
+1869,2025-09-26,Bruno,Internet Fibra,Internet,Loja física,147.51,False
+1870,2025-09-26,Carla,Internet Fibra,Internet,WhatsApp,151.7,False
+1871,2025-09-26,Ana,Plano Controle,Planos,Loja física,67.98,True
+1872,2025-09-27,Ana,Plano Controle,Planos,Loja física,81.46,False
+1873,2025-09-27,Diego,Plano Controle,Planos,WhatsApp,68.04,True
+1874,2025-09-27,Bruno,Capa e Película,Acessórios,Loja física,87.61,False
+1875,2025-09-27,Carla,Plano Controle,Planos,WhatsApp,74.29,True
+1876,2025-09-27,Ana,Capa e Película,Acessórios,Loja física,45.46,True
+1877,2025-09-27,Ana,Capa e Película,Acessórios,Loja física,77.87,True
+1878,2025-09-27,Bruno,Plano Controle,Planos,Loja física,80.37,False
+1879,2025-09-27,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1738.48,True
+1880,2025-09-29,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1771.74,True
+1881,2025-09-29,Ana,Plano Controle,Planos,Loja física,82.08,False
+1882,2025-09-29,Elisa,Capa e Película,Acessórios,Loja física,78.82,False
+1883,2025-09-29,Bruno,Plano Controle,Planos,WhatsApp,86.73,False
+1884,2025-09-29,Elisa,Capa e Película,Acessórios,Loja física,48.92,False
+1885,2025-09-29,Ana,Capa e Película,Acessórios,Telefone,108.4,False
+1886,2025-09-29,Carla,Plano Controle,Planos,Loja física,82.22,False
+1887,2025-09-29,Diego,Plano Pós-pago,Planos,Loja física,244.12,False
+1888,2025-09-29,Elisa,Fone Bluetooth,Acessórios,WhatsApp,369.67,False
+1889,2025-09-29,Carla,Fone Bluetooth,Acessórios,Loja física,303.62,False
+1890,2025-09-29,Bruno,Plano Pós-pago,Planos,Telefone,160.2,True
+1891,2025-09-30,Bruno,Internet Fibra,Internet,Loja física,134.67,False
+1892,2025-09-30,Diego,Fone Bluetooth,Acessórios,Loja física,390.74,False
+1893,2025-09-30,Carla,Smartphone Premium,Aparelhos,Loja física,7865.69,False
+1894,2025-09-30,Bruno,Smartphone Premium,Aparelhos,Loja física,7198.14,True
+1895,2025-09-30,Bruno,Plano Controle,Planos,Loja física,61.59,True
+1896,2025-09-30,Diego,Internet Fibra,Internet,Loja física,120.1,False
+1897,2025-09-30,Elisa,Plano Pós-pago,Planos,WhatsApp,219.95,True
+1898,2025-09-30,Bruno,Plano Controle,Planos,Telefone,65.89,False
+1899,2025-09-30,Ana,Plano Controle,Planos,Loja física,70.63,False
+1900,2025-09-30,Carla,Smartphone Intermediário,Aparelhos,Telefone,1387.32,True
+1901,2025-09-30,Bruno,Plano Pós-pago,Planos,Loja física,208.25,True
+1902,2025-10-01,Ana,Plano Controle,Planos,Loja física,69.02,True
+1903,2025-10-01,Carla,Smartphone Intermediário,Aparelhos,Loja física,1637.37,False
+1904,2025-10-01,Ana,Internet Fibra,Internet,Loja física,125.05,False
+1905,2025-10-01,Carla,Capa e Película,Acessórios,Loja física,73.54,False
+1906,2025-10-02,Carla,Plano Controle,Planos,Telefone,72.62,False
+1907,2025-10-02,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1759.99,True
+1908,2025-10-02,Carla,Internet Fibra,Internet,Loja física,160.42,False
+1909,2025-10-02,Ana,Plano Pós-pago,Planos,WhatsApp,233.73,False
+1910,2025-10-02,Ana,Plano Controle,Planos,WhatsApp,79.49,True
+1911,2025-10-02,Bruno,Plano Controle,Planos,Loja física,69.93,True
+1912,2025-10-03,Ana,Capa e Película,Acessórios,Loja física,51.43,False
+1913,2025-10-03,Ana,Internet Fibra,Internet,WhatsApp,168.17,True
+1914,2025-10-03,Elisa,Plano Pós-pago,Planos,Loja física,183.03,False
+1915,2025-10-03,Ana,Plano Controle,Planos,Loja física,63.62,True
+1916,2025-10-03,Carla,Plano Controle,Planos,WhatsApp,73.3,True
+1917,2025-10-03,Bruno,Plano Controle,Planos,Telefone,84.6,False
+1918,2025-10-03,Elisa,Internet Fibra,Internet,WhatsApp,168.74,False
+1919,2025-10-03,Carla,Internet Fibra,Internet,Loja física,165.47,False
+1920,2025-10-04,Diego,Plano Controle,Planos,Loja física,74.27,True
+1921,2025-10-04,Elisa,Smartphone Premium,Aparelhos,Loja física,6669.8,False
+1922,2025-10-04,Ana,Capa e Película,Acessórios,Loja física,73.89,True
+1923,2025-10-04,Carla,Internet Fibra,Internet,Loja física,124.21,False
+1924,2025-10-06,Elisa,Plano Controle,Planos,Telefone,74.03,False
+1925,2025-10-06,Elisa,Plano Pós-pago,Planos,Loja física,231.25,False
+1926,2025-10-06,Diego,Plano Pós-pago,Planos,Loja física,128.15,False
+1927,2025-10-06,Diego,Plano Pós-pago,Planos,Loja física,212.96,False
+1928,2025-10-06,Diego,Plano Pós-pago,Planos,Loja física,171.2,False
+1929,2025-10-06,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1892.07,False
+1930,2025-10-06,Diego,Fone Bluetooth,Acessórios,Loja física,138.73,True
+1931,2025-10-06,Bruno,Fone Bluetooth,Acessórios,Loja física,221.03,True
+1932,2025-10-06,Ana,Capa e Película,Acessórios,Loja física,48.4,False
+1933,2025-10-06,Diego,Internet Fibra,Internet,Telefone,164.67,False
+1934,2025-10-06,Elisa,Plano Controle,Planos,Loja física,86.76,False
+1935,2025-10-06,Ana,Plano Pós-pago,Planos,Loja física,134.87,False
+1936,2025-10-07,Diego,Plano Controle,Planos,Loja física,85.21,False
+1937,2025-10-07,Diego,Plano Pós-pago,Planos,Loja física,248.54,False
+1938,2025-10-07,Bruno,Plano Controle,Planos,Loja física,68.57,True
+1939,2025-10-07,Elisa,Plano Controle,Planos,WhatsApp,65.76,False
+1940,2025-10-07,Diego,Smartphone Intermediário,Aparelhos,Loja física,2028.01,False
+1941,2025-10-07,Bruno,Plano Pós-pago,Planos,Loja física,129.35,True
+1942,2025-10-08,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1812.33,False
+1943,2025-10-08,Carla,Plano Pós-pago,Planos,Loja física,137.91,True
+1944,2025-10-08,Bruno,Internet Fibra,Internet,Loja física,106.24,False
+1945,2025-10-08,Ana,Plano Pós-pago,Planos,Loja física,198.18,True
+1946,2025-10-08,Elisa,Plano Controle,Planos,Telefone,67.53,False
+1947,2025-10-08,Elisa,Plano Controle,Planos,Telefone,62.23,False
+1948,2025-10-08,Elisa,Capa e Película,Acessórios,Loja física,71.84,True
+1949,2025-10-08,Ana,Capa e Película,Acessórios,Loja física,113.29,True
+1950,2025-10-09,Bruno,Plano Controle,Planos,Loja física,70.03,False
+1951,2025-10-09,Carla,Plano Controle,Planos,WhatsApp,87.72,False
+1952,2025-10-10,Elisa,Plano Controle,Planos,Telefone,81.08,False
+1953,2025-10-10,Elisa,Plano Controle,Planos,Telefone,77.93,False
+1954,2025-10-10,Carla,Plano Controle,Planos,Telefone,68.11,True
+1955,2025-10-10,Carla,Plano Controle,Planos,WhatsApp,72.94,True
+1956,2025-10-10,Elisa,Capa e Película,Acessórios,Loja física,44.33,False
+1957,2025-10-10,Carla,Capa e Película,Acessórios,WhatsApp,94.46,False
+1958,2025-10-10,Ana,Internet Fibra,Internet,WhatsApp,155.63,False
+1959,2025-10-10,Ana,Internet Fibra,Internet,Loja física,171.76,False
+1960,2025-10-10,Ana,Plano Pós-pago,Planos,Loja física,127.52,True
+1961,2025-10-10,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,2098.5,False
+1962,2025-10-11,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1946.84,False
+1963,2025-10-11,Ana,Plano Controle,Planos,Loja física,61.3,True
+1964,2025-10-11,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1844.51,False
+1965,2025-10-11,Ana,Plano Controle,Planos,Loja física,76.3,False
+1966,2025-10-11,Bruno,Capa e Película,Acessórios,Telefone,57.52,False
+1967,2025-10-11,Diego,Fone Bluetooth,Acessórios,Loja física,295.99,False
+1968,2025-10-11,Diego,Plano Pós-pago,Planos,Loja física,127.01,False
+1969,2025-10-13,Ana,Plano Pós-pago,Planos,Loja física,246.86,True
+1970,2025-10-13,Ana,Capa e Película,Acessórios,Loja física,105.21,True
+1971,2025-10-13,Diego,Fone Bluetooth,Acessórios,Loja física,236.03,True
+1972,2025-10-13,Ana,Internet Fibra,Internet,Loja física,130.72,False
+1973,2025-10-13,Bruno,Plano Controle,Planos,Loja física,74.85,False
+1974,2025-10-13,Ana,Plano Pós-pago,Planos,Loja física,143.97,False
+1975,2025-10-13,Bruno,Plano Controle,Planos,Loja física,70.42,True
+1976,2025-10-14,Elisa,Smartphone Intermediário,Aparelhos,Telefone,2115.7,False
+1977,2025-10-14,Diego,Smartphone Intermediário,Aparelhos,Loja física,2045.32,False
+1978,2025-10-14,Diego,Internet Fibra,Internet,WhatsApp,104.56,True
+1979,2025-10-14,Diego,Plano Pós-pago,Planos,WhatsApp,231.6,False
+1980,2025-10-15,Carla,Smartphone Intermediário,Aparelhos,Loja física,1642.16,False
+1981,2025-10-15,Ana,Fone Bluetooth,Acessórios,Loja física,339.78,False
+1982,2025-10-15,Bruno,Plano Controle,Planos,Loja física,70.12,False
+1983,2025-10-15,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,2003.18,False
+1984,2025-10-15,Ana,Smartphone Intermediário,Aparelhos,Loja física,1587.89,True
+1985,2025-10-16,Carla,Plano Controle,Planos,Loja física,73.98,False
+1986,2025-10-16,Elisa,Internet Fibra,Internet,Loja física,104.68,False
+1987,2025-10-16,Carla,Plano Pós-pago,Planos,Loja física,128.32,True
+1988,2025-10-16,Bruno,Capa e Película,Acessórios,WhatsApp,50.08,False
+1989,2025-10-16,Carla,Plano Controle,Planos,Loja física,63.42,True
+1990,2025-10-16,Elisa,Smartphone Premium,Aparelhos,Loja física,4166.82,False
+1991,2025-10-16,Diego,Plano Controle,Planos,Loja física,67.71,False
+1992,2025-10-16,Bruno,Capa e Película,Acessórios,WhatsApp,87.95,True
+1993,2025-10-16,Carla,Plano Controle,Planos,Loja física,67.1,True
+1994,2025-10-17,Diego,Plano Pós-pago,Planos,WhatsApp,138.59,True
+1995,2025-10-17,Bruno,Capa e Película,Acessórios,Loja física,92.06,False
+1996,2025-10-17,Carla,Fone Bluetooth,Acessórios,Loja física,113.28,False
+1997,2025-10-17,Ana,Capa e Película,Acessórios,Loja física,104.54,False
+1998,2025-10-17,Carla,Capa e Película,Acessórios,Loja física,67.42,True
+1999,2025-10-18,Ana,Capa e Película,Acessórios,WhatsApp,70.39,False
+2000,2025-10-18,Ana,Plano Controle,Planos,Telefone,66.73,False
+2001,2025-10-18,Carla,Smartphone Intermediário,Aparelhos,Loja física,1958.74,False
+2002,2025-10-18,Ana,Internet Fibra,Internet,Loja física,141.95,False
+2003,2025-10-18,Elisa,Plano Pós-pago,Planos,Loja física,151.71,True
+2004,2025-10-18,Bruno,Capa e Película,Acessórios,Loja física,99.76,True
+2005,2025-10-18,Diego,Plano Controle,Planos,WhatsApp,70.85,False
+2006,2025-10-18,Elisa,Internet Fibra,Internet,WhatsApp,148.41,False
+2007,2025-10-18,Carla,Plano Pós-pago,Planos,WhatsApp,136.28,False
+2008,2025-10-18,Bruno,Capa e Película,Acessórios,Loja física,50.95,True
+2009,2025-10-18,Bruno,Plano Pós-pago,Planos,Loja física,174.72,False
+2010,2025-10-18,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,2108.89,False
+2011,2025-10-18,Ana,Plano Controle,Planos,Loja física,76.63,False
+2012,2025-10-20,Carla,Plano Controle,Planos,WhatsApp,89.69,True
+2013,2025-10-20,Elisa,Capa e Película,Acessórios,Telefone,68.25,False
+2014,2025-10-20,Diego,Smartphone Intermediário,Aparelhos,Loja física,2106.68,False
+2015,2025-10-20,Carla,Smartphone Intermediário,Aparelhos,Telefone,1339.71,False
+2016,2025-10-20,Carla,Plano Pós-pago,Planos,Loja física,178.46,False
+2017,2025-10-20,Carla,Plano Pós-pago,Planos,Loja física,143.84,False
+2018,2025-10-20,Elisa,Fone Bluetooth,Acessórios,Loja física,368.58,False
+2019,2025-10-20,Diego,Plano Pós-pago,Planos,Loja física,177.01,False
+2020,2025-10-21,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1566.61,True
+2021,2025-10-21,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2058.66,False
+2022,2025-10-21,Bruno,Plano Pós-pago,Planos,Loja física,138.61,False
+2023,2025-10-21,Elisa,Capa e Película,Acessórios,Loja física,81.43,False
+2024,2025-10-21,Ana,Smartphone Intermediário,Aparelhos,Loja física,1405.7,True
+2025,2025-10-21,Elisa,Internet Fibra,Internet,Loja física,173.41,False
+2026,2025-10-21,Elisa,Capa e Película,Acessórios,WhatsApp,51.18,True
+2027,2025-10-22,Elisa,Plano Controle,Planos,Telefone,76.18,False
+2028,2025-10-22,Elisa,Plano Controle,Planos,Loja física,66.08,False
+2029,2025-10-22,Diego,Smartphone Intermediário,Aparelhos,Loja física,2046.93,True
+2030,2025-10-22,Diego,Plano Controle,Planos,WhatsApp,73.32,False
+2031,2025-10-22,Elisa,Plano Controle,Planos,Telefone,81.94,True
+2032,2025-10-22,Ana,Plano Pós-pago,Planos,WhatsApp,214.55,True
+2033,2025-10-22,Bruno,Internet Fibra,Internet,Loja física,141.02,False
+2034,2025-10-22,Bruno,Capa e Película,Acessórios,Telefone,74.57,False
+2035,2025-10-22,Bruno,Capa e Película,Acessórios,WhatsApp,92.79,False
+2036,2025-10-22,Carla,Plano Controle,Planos,Loja física,64.1,False
+2037,2025-10-22,Diego,Fone Bluetooth,Acessórios,Loja física,145.33,False
+2038,2025-10-23,Bruno,Capa e Película,Acessórios,Loja física,109.97,False
+2039,2025-10-23,Diego,Capa e Película,Acessórios,Loja física,45.28,False
+2040,2025-10-23,Ana,Plano Controle,Planos,Loja física,67.88,False
+2041,2025-10-23,Carla,Smartphone Intermediário,Aparelhos,Loja física,1890.25,True
+2042,2025-10-24,Carla,Plano Pós-pago,Planos,WhatsApp,170.98,False
+2043,2025-10-24,Ana,Internet Fibra,Internet,Loja física,170.46,False
+2044,2025-10-24,Elisa,Plano Pós-pago,Planos,Loja física,206.1,True
+2045,2025-10-24,Bruno,Internet Fibra,Internet,Loja física,155.75,False
+2046,2025-10-24,Carla,Capa e Película,Acessórios,WhatsApp,79.03,False
+2047,2025-10-24,Bruno,Plano Controle,Planos,Loja física,86.68,False
+2048,2025-10-24,Diego,Plano Controle,Planos,Loja física,69.52,False
+2049,2025-10-24,Bruno,Internet Fibra,Internet,Telefone,121.46,False
+2050,2025-10-25,Elisa,Plano Pós-pago,Planos,Loja física,173.27,False
+2051,2025-10-25,Ana,Plano Controle,Planos,Loja física,88.43,False
+2052,2025-10-25,Carla,Plano Pós-pago,Planos,Loja física,213.88,False
+2053,2025-10-25,Diego,Plano Controle,Planos,Telefone,83.0,False
+2054,2025-10-25,Carla,Smartphone Intermediário,Aparelhos,Loja física,1477.6,True
+2055,2025-10-25,Elisa,Internet Fibra,Internet,Loja física,164.09,False
+2056,2025-10-25,Ana,Plano Pós-pago,Planos,WhatsApp,242.19,True
+2057,2025-10-25,Elisa,Plano Controle,Planos,Loja física,71.93,False
+2058,2025-10-25,Bruno,Plano Controle,Planos,Loja física,83.16,True
+2059,2025-10-25,Ana,Plano Pós-pago,Planos,WhatsApp,205.18,True
+2060,2025-10-25,Bruno,Capa e Película,Acessórios,Loja física,45.81,False
+2061,2025-10-27,Elisa,Plano Controle,Planos,Loja física,64.55,False
+2062,2025-10-27,Ana,Capa e Película,Acessórios,Loja física,64.88,True
+2063,2025-10-27,Ana,Internet Fibra,Internet,Loja física,116.2,True
+2064,2025-10-27,Carla,Smartphone Intermediário,Aparelhos,Loja física,1382.76,False
+2065,2025-10-27,Carla,Smartphone Intermediário,Aparelhos,Telefone,1778.88,True
+2066,2025-10-27,Carla,Plano Controle,Planos,Loja física,71.17,False
+2067,2025-10-27,Ana,Plano Controle,Planos,Telefone,71.91,True
+2068,2025-10-27,Carla,Plano Pós-pago,Planos,Loja física,163.21,False
+2069,2025-10-27,Ana,Fone Bluetooth,Acessórios,Loja física,359.35,False
+2070,2025-10-28,Ana,Plano Controle,Planos,Loja física,74.2,False
+2071,2025-10-28,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1525.82,True
+2072,2025-10-28,Ana,Plano Pós-pago,Planos,Loja física,193.48,False
+2073,2025-10-28,Diego,Plano Controle,Planos,WhatsApp,83.83,False
+2074,2025-10-28,Diego,Plano Pós-pago,Planos,Loja física,212.14,False
+2075,2025-10-29,Ana,Plano Controle,Planos,WhatsApp,71.26,False
+2076,2025-10-29,Diego,Plano Controle,Planos,Loja física,73.12,False
+2077,2025-10-29,Carla,Plano Controle,Planos,Loja física,84.08,False
+2078,2025-10-29,Carla,Capa e Película,Acessórios,Loja física,63.64,False
+2079,2025-10-29,Elisa,Plano Pós-pago,Planos,WhatsApp,187.91,False
+2080,2025-10-29,Diego,Plano Pós-pago,Planos,Loja física,188.01,True
+2081,2025-10-29,Diego,Smartphone Intermediário,Aparelhos,Loja física,1525.12,False
+2082,2025-10-29,Elisa,Fone Bluetooth,Acessórios,WhatsApp,355.62,True
+2083,2025-10-29,Elisa,Internet Fibra,Internet,Loja física,133.29,True
+2084,2025-10-29,Elisa,Plano Controle,Planos,Loja física,65.62,False
+2085,2025-10-29,Bruno,Internet Fibra,Internet,Loja física,137.49,True
+2086,2025-10-29,Carla,Plano Pós-pago,Planos,Loja física,201.74,False
+2087,2025-10-29,Elisa,Plano Pós-pago,Planos,WhatsApp,195.97,True
+2088,2025-10-29,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1785.92,False
+2089,2025-10-30,Ana,Plano Controle,Planos,WhatsApp,68.39,True
+2090,2025-10-31,Diego,Smartphone Intermediário,Aparelhos,Loja física,1993.78,False
+2091,2025-10-31,Elisa,Plano Pós-pago,Planos,WhatsApp,206.89,False
+2092,2025-10-31,Diego,Plano Controle,Planos,Telefone,62.73,False
+2093,2025-10-31,Ana,Plano Controle,Planos,WhatsApp,69.69,False
+2094,2025-10-31,Carla,Plano Controle,Planos,Loja física,79.94,True
+2095,2025-10-31,Ana,Internet Fibra,Internet,Loja física,130.17,False
+2096,2025-10-31,Bruno,Internet Fibra,Internet,Loja física,142.44,False
+2097,2025-10-31,Elisa,Capa e Película,Acessórios,Telefone,106.59,False
+2098,2025-10-31,Carla,Capa e Película,Acessórios,Loja física,103.02,False
+2099,2025-10-31,Carla,Smartphone Intermediário,Aparelhos,Loja física,1321.77,False
+2100,2025-10-31,Diego,Internet Fibra,Internet,WhatsApp,117.09,False
+2101,2025-10-31,Elisa,Fone Bluetooth,Acessórios,Loja física,153.6,False
+2102,2025-10-31,Carla,Plano Controle,Planos,Loja física,60.16,True
+2103,2025-11-01,Bruno,Plano Controle,Planos,Loja física,87.64,False
+2104,2025-11-01,Bruno,Plano Controle,Planos,Loja física,61.31,False
+2105,2025-11-01,Carla,Plano Controle,Planos,Telefone,84.69,False
+2106,2025-11-01,Elisa,Fone Bluetooth,Acessórios,Loja física,246.99,False
+2107,2025-11-01,Diego,Capa e Película,Acessórios,WhatsApp,42.96,True
+2108,2025-11-01,Ana,Capa e Película,Acessórios,WhatsApp,109.57,True
+2109,2025-11-01,Elisa,Plano Pós-pago,Planos,Loja física,202.86,True
+2110,2025-11-01,Carla,Plano Controle,Planos,Telefone,65.82,False
+2111,2025-11-01,Elisa,Plano Controle,Planos,WhatsApp,69.48,False
+2112,2025-11-01,Carla,Capa e Película,Acessórios,Telefone,81.21,False
+2113,2025-11-01,Elisa,Plano Pós-pago,Planos,WhatsApp,128.43,False
+2114,2025-11-01,Diego,Internet Fibra,Internet,Loja física,135.46,True
+2115,2025-11-01,Carla,Plano Controle,Planos,Loja física,82.39,False
+2116,2025-11-01,Bruno,Plano Controle,Planos,Loja física,70.23,False
+2117,2025-11-01,Carla,Capa e Película,Acessórios,Loja física,49.2,True
+2118,2025-11-01,Ana,Capa e Película,Acessórios,Loja física,117.16,False
+2119,2025-11-01,Ana,Capa e Película,Acessórios,Loja física,46.4,False
+2120,2025-11-01,Elisa,Plano Controle,Planos,Loja física,87.03,True
+2121,2025-11-03,Diego,Plano Controle,Planos,Loja física,64.2,True
+2122,2025-11-03,Ana,Plano Controle,Planos,WhatsApp,65.3,True
+2123,2025-11-03,Bruno,Capa e Película,Acessórios,Loja física,86.2,True
+2124,2025-11-03,Carla,Smartphone Intermediário,Aparelhos,Loja física,2047.56,True
+2125,2025-11-03,Bruno,Capa e Película,Acessórios,Loja física,56.75,False
+2126,2025-11-03,Elisa,Plano Pós-pago,Planos,WhatsApp,146.96,False
+2127,2025-11-03,Elisa,Internet Fibra,Internet,WhatsApp,107.25,False
+2128,2025-11-03,Carla,Plano Controle,Planos,Loja física,63.45,False
+2129,2025-11-03,Ana,Plano Controle,Planos,Loja física,71.16,False
+2130,2025-11-03,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1865.52,False
+2131,2025-11-03,Carla,Plano Controle,Planos,Loja física,79.43,True
+2132,2025-11-03,Bruno,Fone Bluetooth,Acessórios,Loja física,155.75,True
+2133,2025-11-03,Carla,Capa e Película,Acessórios,Loja física,74.7,False
+2134,2025-11-04,Bruno,Capa e Película,Acessórios,Loja física,66.93,False
+2135,2025-11-04,Elisa,Plano Pós-pago,Planos,WhatsApp,219.2,False
+2136,2025-11-04,Carla,Internet Fibra,Internet,WhatsApp,176.31,False
+2137,2025-11-04,Carla,Plano Controle,Planos,Telefone,86.59,False
+2138,2025-11-04,Ana,Fone Bluetooth,Acessórios,Telefone,325.46,True
+2139,2025-11-04,Elisa,Plano Pós-pago,Planos,Telefone,160.2,False
+2140,2025-11-04,Carla,Capa e Película,Acessórios,Loja física,39.97,True
+2141,2025-11-04,Bruno,Capa e Película,Acessórios,Loja física,58.79,True
+2142,2025-11-04,Bruno,Plano Controle,Planos,WhatsApp,85.36,False
+2143,2025-11-04,Bruno,Internet Fibra,Internet,Loja física,154.93,False
+2144,2025-11-04,Diego,Fone Bluetooth,Acessórios,WhatsApp,311.77,False
+2145,2025-11-05,Ana,Capa e Película,Acessórios,WhatsApp,111.74,False
+2146,2025-11-05,Carla,Capa e Película,Acessórios,Loja física,45.63,False
+2147,2025-11-05,Carla,Capa e Película,Acessórios,Loja física,88.58,False
+2148,2025-11-05,Bruno,Plano Pós-pago,Planos,WhatsApp,199.36,False
+2149,2025-11-05,Diego,Fone Bluetooth,Acessórios,Loja física,156.29,True
+2150,2025-11-05,Bruno,Internet Fibra,Internet,WhatsApp,134.05,True
+2151,2025-11-05,Elisa,Plano Pós-pago,Planos,Loja física,244.6,False
+2152,2025-11-05,Diego,Plano Controle,Planos,WhatsApp,73.94,True
+2153,2025-11-05,Ana,Smartphone Premium,Aparelhos,WhatsApp,7213.2,True
+2154,2025-11-05,Carla,Plano Pós-pago,Planos,Loja física,179.1,False
+2155,2025-11-05,Bruno,Fone Bluetooth,Acessórios,WhatsApp,190.79,True
+2156,2025-11-05,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1704.24,False
+2157,2025-11-05,Bruno,Internet Fibra,Internet,Loja física,129.18,False
+2158,2025-11-05,Carla,Fone Bluetooth,Acessórios,Loja física,302.32,True
+2159,2025-11-05,Elisa,Plano Pós-pago,Planos,Loja física,145.68,False
+2160,2025-11-06,Carla,Capa e Película,Acessórios,Loja física,62.44,True
+2161,2025-11-06,Bruno,Internet Fibra,Internet,WhatsApp,154.9,True
+2162,2025-11-06,Bruno,Plano Pós-pago,Planos,WhatsApp,190.55,True
+2163,2025-11-06,Ana,Plano Pós-pago,Planos,Loja física,202.67,False
+2164,2025-11-06,Ana,Plano Pós-pago,Planos,WhatsApp,152.31,True
+2165,2025-11-06,Diego,Plano Controle,Planos,Loja física,72.92,True
+2166,2025-11-06,Diego,Fone Bluetooth,Acessórios,Loja física,347.57,False
+2167,2025-11-06,Carla,Capa e Película,Acessórios,Loja física,46.02,False
+2168,2025-11-06,Elisa,Plano Controle,Planos,Loja física,86.45,False
+2169,2025-11-06,Ana,Fone Bluetooth,Acessórios,Telefone,324.68,False
+2170,2025-11-06,Elisa,Plano Controle,Planos,Loja física,79.58,False
+2171,2025-11-06,Carla,Capa e Película,Acessórios,Loja física,55.23,True
+2172,2025-11-06,Carla,Plano Pós-pago,Planos,WhatsApp,151.68,False
+2173,2025-11-06,Carla,Plano Pós-pago,Planos,WhatsApp,176.79,False
+2174,2025-11-07,Carla,Smartphone Premium,Aparelhos,Telefone,6711.83,True
+2175,2025-11-07,Ana,Plano Pós-pago,Planos,Loja física,136.86,True
+2176,2025-11-07,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1498.19,True
+2177,2025-11-07,Ana,Plano Pós-pago,Planos,Loja física,212.55,False
+2178,2025-11-07,Carla,Smartphone Intermediário,Aparelhos,Loja física,1649.14,False
+2179,2025-11-07,Bruno,Plano Controle,Planos,Loja física,73.32,False
+2180,2025-11-07,Ana,Capa e Película,Acessórios,WhatsApp,93.74,True
+2181,2025-11-07,Elisa,Plano Controle,Planos,Telefone,78.93,False
+2182,2025-11-07,Ana,Plano Pós-pago,Planos,Telefone,167.98,True
+2183,2025-11-07,Diego,Plano Pós-pago,Planos,Loja física,201.22,True
+2184,2025-11-07,Carla,Plano Pós-pago,Planos,Telefone,123.03,False
+2185,2025-11-07,Carla,Smartphone Intermediário,Aparelhos,Loja física,2128.06,True
+2186,2025-11-07,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1495.47,False
+2187,2025-11-07,Ana,Smartphone Intermediário,Aparelhos,Loja física,1998.77,False
+2188,2025-11-08,Bruno,Plano Pós-pago,Planos,WhatsApp,174.35,False
+2189,2025-11-08,Bruno,Plano Pós-pago,Planos,Loja física,235.01,False
+2190,2025-11-08,Bruno,Capa e Película,Acessórios,Loja física,71.27,False
+2191,2025-11-08,Carla,Internet Fibra,Internet,WhatsApp,135.95,False
+2192,2025-11-08,Bruno,Plano Controle,Planos,Loja física,70.01,False
+2193,2025-11-08,Elisa,Plano Controle,Planos,Loja física,79.58,False
+2194,2025-11-08,Carla,Plano Pós-pago,Planos,Loja física,138.0,False
+2195,2025-11-08,Carla,Fone Bluetooth,Acessórios,WhatsApp,383.55,True
+2196,2025-11-08,Carla,Plano Controle,Planos,Loja física,62.72,False
+2197,2025-11-10,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,2064.28,True
+2198,2025-11-10,Elisa,Plano Pós-pago,Planos,Loja física,241.82,False
+2199,2025-11-10,Bruno,Plano Pós-pago,Planos,WhatsApp,146.9,False
+2200,2025-11-10,Carla,Plano Controle,Planos,Telefone,83.89,False
+2201,2025-11-10,Ana,Internet Fibra,Internet,Loja física,126.49,False
+2202,2025-11-10,Carla,Plano Controle,Planos,Telefone,60.2,True
+2203,2025-11-10,Elisa,Smartphone Premium,Aparelhos,Telefone,7447.68,True
+2204,2025-11-10,Bruno,Plano Pós-pago,Planos,WhatsApp,135.72,False
+2205,2025-11-10,Carla,Smartphone Intermediário,Aparelhos,Loja física,1731.73,False
+2206,2025-11-10,Bruno,Plano Pós-pago,Planos,WhatsApp,219.93,False
+2207,2025-11-10,Carla,Capa e Película,Acessórios,Loja física,74.19,True
+2208,2025-11-10,Bruno,Plano Controle,Planos,WhatsApp,82.6,True
+2209,2025-11-10,Bruno,Plano Controle,Planos,Loja física,87.38,False
+2210,2025-11-11,Ana,Plano Controle,Planos,Loja física,62.21,False
+2211,2025-11-11,Bruno,Internet Fibra,Internet,Loja física,123.61,False
+2212,2025-11-11,Diego,Capa e Película,Acessórios,Loja física,87.45,False
+2213,2025-11-11,Bruno,Plano Controle,Planos,Loja física,71.12,False
+2214,2025-11-12,Carla,Plano Controle,Planos,Loja física,73.19,True
+2215,2025-11-12,Diego,Capa e Película,Acessórios,Loja física,63.29,False
+2216,2025-11-12,Ana,Smartphone Intermediário,Aparelhos,Loja física,1571.66,False
+2217,2025-11-12,Diego,Plano Controle,Planos,WhatsApp,89.87,False
+2218,2025-11-12,Ana,Smartphone Intermediário,Aparelhos,Loja física,1439.29,False
+2219,2025-11-12,Bruno,Plano Pós-pago,Planos,WhatsApp,183.07,True
+2220,2025-11-12,Ana,Internet Fibra,Internet,WhatsApp,101.13,False
+2221,2025-11-12,Bruno,Plano Pós-pago,Planos,Loja física,156.17,False
+2222,2025-11-12,Diego,Capa e Película,Acessórios,Loja física,76.65,False
+2223,2025-11-12,Elisa,Capa e Película,Acessórios,WhatsApp,102.55,False
+2224,2025-11-13,Ana,Plano Controle,Planos,WhatsApp,71.94,True
+2225,2025-11-13,Ana,Plano Pós-pago,Planos,Loja física,189.51,False
+2226,2025-11-13,Elisa,Capa e Película,Acessórios,Loja física,85.24,True
+2227,2025-11-13,Diego,Plano Controle,Planos,WhatsApp,79.51,True
+2228,2025-11-13,Carla,Smartphone Premium,Aparelhos,Loja física,6435.55,False
+2229,2025-11-13,Ana,Plano Controle,Planos,WhatsApp,61.9,False
+2230,2025-11-13,Ana,Internet Fibra,Internet,Loja física,146.84,False
+2231,2025-11-13,Carla,Internet Fibra,Internet,WhatsApp,125.5,False
+2232,2025-11-13,Ana,Plano Controle,Planos,Loja física,65.91,False
+2233,2025-11-13,Carla,Plano Controle,Planos,Loja física,77.44,False
+2234,2025-11-13,Elisa,Plano Controle,Planos,WhatsApp,65.83,False
+2235,2025-11-13,Carla,Smartphone Intermediário,Aparelhos,Loja física,1978.1,False
+2236,2025-11-13,Ana,Internet Fibra,Internet,Loja física,141.13,False
+2237,2025-11-13,Elisa,Plano Pós-pago,Planos,Loja física,155.78,False
+2238,2025-11-13,Carla,Plano Pós-pago,Planos,Telefone,242.93,False
+2239,2025-11-13,Elisa,Plano Pós-pago,Planos,Loja física,141.2,True
+2240,2025-11-13,Bruno,Internet Fibra,Internet,Telefone,135.45,False
+2241,2025-11-13,Ana,Internet Fibra,Internet,WhatsApp,161.02,True
+2242,2025-11-13,Bruno,Internet Fibra,Internet,Loja física,108.22,True
+2243,2025-11-13,Carla,Smartphone Intermediário,Aparelhos,Loja física,1439.75,False
+2244,2025-11-13,Elisa,Capa e Película,Acessórios,Loja física,52.47,False
+2245,2025-11-13,Diego,Fone Bluetooth,Acessórios,WhatsApp,333.83,True
+2246,2025-11-13,Carla,Fone Bluetooth,Acessórios,WhatsApp,190.99,True
+2247,2025-11-14,Carla,Capa e Película,Acessórios,Loja física,71.38,False
+2248,2025-11-14,Bruno,Capa e Película,Acessórios,Telefone,68.19,False
+2249,2025-11-14,Diego,Fone Bluetooth,Acessórios,Loja física,311.2,True
+2250,2025-11-14,Bruno,Capa e Película,Acessórios,Loja física,65.65,False
+2251,2025-11-14,Carla,Plano Pós-pago,Planos,Loja física,147.94,False
+2252,2025-11-14,Ana,Capa e Película,Acessórios,Loja física,65.94,False
+2253,2025-11-14,Carla,Capa e Película,Acessórios,Telefone,43.58,False
+2254,2025-11-14,Elisa,Smartphone Premium,Aparelhos,Loja física,5119.57,False
+2255,2025-11-14,Ana,Plano Pós-pago,Planos,Loja física,155.88,False
+2256,2025-11-14,Ana,Fone Bluetooth,Acessórios,Loja física,324.85,True
+2257,2025-11-14,Bruno,Capa e Película,Acessórios,Loja física,51.93,True
+2258,2025-11-15,Ana,Plano Controle,Planos,Loja física,77.17,False
+2259,2025-11-15,Carla,Plano Controle,Planos,Loja física,60.65,False
+2260,2025-11-15,Diego,Plano Controle,Planos,WhatsApp,69.41,False
+2261,2025-11-15,Carla,Capa e Película,Acessórios,WhatsApp,54.63,False
+2262,2025-11-15,Bruno,Internet Fibra,Internet,WhatsApp,156.31,True
+2263,2025-11-15,Ana,Capa e Película,Acessórios,Loja física,72.76,False
+2264,2025-11-15,Ana,Internet Fibra,Internet,Loja física,173.03,False
+2265,2025-11-15,Carla,Plano Controle,Planos,Loja física,75.12,False
+2266,2025-11-15,Carla,Capa e Película,Acessórios,Loja física,90.65,False
+2267,2025-11-15,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1777.59,False
+2268,2025-11-15,Ana,Capa e Película,Acessórios,Telefone,88.7,False
+2269,2025-11-15,Diego,Capa e Película,Acessórios,Loja física,62.05,False
+2270,2025-11-15,Diego,Capa e Película,Acessórios,WhatsApp,45.74,False
+2271,2025-11-15,Carla,Plano Pós-pago,Planos,WhatsApp,226.62,False
+2272,2025-11-15,Carla,Plano Controle,Planos,Loja física,84.84,True
+2273,2025-11-15,Carla,Plano Controle,Planos,Loja física,66.68,False
+2274,2025-11-15,Carla,Plano Pós-pago,Planos,WhatsApp,220.08,False
+2275,2025-11-17,Ana,Capa e Película,Acessórios,WhatsApp,56.39,True
+2276,2025-11-17,Carla,Plano Controle,Planos,WhatsApp,83.37,False
+2277,2025-11-17,Bruno,Fone Bluetooth,Acessórios,Loja física,168.93,True
+2278,2025-11-17,Carla,Plano Pós-pago,Planos,Loja física,241.71,True
+2279,2025-11-17,Ana,Plano Pós-pago,Planos,WhatsApp,177.14,False
+2280,2025-11-17,Carla,Plano Pós-pago,Planos,WhatsApp,216.18,False
+2281,2025-11-17,Bruno,Internet Fibra,Internet,Loja física,130.43,False
+2282,2025-11-18,Ana,Plano Controle,Planos,Telefone,81.73,True
+2283,2025-11-18,Ana,Capa e Película,Acessórios,Loja física,88.29,False
+2284,2025-11-18,Ana,Plano Pós-pago,Planos,Telefone,223.96,False
+2285,2025-11-18,Ana,Plano Controle,Planos,Loja física,60.21,False
+2286,2025-11-18,Elisa,Plano Pós-pago,Planos,Loja física,242.94,False
+2287,2025-11-18,Elisa,Internet Fibra,Internet,Loja física,179.97,True
+2288,2025-11-18,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2155.18,True
+2289,2025-11-18,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1523.1,False
+2290,2025-11-18,Ana,Plano Controle,Planos,WhatsApp,82.86,True
+2291,2025-11-18,Elisa,Capa e Película,Acessórios,WhatsApp,69.64,False
+2292,2025-11-18,Ana,Plano Controle,Planos,Telefone,88.95,False
+2293,2025-11-18,Ana,Capa e Película,Acessórios,WhatsApp,48.65,True
+2294,2025-11-18,Bruno,Internet Fibra,Internet,Loja física,172.71,True
+2295,2025-11-18,Diego,Plano Pós-pago,Planos,Loja física,235.54,True
+2296,2025-11-18,Elisa,Capa e Película,Acessórios,Loja física,70.06,False
+2297,2025-11-18,Ana,Internet Fibra,Internet,Loja física,171.77,True
+2298,2025-11-18,Ana,Fone Bluetooth,Acessórios,Loja física,394.91,False
+2299,2025-11-18,Ana,Internet Fibra,Internet,Loja física,150.94,True
+2300,2025-11-18,Elisa,Internet Fibra,Internet,Loja física,152.5,False
+2301,2025-11-18,Diego,Smartphone Intermediário,Aparelhos,Loja física,1972.85,False
+2302,2025-11-19,Elisa,Plano Controle,Planos,Loja física,62.46,True
+2303,2025-11-19,Elisa,Plano Pós-pago,Planos,Loja física,149.4,True
+2304,2025-11-19,Bruno,Smartphone Premium,Aparelhos,Telefone,6672.43,False
+2305,2025-11-19,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1417.54,False
+2306,2025-11-19,Carla,Smartphone Premium,Aparelhos,Telefone,4135.9,False
+2307,2025-11-19,Ana,Plano Pós-pago,Planos,Loja física,143.67,True
+2308,2025-11-19,Diego,Plano Controle,Planos,Loja física,69.67,False
+2309,2025-11-19,Bruno,Internet Fibra,Internet,Loja física,165.35,False
+2310,2025-11-19,Ana,Internet Fibra,Internet,Loja física,143.66,True
+2311,2025-11-19,Diego,Plano Pós-pago,Planos,Telefone,163.83,False
+2312,2025-11-19,Elisa,Plano Controle,Planos,Loja física,76.46,False
+2313,2025-11-19,Bruno,Smartphone Premium,Aparelhos,Loja física,4251.47,False
+2314,2025-11-19,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1503.41,False
+2315,2025-11-19,Carla,Plano Controle,Planos,Loja física,86.19,True
+2316,2025-11-20,Elisa,Internet Fibra,Internet,Loja física,169.35,False
+2317,2025-11-20,Elisa,Plano Pós-pago,Planos,Telefone,145.32,False
+2318,2025-11-20,Ana,Plano Controle,Planos,WhatsApp,70.61,False
+2319,2025-11-20,Elisa,Plano Controle,Planos,Loja física,84.0,False
+2320,2025-11-20,Elisa,Plano Controle,Planos,Loja física,71.22,True
+2321,2025-11-20,Carla,Plano Controle,Planos,Loja física,85.29,False
+2322,2025-11-20,Elisa,Plano Controle,Planos,Loja física,85.74,True
+2323,2025-11-20,Elisa,Fone Bluetooth,Acessórios,Loja física,370.19,False
+2324,2025-11-20,Carla,Capa e Película,Acessórios,Loja física,114.95,True
+2325,2025-11-20,Carla,Plano Controle,Planos,Loja física,87.68,False
+2326,2025-11-20,Ana,Fone Bluetooth,Acessórios,Loja física,143.04,False
+2327,2025-11-20,Elisa,Capa e Película,Acessórios,Telefone,59.3,False
+2328,2025-11-20,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2049.9,True
+2329,2025-11-20,Bruno,Fone Bluetooth,Acessórios,WhatsApp,136.94,False
+2330,2025-11-20,Ana,Fone Bluetooth,Acessórios,Loja física,301.57,False
+2331,2025-11-20,Ana,Plano Controle,Planos,Loja física,63.07,False
+2332,2025-11-21,Ana,Plano Pós-pago,Planos,WhatsApp,179.06,True
+2333,2025-11-21,Elisa,Fone Bluetooth,Acessórios,Loja física,181.53,False
+2334,2025-11-21,Elisa,Plano Pós-pago,Planos,Loja física,180.64,False
+2335,2025-11-21,Diego,Capa e Película,Acessórios,WhatsApp,100.58,True
+2336,2025-11-21,Elisa,Plano Controle,Planos,Loja física,77.96,False
+2337,2025-11-21,Diego,Capa e Película,Acessórios,WhatsApp,116.96,False
+2338,2025-11-22,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1950.65,True
+2339,2025-11-22,Carla,Plano Controle,Planos,Loja física,85.08,False
+2340,2025-11-22,Ana,Plano Controle,Planos,WhatsApp,67.27,False
+2341,2025-11-22,Diego,Smartphone Intermediário,Aparelhos,Loja física,2001.83,False
+2342,2025-11-22,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1766.07,False
+2343,2025-11-22,Carla,Plano Pós-pago,Planos,Loja física,223.16,False
+2344,2025-11-22,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1623.63,False
+2345,2025-11-22,Carla,Capa e Película,Acessórios,Loja física,99.44,True
+2346,2025-11-22,Elisa,Capa e Película,Acessórios,Loja física,81.72,False
+2347,2025-11-22,Carla,Capa e Película,Acessórios,WhatsApp,93.43,True
+2348,2025-11-22,Ana,Smartphone Intermediário,Aparelhos,Telefone,1387.92,False
+2349,2025-11-22,Diego,Capa e Película,Acessórios,WhatsApp,60.18,False
+2350,2025-11-22,Elisa,Plano Pós-pago,Planos,Loja física,177.97,True
+2351,2025-11-22,Elisa,Internet Fibra,Internet,Loja física,163.48,True
+2352,2025-11-24,Bruno,Plano Pós-pago,Planos,Loja física,226.0,False
+2353,2025-11-24,Bruno,Capa e Película,Acessórios,Loja física,99.09,False
+2354,2025-11-24,Elisa,Plano Controle,Planos,Loja física,81.65,False
+2355,2025-11-24,Carla,Plano Pós-pago,Planos,Loja física,169.74,True
+2356,2025-11-24,Bruno,Capa e Película,Acessórios,WhatsApp,111.56,False
+2357,2025-11-24,Bruno,Fone Bluetooth,Acessórios,Loja física,274.45,False
+2358,2025-11-24,Carla,Capa e Película,Acessórios,WhatsApp,82.96,False
+2359,2025-11-24,Ana,Capa e Película,Acessórios,Loja física,87.74,False
+2360,2025-11-24,Bruno,Plano Pós-pago,Planos,WhatsApp,189.26,False
+2361,2025-11-24,Ana,Fone Bluetooth,Acessórios,Telefone,344.27,False
+2362,2025-11-24,Carla,Plano Pós-pago,Planos,Loja física,249.92,False
+2363,2025-11-24,Carla,Plano Controle,Planos,WhatsApp,68.2,False
+2364,2025-11-24,Elisa,Capa e Película,Acessórios,Loja física,57.97,False
+2365,2025-11-24,Ana,Plano Controle,Planos,Loja física,60.61,False
+2366,2025-11-25,Bruno,Capa e Película,Acessórios,Loja física,85.35,False
+2367,2025-11-25,Carla,Capa e Película,Acessórios,Loja física,110.99,False
+2368,2025-11-25,Diego,Capa e Película,Acessórios,Telefone,104.17,True
+2369,2025-11-25,Elisa,Plano Pós-pago,Planos,Telefone,161.61,False
+2370,2025-11-25,Ana,Fone Bluetooth,Acessórios,WhatsApp,395.78,True
+2371,2025-11-25,Ana,Internet Fibra,Internet,Telefone,162.73,False
+2372,2025-11-25,Bruno,Internet Fibra,Internet,WhatsApp,148.32,False
+2373,2025-11-26,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1815.83,True
+2374,2025-11-26,Carla,Smartphone Intermediário,Aparelhos,Loja física,2156.85,True
+2375,2025-11-26,Carla,Smartphone Intermediário,Aparelhos,Loja física,1611.84,False
+2376,2025-11-26,Diego,Plano Controle,Planos,Loja física,81.56,False
+2377,2025-11-26,Diego,Fone Bluetooth,Acessórios,WhatsApp,247.14,False
+2378,2025-11-26,Elisa,Fone Bluetooth,Acessórios,Loja física,235.53,False
+2379,2025-11-26,Bruno,Smartphone Premium,Aparelhos,Loja física,7502.87,False
+2380,2025-11-26,Carla,Plano Controle,Planos,WhatsApp,69.42,True
+2381,2025-11-26,Diego,Smartphone Intermediário,Aparelhos,Loja física,1406.72,False
+2382,2025-11-26,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1958.3,True
+2383,2025-11-26,Diego,Smartphone Intermediário,Aparelhos,Loja física,1462.11,False
+2384,2025-11-26,Ana,Internet Fibra,Internet,Loja física,175.68,False
+2385,2025-11-27,Bruno,Fone Bluetooth,Acessórios,Loja física,308.82,True
+2386,2025-11-27,Ana,Plano Pós-pago,Planos,Loja física,211.93,False
+2387,2025-11-27,Ana,Internet Fibra,Internet,Loja física,118.12,False
+2388,2025-11-27,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1770.48,True
+2389,2025-11-27,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1634.83,True
+2390,2025-11-27,Carla,Fone Bluetooth,Acessórios,Loja física,215.33,True
+2391,2025-11-27,Carla,Capa e Película,Acessórios,WhatsApp,116.36,True
+2392,2025-11-28,Bruno,Plano Controle,Planos,WhatsApp,87.37,False
+2393,2025-11-28,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,2090.7,True
+2394,2025-11-28,Elisa,Plano Controle,Planos,Loja física,61.15,False
+2395,2025-11-28,Elisa,Fone Bluetooth,Acessórios,WhatsApp,193.4,True
+2396,2025-11-28,Ana,Plano Pós-pago,Planos,Loja física,237.02,False
+2397,2025-11-28,Elisa,Smartphone Intermediário,Aparelhos,Telefone,2143.04,False
+2398,2025-11-28,Bruno,Internet Fibra,Internet,Loja física,109.3,False
+2399,2025-11-28,Bruno,Plano Pós-pago,Planos,Loja física,226.28,True
+2400,2025-11-28,Bruno,Plano Pós-pago,Planos,Telefone,239.74,False
+2401,2025-11-28,Diego,Capa e Película,Acessórios,WhatsApp,47.8,False
+2402,2025-11-28,Bruno,Smartphone Premium,Aparelhos,Loja física,6299.35,False
+2403,2025-11-29,Carla,Plano Pós-pago,Planos,Loja física,161.63,False
+2404,2025-11-29,Elisa,Plano Controle,Planos,Loja física,73.04,True
+2405,2025-11-29,Ana,Plano Controle,Planos,Loja física,78.28,True
+2406,2025-11-29,Diego,Fone Bluetooth,Acessórios,WhatsApp,309.57,False
+2407,2025-11-29,Elisa,Plano Controle,Planos,Loja física,77.61,False
+2408,2025-11-29,Diego,Internet Fibra,Internet,WhatsApp,142.73,True
+2409,2025-11-29,Ana,Plano Pós-pago,Planos,Telefone,126.81,False
+2410,2025-11-29,Diego,Capa e Película,Acessórios,Loja física,54.16,False
+2411,2025-11-29,Elisa,Capa e Película,Acessórios,Loja física,115.9,False
+2412,2025-11-29,Ana,Capa e Película,Acessórios,Loja física,56.44,False
+2413,2025-11-29,Elisa,Plano Controle,Planos,Loja física,80.67,False
+2414,2025-12-01,Elisa,Capa e Película,Acessórios,Telefone,118.87,False
+2415,2025-12-01,Elisa,Plano Pós-pago,Planos,Loja física,138.41,True
+2416,2025-12-01,Elisa,Smartphone Premium,Aparelhos,Loja física,6281.16,False
+2417,2025-12-01,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1961.97,True
+2418,2025-12-01,Bruno,Smartphone Premium,Aparelhos,Loja física,5111.35,False
+2419,2025-12-01,Carla,Capa e Película,Acessórios,Loja física,90.02,False
+2420,2025-12-01,Carla,Capa e Película,Acessórios,WhatsApp,57.74,False
+2421,2025-12-01,Elisa,Plano Controle,Planos,Loja física,65.49,True
+2422,2025-12-01,Bruno,Fone Bluetooth,Acessórios,WhatsApp,379.09,False
+2423,2025-12-01,Bruno,Internet Fibra,Internet,Loja física,108.67,True
+2424,2025-12-01,Elisa,Capa e Película,Acessórios,Telefone,84.28,False
+2425,2025-12-01,Elisa,Plano Controle,Planos,Loja física,63.27,True
+2426,2025-12-01,Ana,Capa e Película,Acessórios,WhatsApp,104.41,True
+2427,2025-12-01,Carla,Smartphone Intermediário,Aparelhos,Loja física,1836.3,True
+2428,2025-12-01,Diego,Fone Bluetooth,Acessórios,Loja física,163.03,True
+2429,2025-12-01,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2154.37,False
+2430,2025-12-01,Ana,Plano Pós-pago,Planos,Loja física,170.86,True
+2431,2025-12-02,Ana,Plano Pós-pago,Planos,Loja física,145.25,False
+2432,2025-12-02,Elisa,Internet Fibra,Internet,Loja física,119.65,False
+2433,2025-12-02,Ana,Smartphone Intermediário,Aparelhos,Telefone,1350.04,False
+2434,2025-12-02,Carla,Plano Pós-pago,Planos,Loja física,142.08,False
+2435,2025-12-02,Ana,Plano Pós-pago,Planos,Loja física,150.37,False
+2436,2025-12-02,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1406.68,True
+2437,2025-12-02,Carla,Smartphone Intermediário,Aparelhos,Loja física,1882.98,False
+2438,2025-12-02,Diego,Fone Bluetooth,Acessórios,Loja física,284.71,False
+2439,2025-12-02,Diego,Capa e Película,Acessórios,Loja física,67.51,False
+2440,2025-12-02,Elisa,Internet Fibra,Internet,Loja física,142.91,False
+2441,2025-12-02,Carla,Plano Controle,Planos,Loja física,89.01,False
+2442,2025-12-02,Bruno,Capa e Película,Acessórios,Loja física,104.34,True
+2443,2025-12-02,Diego,Internet Fibra,Internet,Loja física,118.15,False
+2444,2025-12-02,Bruno,Capa e Película,Acessórios,Telefone,73.59,False
+2445,2025-12-03,Bruno,Plano Pós-pago,Planos,Loja física,171.84,False
+2446,2025-12-03,Ana,Plano Controle,Planos,Loja física,65.83,False
+2447,2025-12-03,Carla,Smartphone Premium,Aparelhos,Telefone,6191.82,False
+2448,2025-12-03,Diego,Plano Pós-pago,Planos,Loja física,138.36,True
+2449,2025-12-03,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1996.12,False
+2450,2025-12-03,Ana,Plano Controle,Planos,Loja física,64.69,False
+2451,2025-12-03,Ana,Internet Fibra,Internet,Loja física,155.51,False
+2452,2025-12-03,Bruno,Smartphone Premium,Aparelhos,WhatsApp,6252.46,True
+2453,2025-12-03,Diego,Plano Pós-pago,Planos,Loja física,173.46,False
+2454,2025-12-03,Ana,Capa e Película,Acessórios,Telefone,65.2,False
+2455,2025-12-03,Diego,Smartphone Intermediário,Aparelhos,WhatsApp,1907.57,False
+2456,2025-12-03,Ana,Plano Controle,Planos,WhatsApp,61.57,False
+2457,2025-12-03,Elisa,Plano Pós-pago,Planos,Loja física,139.57,True
+2458,2025-12-04,Bruno,Capa e Película,Acessórios,Telefone,86.58,False
+2459,2025-12-04,Diego,Internet Fibra,Internet,Loja física,108.11,False
+2460,2025-12-04,Ana,Capa e Película,Acessórios,Loja física,82.48,False
+2461,2025-12-04,Carla,Plano Controle,Planos,Loja física,89.49,False
+2462,2025-12-04,Elisa,Capa e Película,Acessórios,WhatsApp,51.63,False
+2463,2025-12-04,Ana,Capa e Película,Acessórios,Loja física,70.25,True
+2464,2025-12-04,Diego,Plano Controle,Planos,WhatsApp,87.92,False
+2465,2025-12-04,Elisa,Plano Controle,Planos,Telefone,88.39,False
+2466,2025-12-04,Elisa,Capa e Película,Acessórios,WhatsApp,45.41,True
+2467,2025-12-05,Elisa,Plano Controle,Planos,WhatsApp,80.06,False
+2468,2025-12-05,Diego,Plano Pós-pago,Planos,Telefone,130.79,False
+2469,2025-12-05,Ana,Capa e Película,Acessórios,WhatsApp,73.32,True
+2470,2025-12-05,Ana,Capa e Película,Acessórios,Loja física,81.53,False
+2471,2025-12-05,Elisa,Internet Fibra,Internet,Loja física,119.09,True
+2472,2025-12-05,Carla,Internet Fibra,Internet,Loja física,159.99,False
+2473,2025-12-05,Ana,Internet Fibra,Internet,Loja física,110.44,False
+2474,2025-12-05,Diego,Smartphone Intermediário,Aparelhos,Loja física,1641.6,False
+2475,2025-12-05,Ana,Plano Pós-pago,Planos,WhatsApp,210.58,True
+2476,2025-12-05,Elisa,Capa e Película,Acessórios,WhatsApp,72.48,True
+2477,2025-12-05,Diego,Fone Bluetooth,Acessórios,Loja física,246.55,True
+2478,2025-12-05,Elisa,Fone Bluetooth,Acessórios,Loja física,299.77,True
+2479,2025-12-06,Ana,Internet Fibra,Internet,WhatsApp,164.49,True
+2480,2025-12-06,Bruno,Plano Controle,Planos,Loja física,84.03,False
+2481,2025-12-06,Ana,Capa e Película,Acessórios,Loja física,104.46,False
+2482,2025-12-06,Ana,Smartphone Intermediário,Aparelhos,Loja física,2083.21,False
+2483,2025-12-06,Diego,Capa e Película,Acessórios,Loja física,49.66,False
+2484,2025-12-06,Diego,Plano Controle,Planos,Loja física,62.74,False
+2485,2025-12-06,Diego,Plano Controle,Planos,Loja física,61.49,True
+2486,2025-12-06,Carla,Plano Pós-pago,Planos,Loja física,145.64,False
+2487,2025-12-06,Ana,Smartphone Intermediário,Aparelhos,Loja física,1907.54,False
+2488,2025-12-06,Ana,Plano Controle,Planos,Loja física,65.27,True
+2489,2025-12-06,Carla,Plano Controle,Planos,Telefone,80.99,False
+2490,2025-12-06,Ana,Plano Controle,Planos,Loja física,89.75,True
+2491,2025-12-06,Carla,Smartphone Intermediário,Aparelhos,Loja física,1754.99,True
+2492,2025-12-06,Elisa,Internet Fibra,Internet,WhatsApp,142.43,False
+2493,2025-12-06,Bruno,Fone Bluetooth,Acessórios,WhatsApp,119.3,True
+2494,2025-12-06,Diego,Plano Pós-pago,Planos,Loja física,226.29,True
+2495,2025-12-06,Diego,Capa e Película,Acessórios,Loja física,99.44,True
+2496,2025-12-06,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1911.97,False
+2497,2025-12-08,Carla,Capa e Película,Acessórios,WhatsApp,78.34,False
+2498,2025-12-08,Bruno,Capa e Película,Acessórios,Telefone,55.12,False
+2499,2025-12-08,Bruno,Plano Controle,Planos,Loja física,73.84,False
+2500,2025-12-08,Elisa,Capa e Película,Acessórios,Loja física,111.83,False
+2501,2025-12-08,Diego,Plano Controle,Planos,Loja física,60.72,True
+2502,2025-12-08,Elisa,Plano Pós-pago,Planos,Loja física,171.91,True
+2503,2025-12-08,Diego,Capa e Película,Acessórios,Loja física,87.33,True
+2504,2025-12-08,Bruno,Plano Controle,Planos,Loja física,70.11,True
+2505,2025-12-08,Bruno,Plano Pós-pago,Planos,Telefone,191.4,True
+2506,2025-12-08,Diego,Internet Fibra,Internet,Loja física,175.78,True
+2507,2025-12-08,Ana,Fone Bluetooth,Acessórios,Telefone,119.97,True
+2508,2025-12-08,Bruno,Internet Fibra,Internet,Loja física,175.46,False
+2509,2025-12-08,Ana,Plano Pós-pago,Planos,Loja física,140.61,False
+2510,2025-12-08,Carla,Smartphone Premium,Aparelhos,Loja física,4516.71,True
+2511,2025-12-08,Elisa,Capa e Película,Acessórios,WhatsApp,69.47,False
+2512,2025-12-08,Carla,Plano Controle,Planos,Loja física,66.27,True
+2513,2025-12-08,Elisa,Plano Controle,Planos,Loja física,87.46,False
+2514,2025-12-09,Carla,Capa e Película,Acessórios,Loja física,66.38,True
+2515,2025-12-09,Bruno,Plano Controle,Planos,Loja física,89.12,True
+2516,2025-12-09,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1738.73,False
+2517,2025-12-09,Carla,Plano Controle,Planos,Loja física,82.5,False
+2518,2025-12-09,Carla,Plano Controle,Planos,Loja física,86.72,False
+2519,2025-12-09,Carla,Plano Pós-pago,Planos,WhatsApp,222.86,True
+2520,2025-12-09,Elisa,Plano Controle,Planos,Loja física,67.39,False
+2521,2025-12-09,Elisa,Plano Pós-pago,Planos,Loja física,138.99,True
+2522,2025-12-09,Elisa,Plano Pós-pago,Planos,Loja física,189.71,False
+2523,2025-12-09,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1407.33,False
+2524,2025-12-09,Ana,Capa e Película,Acessórios,WhatsApp,62.5,False
+2525,2025-12-09,Elisa,Internet Fibra,Internet,Loja física,120.87,True
+2526,2025-12-09,Diego,Plano Controle,Planos,WhatsApp,62.35,False
+2527,2025-12-09,Ana,Capa e Película,Acessórios,Loja física,84.32,False
+2528,2025-12-09,Ana,Capa e Película,Acessórios,Loja física,61.98,False
+2529,2025-12-10,Elisa,Plano Controle,Planos,Loja física,86.02,False
+2530,2025-12-10,Bruno,Plano Pós-pago,Planos,WhatsApp,191.51,False
+2531,2025-12-10,Bruno,Smartphone Intermediário,Aparelhos,Loja física,2051.47,True
+2532,2025-12-10,Carla,Plano Pós-pago,Planos,Loja física,234.81,True
+2533,2025-12-10,Ana,Capa e Película,Acessórios,Loja física,45.33,True
+2534,2025-12-10,Elisa,Internet Fibra,Internet,Loja física,160.36,False
+2535,2025-12-10,Bruno,Plano Pós-pago,Planos,WhatsApp,184.01,False
+2536,2025-12-10,Diego,Internet Fibra,Internet,Loja física,112.39,False
+2537,2025-12-10,Carla,Capa e Película,Acessórios,Loja física,112.81,True
+2538,2025-12-10,Diego,Plano Controle,Planos,Loja física,61.56,False
+2539,2025-12-10,Ana,Plano Controle,Planos,Loja física,66.97,True
+2540,2025-12-11,Carla,Capa e Película,Acessórios,Loja física,100.38,False
+2541,2025-12-11,Diego,Plano Controle,Planos,Loja física,80.08,False
+2542,2025-12-11,Ana,Internet Fibra,Internet,Loja física,116.7,False
+2543,2025-12-11,Diego,Plano Controle,Planos,Loja física,71.03,False
+2544,2025-12-11,Ana,Plano Controle,Planos,Loja física,87.45,False
+2545,2025-12-11,Carla,Plano Pós-pago,Planos,Loja física,140.77,True
+2546,2025-12-11,Bruno,Smartphone Intermediário,Aparelhos,Loja física,1533.31,True
+2547,2025-12-11,Ana,Plano Pós-pago,Planos,Loja física,204.67,False
+2548,2025-12-11,Ana,Plano Pós-pago,Planos,Loja física,224.59,False
+2549,2025-12-11,Ana,Capa e Película,Acessórios,Loja física,99.68,False
+2550,2025-12-11,Elisa,Smartphone Premium,Aparelhos,WhatsApp,5442.75,True
+2551,2025-12-11,Carla,Smartphone Intermediário,Aparelhos,WhatsApp,1526.1,False
+2552,2025-12-11,Ana,Plano Pós-pago,Planos,Loja física,163.4,False
+2553,2025-12-11,Diego,Capa e Película,Acessórios,Loja física,71.16,False
+2554,2025-12-11,Carla,Fone Bluetooth,Acessórios,Loja física,338.4,False
+2555,2025-12-12,Ana,Plano Controle,Planos,Loja física,61.49,True
+2556,2025-12-12,Ana,Plano Pós-pago,Planos,Loja física,214.73,False
+2557,2025-12-12,Bruno,Plano Controle,Planos,Loja física,89.12,False
+2558,2025-12-12,Bruno,Plano Pós-pago,Planos,WhatsApp,158.66,True
+2559,2025-12-12,Ana,Plano Controle,Planos,Loja física,87.96,False
+2560,2025-12-12,Ana,Fone Bluetooth,Acessórios,Loja física,385.63,False
+2561,2025-12-12,Elisa,Capa e Película,Acessórios,Loja física,48.91,False
+2562,2025-12-12,Elisa,Internet Fibra,Internet,WhatsApp,121.84,True
+2563,2025-12-12,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,1492.93,False
+2564,2025-12-12,Ana,Plano Pós-pago,Planos,Loja física,180.53,True
+2565,2025-12-12,Elisa,Plano Controle,Planos,WhatsApp,88.77,False
+2566,2025-12-12,Diego,Capa e Película,Acessórios,Loja física,61.28,False
+2567,2025-12-12,Ana,Fone Bluetooth,Acessórios,WhatsApp,343.01,False
+2568,2025-12-12,Carla,Plano Controle,Planos,WhatsApp,76.76,False
+2569,2025-12-12,Diego,Capa e Película,Acessórios,WhatsApp,62.82,True
+2570,2025-12-12,Elisa,Plano Pós-pago,Planos,Loja física,168.51,False
+2571,2025-12-13,Carla,Capa e Película,Acessórios,Loja física,91.05,False
+2572,2025-12-13,Bruno,Smartphone Intermediário,Aparelhos,Telefone,1989.58,True
+2573,2025-12-13,Elisa,Smartphone Premium,Aparelhos,WhatsApp,5630.3,False
+2574,2025-12-13,Bruno,Plano Controle,Planos,Loja física,87.73,False
+2575,2025-12-13,Carla,Internet Fibra,Internet,WhatsApp,171.17,True
+2576,2025-12-13,Elisa,Fone Bluetooth,Acessórios,Loja física,202.39,False
+2577,2025-12-13,Elisa,Capa e Película,Acessórios,Loja física,118.08,False
+2578,2025-12-13,Bruno,Capa e Película,Acessórios,WhatsApp,110.36,False
+2579,2025-12-13,Carla,Internet Fibra,Internet,Loja física,120.37,False
+2580,2025-12-13,Diego,Fone Bluetooth,Acessórios,WhatsApp,336.22,False
+2581,2025-12-13,Elisa,Plano Pós-pago,Planos,Loja física,241.79,False
+2582,2025-12-13,Ana,Capa e Película,Acessórios,Loja física,72.54,False
+2583,2025-12-13,Diego,Plano Controle,Planos,Loja física,85.02,False
+2584,2025-12-15,Carla,Capa e Película,Acessórios,Loja física,51.45,True
+2585,2025-12-15,Bruno,Fone Bluetooth,Acessórios,Loja física,347.47,False
+2586,2025-12-15,Elisa,Plano Controle,Planos,Loja física,60.92,True
+2587,2025-12-15,Diego,Plano Controle,Planos,Loja física,67.59,False
+2588,2025-12-15,Bruno,Internet Fibra,Internet,Loja física,155.82,True
+2589,2025-12-15,Ana,Plano Pós-pago,Planos,Loja física,196.65,False
+2590,2025-12-15,Ana,Smartphone Intermediário,Aparelhos,Loja física,1327.37,True
+2591,2025-12-15,Diego,Plano Controle,Planos,WhatsApp,71.5,False
+2592,2025-12-15,Diego,Plano Controle,Planos,Loja física,70.52,False
+2593,2025-12-15,Ana,Internet Fibra,Internet,Loja física,138.99,False
+2594,2025-12-15,Carla,Internet Fibra,Internet,Loja física,157.93,False
+2595,2025-12-15,Carla,Fone Bluetooth,Acessórios,WhatsApp,172.31,False
+2596,2025-12-15,Bruno,Plano Controle,Planos,WhatsApp,85.63,True
+2597,2025-12-15,Ana,Plano Pós-pago,Planos,Loja física,232.14,False
+2598,2025-12-16,Carla,Fone Bluetooth,Acessórios,Loja física,238.85,False
+2599,2025-12-16,Elisa,Plano Pós-pago,Planos,WhatsApp,126.32,False
+2600,2025-12-16,Carla,Capa e Película,Acessórios,Telefone,63.37,True
+2601,2025-12-16,Bruno,Plano Pós-pago,Planos,Loja física,140.11,False
+2602,2025-12-16,Carla,Plano Controle,Planos,Loja física,83.26,False
+2603,2025-12-16,Diego,Capa e Película,Acessórios,Loja física,54.51,True
+2604,2025-12-16,Elisa,Smartphone Premium,Aparelhos,Loja física,5777.67,False
+2605,2025-12-16,Ana,Capa e Película,Acessórios,Loja física,99.13,False
+2606,2025-12-16,Carla,Smartphone Intermediário,Aparelhos,Loja física,1928.03,True
+2607,2025-12-16,Diego,Internet Fibra,Internet,Loja física,108.5,False
+2608,2025-12-16,Carla,Plano Pós-pago,Planos,Loja física,128.46,True
+2609,2025-12-16,Bruno,Fone Bluetooth,Acessórios,Loja física,375.68,False
+2610,2025-12-16,Ana,Capa e Película,Acessórios,Loja física,85.53,False
+2611,2025-12-16,Elisa,Internet Fibra,Internet,Loja física,121.03,True
+2612,2025-12-17,Carla,Plano Pós-pago,Planos,Loja física,139.15,True
+2613,2025-12-17,Ana,Capa e Película,Acessórios,Loja física,102.95,True
+2614,2025-12-17,Carla,Smartphone Premium,Aparelhos,Loja física,7520.54,True
+2615,2025-12-17,Elisa,Fone Bluetooth,Acessórios,WhatsApp,156.5,False
+2616,2025-12-17,Ana,Internet Fibra,Internet,Loja física,150.66,False
+2617,2025-12-17,Ana,Capa e Película,Acessórios,Loja física,80.69,False
+2618,2025-12-17,Carla,Plano Controle,Planos,Telefone,76.97,True
+2619,2025-12-17,Elisa,Capa e Película,Acessórios,Loja física,57.93,True
+2620,2025-12-17,Carla,Plano Controle,Planos,WhatsApp,83.41,True
+2621,2025-12-17,Elisa,Smartphone Premium,Aparelhos,Loja física,6424.75,False
+2622,2025-12-17,Ana,Capa e Película,Acessórios,Loja física,103.14,False
+2623,2025-12-17,Diego,Smartphone Intermediário,Aparelhos,Loja física,1838.08,True
+2624,2025-12-17,Carla,Capa e Película,Acessórios,Loja física,45.21,True
+2625,2025-12-17,Ana,Capa e Película,Acessórios,Loja física,69.46,False
+2626,2025-12-17,Elisa,Internet Fibra,Internet,Telefone,124.27,False
+2627,2025-12-18,Bruno,Plano Pós-pago,Planos,Telefone,186.48,False
+2628,2025-12-18,Diego,Capa e Película,Acessórios,WhatsApp,113.78,False
+2629,2025-12-18,Carla,Smartphone Premium,Aparelhos,Loja física,4362.95,False
+2630,2025-12-18,Carla,Plano Pós-pago,Planos,Loja física,152.7,True
+2631,2025-12-18,Bruno,Plano Pós-pago,Planos,Loja física,160.69,False
+2632,2025-12-18,Carla,Capa e Película,Acessórios,Loja física,64.41,False
+2633,2025-12-18,Bruno,Internet Fibra,Internet,Loja física,133.9,False
+2634,2025-12-18,Elisa,Capa e Película,Acessórios,Loja física,101.49,True
+2635,2025-12-18,Bruno,Smartphone Premium,Aparelhos,Loja física,5283.57,False
+2636,2025-12-18,Ana,Smartphone Intermediário,Aparelhos,WhatsApp,2087.53,False
+2637,2025-12-18,Diego,Plano Controle,Planos,WhatsApp,65.48,False
+2638,2025-12-19,Bruno,Internet Fibra,Internet,Loja física,142.98,True
+2639,2025-12-19,Bruno,Smartphone Intermediário,Aparelhos,Telefone,2030.8,False
+2640,2025-12-19,Ana,Plano Controle,Planos,Telefone,87.82,False
+2641,2025-12-19,Carla,Fone Bluetooth,Acessórios,Loja física,270.14,True
+2642,2025-12-19,Carla,Plano Controle,Planos,Telefone,77.85,False
+2643,2025-12-19,Ana,Plano Pós-pago,Planos,Loja física,166.96,False
+2644,2025-12-19,Elisa,Plano Controle,Planos,Loja física,76.44,True
+2645,2025-12-19,Elisa,Capa e Película,Acessórios,WhatsApp,56.29,False
+2646,2025-12-19,Ana,Smartphone Intermediário,Aparelhos,Loja física,1860.92,True
+2647,2025-12-19,Ana,Internet Fibra,Internet,Loja física,145.64,True
+2648,2025-12-20,Elisa,Internet Fibra,Internet,Loja física,144.29,True
+2649,2025-12-20,Elisa,Plano Controle,Planos,WhatsApp,66.08,False
+2650,2025-12-20,Ana,Fone Bluetooth,Acessórios,WhatsApp,393.5,True
+2651,2025-12-20,Ana,Internet Fibra,Internet,WhatsApp,117.67,False
+2652,2025-12-20,Ana,Plano Controle,Planos,Loja física,63.21,True
+2653,2025-12-20,Carla,Plano Pós-pago,Planos,Loja física,170.26,True
+2654,2025-12-20,Ana,Plano Controle,Planos,WhatsApp,73.27,False
+2655,2025-12-20,Carla,Plano Pós-pago,Planos,Loja física,190.35,True
+2656,2025-12-20,Carla,Capa e Película,Acessórios,WhatsApp,81.81,True
+2657,2025-12-20,Carla,Internet Fibra,Internet,WhatsApp,148.51,False
+2658,2025-12-20,Carla,Capa e Película,Acessórios,WhatsApp,70.11,False
+2659,2025-12-20,Bruno,Plano Controle,Planos,Loja física,67.45,True
+2660,2025-12-20,Carla,Plano Controle,Planos,Loja física,60.72,False
+2661,2025-12-20,Diego,Plano Controle,Planos,Loja física,83.99,False
+2662,2025-12-22,Diego,Internet Fibra,Internet,Telefone,107.15,True
+2663,2025-12-22,Bruno,Plano Controle,Planos,Telefone,74.35,True
+2664,2025-12-22,Diego,Capa e Película,Acessórios,Loja física,104.71,False
+2665,2025-12-22,Bruno,Fone Bluetooth,Acessórios,WhatsApp,126.89,False
+2666,2025-12-22,Diego,Plano Controle,Planos,Loja física,62.37,False
+2667,2025-12-22,Bruno,Internet Fibra,Internet,WhatsApp,122.27,False
+2668,2025-12-22,Bruno,Plano Controle,Planos,Loja física,66.94,True
+2669,2025-12-22,Diego,Plano Controle,Planos,WhatsApp,88.61,False
+2670,2025-12-22,Carla,Plano Controle,Planos,Telefone,86.84,True
+2671,2025-12-22,Ana,Capa e Película,Acessórios,WhatsApp,45.29,True
+2672,2025-12-22,Ana,Capa e Película,Acessórios,Loja física,76.9,False
+2673,2025-12-23,Ana,Capa e Película,Acessórios,Telefone,59.55,True
+2674,2025-12-23,Diego,Capa e Película,Acessórios,Loja física,41.56,False
+2675,2025-12-23,Ana,Plano Controle,Planos,Loja física,64.67,True
+2676,2025-12-23,Elisa,Capa e Película,Acessórios,Loja física,62.24,True
+2677,2025-12-23,Ana,Plano Controle,Planos,Loja física,79.19,False
+2678,2025-12-23,Bruno,Plano Controle,Planos,Loja física,73.81,False
+2679,2025-12-23,Bruno,Smartphone Premium,Aparelhos,Loja física,5614.59,False
+2680,2025-12-23,Elisa,Fone Bluetooth,Acessórios,Loja física,281.56,False
+2681,2025-12-23,Diego,Capa e Película,Acessórios,Loja física,72.51,False
+2682,2025-12-23,Elisa,Internet Fibra,Internet,Loja física,147.97,False
+2683,2025-12-23,Carla,Plano Pós-pago,Planos,Loja física,168.86,False
+2684,2025-12-23,Ana,Plano Pós-pago,Planos,Loja física,176.61,False
+2685,2025-12-23,Elisa,Plano Controle,Planos,WhatsApp,82.47,False
+2686,2025-12-23,Bruno,Plano Pós-pago,Planos,Loja física,149.51,False
+2687,2025-12-23,Carla,Internet Fibra,Internet,Loja física,170.58,False
+2688,2025-12-23,Ana,Plano Pós-pago,Planos,Telefone,236.61,False
+2689,2025-12-23,Ana,Plano Pós-pago,Planos,Loja física,170.24,False
+2690,2025-12-23,Carla,Internet Fibra,Internet,Loja física,140.99,False
+2691,2025-12-24,Bruno,Internet Fibra,Internet,Loja física,173.75,True
+2692,2025-12-24,Ana,Fone Bluetooth,Acessórios,WhatsApp,180.78,True
+2693,2025-12-24,Carla,Plano Controle,Planos,Loja física,72.09,False
+2694,2025-12-24,Carla,Internet Fibra,Internet,Loja física,104.06,False
+2695,2025-12-24,Carla,Plano Controle,Planos,Loja física,82.9,True
+2696,2025-12-24,Diego,Capa e Película,Acessórios,Loja física,45.28,False
+2697,2025-12-24,Bruno,Fone Bluetooth,Acessórios,WhatsApp,231.86,False
+2698,2025-12-24,Ana,Plano Pós-pago,Planos,Telefone,132.1,False
+2699,2025-12-24,Ana,Plano Pós-pago,Planos,Loja física,243.95,True
+2700,2025-12-24,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1435.48,False
+2701,2025-12-24,Elisa,Plano Controle,Planos,Loja física,61.98,False
+2702,2025-12-24,Carla,Plano Pós-pago,Planos,Loja física,180.87,False
+2703,2025-12-24,Carla,Fone Bluetooth,Acessórios,Loja física,237.78,False
+2704,2025-12-24,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,2159.1,True
+2705,2025-12-24,Elisa,Smartphone Intermediário,Aparelhos,WhatsApp,1596.54,False
+2706,2025-12-24,Diego,Internet Fibra,Internet,WhatsApp,147.17,False
+2707,2025-12-24,Diego,Capa e Película,Acessórios,Loja física,105.09,False
+2708,2025-12-24,Elisa,Plano Pós-pago,Planos,Loja física,246.45,False
+2709,2025-12-24,Carla,Plano Controle,Planos,WhatsApp,67.72,False
+2710,2025-12-24,Elisa,Smartphone Intermediário,Aparelhos,Loja física,2159.56,False
+2711,2025-12-24,Ana,Plano Controle,Planos,Loja física,70.88,False
+2712,2025-12-24,Bruno,Plano Pós-pago,Planos,Loja física,141.11,False
+2713,2025-12-24,Ana,Fone Bluetooth,Acessórios,Loja física,366.69,False
+2714,2025-12-25,Ana,Capa e Película,Acessórios,Loja física,42.35,False
+2715,2025-12-25,Ana,Plano Controle,Planos,WhatsApp,74.75,False
+2716,2025-12-25,Bruno,Smartphone Intermediário,Aparelhos,WhatsApp,1556.82,False
+2717,2025-12-25,Ana,Plano Controle,Planos,Loja física,71.3,True
+2718,2025-12-25,Diego,Plano Controle,Planos,Loja física,76.2,False
+2719,2025-12-25,Elisa,Plano Controle,Planos,WhatsApp,79.43,False
+2720,2025-12-25,Ana,Plano Controle,Planos,Loja física,89.5,False
+2721,2025-12-25,Elisa,Smartphone Premium,Aparelhos,Loja física,6286.99,True
+2722,2025-12-25,Bruno,Capa e Película,Acessórios,Loja física,86.53,False
+2723,2025-12-25,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1451.94,False
+2724,2025-12-26,Carla,Smartphone Intermediário,Aparelhos,Loja física,2047.62,True
+2725,2025-12-26,Carla,Plano Controle,Planos,Loja física,79.29,False
+2726,2025-12-26,Carla,Plano Controle,Planos,WhatsApp,60.95,False
+2727,2025-12-26,Diego,Smartphone Premium,Aparelhos,WhatsApp,5434.01,False
+2728,2025-12-26,Diego,Plano Pós-pago,Planos,Loja física,224.9,True
+2729,2025-12-26,Bruno,Fone Bluetooth,Acessórios,Loja física,172.1,True
+2730,2025-12-26,Ana,Plano Controle,Planos,Loja física,63.52,True
+2731,2025-12-26,Ana,Internet Fibra,Internet,Loja física,161.62,False
+2732,2025-12-26,Diego,Smartphone Intermediário,Aparelhos,Loja física,1409.36,False
+2733,2025-12-26,Carla,Fone Bluetooth,Acessórios,Loja física,381.13,True
+2734,2025-12-26,Ana,Internet Fibra,Internet,Loja física,115.31,True
+2735,2025-12-26,Elisa,Plano Controle,Planos,Loja física,65.59,False
+2736,2025-12-26,Bruno,Smartphone Premium,Aparelhos,WhatsApp,5293.32,True
+2737,2025-12-26,Elisa,Plano Pós-pago,Planos,Loja física,160.91,False
+2738,2025-12-26,Diego,Smartphone Intermediário,Aparelhos,Loja física,2003.89,False
+2739,2025-12-26,Carla,Plano Pós-pago,Planos,Telefone,139.25,False
+2740,2025-12-27,Carla,Plano Controle,Planos,Telefone,87.21,False
+2741,2025-12-27,Diego,Plano Pós-pago,Planos,Loja física,212.47,False
+2742,2025-12-27,Ana,Plano Pós-pago,Planos,Loja física,227.15,False
+2743,2025-12-27,Bruno,Plano Controle,Planos,WhatsApp,82.09,False
+2744,2025-12-27,Elisa,Internet Fibra,Internet,Telefone,148.99,False
+2745,2025-12-27,Elisa,Internet Fibra,Internet,WhatsApp,136.39,False
+2746,2025-12-27,Carla,Internet Fibra,Internet,WhatsApp,103.55,True
+2747,2025-12-27,Carla,Plano Pós-pago,Planos,WhatsApp,181.68,False
+2748,2025-12-27,Elisa,Fone Bluetooth,Acessórios,Loja física,169.18,True
+2749,2025-12-27,Carla,Smartphone Intermediário,Aparelhos,Loja física,1885.85,True
+2750,2025-12-27,Elisa,Plano Controle,Planos,Loja física,67.95,False
+2751,2025-12-27,Elisa,Plano Controle,Planos,Loja física,71.9,False
+2752,2025-12-27,Elisa,Fone Bluetooth,Acessórios,Loja física,344.23,False
+2753,2025-12-27,Carla,Plano Pós-pago,Planos,Telefone,223.29,False
+2754,2025-12-29,Elisa,Plano Controle,Planos,Loja física,79.83,True
+2755,2025-12-29,Ana,Plano Controle,Planos,Telefone,76.81,True
+2756,2025-12-29,Ana,Internet Fibra,Internet,WhatsApp,106.36,False
+2757,2025-12-29,Ana,Fone Bluetooth,Acessórios,Loja física,324.72,True
+2758,2025-12-29,Diego,Smartphone Intermediário,Aparelhos,Loja física,2114.36,True
+2759,2025-12-29,Ana,Plano Controle,Planos,Telefone,69.27,False
+2760,2025-12-29,Ana,Internet Fibra,Internet,Telefone,169.85,False
+2761,2025-12-29,Ana,Plano Controle,Planos,WhatsApp,83.82,False
+2762,2025-12-29,Ana,Fone Bluetooth,Acessórios,Loja física,136.33,False
+2763,2025-12-29,Carla,Capa e Película,Acessórios,Loja física,93.34,True
+2764,2025-12-29,Diego,Plano Controle,Planos,Loja física,71.63,True
+2765,2025-12-29,Diego,Fone Bluetooth,Acessórios,Telefone,286.0,False
+2766,2025-12-30,Elisa,Capa e Película,Acessórios,Loja física,67.27,False
+2767,2025-12-30,Ana,Smartphone Premium,Aparelhos,Telefone,7028.26,False
+2768,2025-12-30,Bruno,Plano Pós-pago,Planos,WhatsApp,133.45,False
+2769,2025-12-30,Ana,Capa e Película,Acessórios,Loja física,90.9,False
+2770,2025-12-30,Ana,Capa e Película,Acessórios,Telefone,58.04,False
+2771,2025-12-30,Carla,Fone Bluetooth,Acessórios,WhatsApp,216.08,False
+2772,2025-12-30,Ana,Plano Controle,Planos,Loja física,60.1,False
+2773,2025-12-30,Elisa,Fone Bluetooth,Acessórios,Loja física,224.56,False
+2774,2025-12-30,Elisa,Fone Bluetooth,Acessórios,Loja física,352.81,False
+2775,2025-12-30,Ana,Smartphone Intermediário,Aparelhos,Loja física,1743.91,False
+2776,2025-12-30,Bruno,Capa e Película,Acessórios,Loja física,42.5,False
+2777,2025-12-30,Bruno,Plano Pós-pago,Planos,WhatsApp,158.14,False
+2778,2025-12-30,Bruno,Plano Controle,Planos,Telefone,64.1,True
+2779,2025-12-30,Ana,Plano Pós-pago,Planos,Loja física,173.55,True
+2780,2025-12-30,Ana,Internet Fibra,Internet,Loja física,123.98,True
+2781,2025-12-30,Bruno,Fone Bluetooth,Acessórios,WhatsApp,360.75,False
+2782,2025-12-30,Elisa,Smartphone Intermediário,Aparelhos,Loja física,1384.64,True
+2783,2025-12-30,Elisa,Plano Pós-pago,Planos,Loja física,147.59,False
+2784,2025-12-30,Bruno,Plano Controle,Planos,WhatsApp,76.5,False
+2785,2025-12-30,Elisa,Capa e Película,Acessórios,Loja física,86.09,False
+2786,2025-12-31,Elisa,Plano Pós-pago,Planos,WhatsApp,125.29,False
+2787,2025-12-31,Diego,Plano Pós-pago,Planos,Loja física,126.76,True
+2788,2025-12-31,Carla,Fone Bluetooth,Acessórios,Loja física,242.99,False
+2789,2025-12-31,Carla,Plano Pós-pago,Planos,Loja física,196.8,False
+2790,2025-12-31,Ana,Capa e Película,Acessórios,Loja física,91.78,False
+2791,2025-12-31,Carla,Capa e Película,Acessórios,Loja física,57.37,False
+2792,2025-12-31,Elisa,Plano Controle,Planos,WhatsApp,75.28,False
+2793,2025-12-31,Carla,Plano Controle,Planos,Loja física,83.83,False
+2794,2025-12-31,Carla,Plano Controle,Planos,Loja física,66.32,False
+2795,2025-12-31,Carla,Plano Controle,Planos,Loja física,72.13,False
+2796,2025-12-31,Bruno,Capa e Película,Acessórios,Loja física,108.39,True
+2797,2025-12-31,Diego,Plano Pós-pago,Planos,Loja física,247.11,False
